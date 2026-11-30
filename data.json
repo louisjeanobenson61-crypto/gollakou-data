@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T15:27:41.169901+00:00",
+ "updated": "2026-11-30T00:04:07.498406+00:00",
  "note": null,
  "quota_remaining": 99,
  "odds_quota_remaining": null,
@@ -2072,184 +2072,265 @@
  "picks": [],
  "news": [
   {
-   "title": "'100% sure there was contact' - Bellingham denies diving",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cqx2xrx3ex90o?at_medium=RSS&at_campaign=rss",
+   "title": "Has Scotland got another three-team title race on its hands?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6y490y2j0vjo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
-   "published": "2026-11-29T15:11:52+00:00",
-   "summary": "Jude Bellingham denies diving after he was sent off during Real Madrid's 2-1 defeat by Alaves in La Liga on Saturday.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/bfcc/live/59c5c8e0-ec02-11f1-869f-09f725991889.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bfcc/live/59c5c8e0-ec02-11f1-869f-09f725991889.jpg"
+   "published": "2026-11-29T23:16:23+00:00",
+   "summary": "Heart of Midlothian's 3-1 win over reigning champions Celtic leaves Rangers top of the Scottish Premiership, so do we have a three-team title race for a second year running?",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/77cc/live/96c76120-ec4a-11f1-a094-5fdc692f3e33.png",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/77cc/live/96c76120-ec4a-11f1-a094-5fdc692f3e33.png"
   },
   {
-   "title": "Raya starts but Rice out for Arsenal against Man City LIVE!",
-   "link": "https://www.skysports.com/football/arsenal-vs-manchester-city/live/559554",
+   "title": "Liverpool's draw at Everton is a reality check for Premier League title ambitions",
+   "link": "https://www.espn.com/soccer/story/_/id/50633431/liverpool-everton-merseyside-derby-premier-league",
+   "source": "ESPN",
+   "published": "2026-11-29T23:09:12+00:00",
+   "summary": "Perhaps it was a bridge too far to expect that Liverpool would cap off a dream week with a Premier League win at Everton in the 249th Merseyside derby.",
+   "image": null,
+   "image_fallback": null
+  },
+  {
+   "title": "Man City 'waiting for an apology' after VAR waves off Gyökeres handball",
+   "link": "https://www.espn.com/soccer/story/_/id/50635950/man-city-apology-var-gyokeres-handball",
+   "source": "ESPN",
+   "published": "2026-11-29T22:42:45+00:00",
+   "summary": "Manchester City manager Enzo Maresca said he is \"waiting for an apology\" from Premier League referee group Pro Ref after his team was denied a stoppage-time penalty in a 2-2 dra...",
+   "image": null,
+   "image_fallback": null
+  },
+  {
+   "title": "Arteta 'worried' Arsenal would concede penalty against City",
+   "link": "https://www.espn.com/soccer/story/_/id/50636048/mikel-arteta-arsenal-man-city-gyokeres",
+   "source": "ESPN",
+   "published": "2026-11-29T22:42:45+00:00",
+   "summary": "Mikel Arteta has admitted he was \"super worried\" that Arsenal would concede a late penalty against Manchester City as Viktor Gyökeres escaped censure for handball.",
+   "image": null,
+   "image_fallback": null
+  },
+  {
+   "title": "Flick in awe of Raphinha's 'hunger' after third hat trick of season for Barça",
+   "link": "https://www.espn.com/soccer/story/_/id/50634597/flick-awe-raphinha-third-hat-trick-barcelona",
+   "source": "ESPN",
+   "published": "2026-11-29T22:42:45+00:00",
+   "summary": "Barcelona coach Hansi Flick is in awe of Raphinha's hunger for goals after the Brazilian netted his third hat-trick of the season in Sunday's 5-1 victory over Deportivo A Coruña...",
+   "image": null,
+   "image_fallback": null
+  },
+  {
+   "title": "Man United avoid humiliating drop to bottom of Premier League table",
+   "link": "https://www.espn.com/soccer/story/_/id/50632397/man-united-premier-league",
+   "source": "ESPN",
+   "published": "2026-11-29T22:42:45+00:00",
+   "summary": "Manchester United avoided the humiliation of dropping to the bottom of the Premier League table on Sunday after Crystal Palace lost 3-2 at home to Hull City.",
+   "image": null,
+   "image_fallback": null
+  },
+  {
+   "title": "Bayern Munich's Manuel Neuer hints at retirement at the end of the season",
+   "link": "https://www.espn.com/soccer/story/_/id/50636837/manuel-neuer-bayern-munich",
+   "source": "ESPN",
+   "published": "2026-11-29T22:42:45+00:00",
+   "summary": "Bayern Munich goalkeeper Manuel Neuer has indicated he will retire at the end of the season, bringing to an end a career which shaped how modern goalkeepers play.",
+   "image": null,
+   "image_fallback": null
+  },
+  {
+   "title": "Liverpool's Iraola backs Frimpong after derby own goal: 'He played really well'",
+   "link": "https://www.espn.com/soccer/story/_/id/50632805/iraola-backs-frimpong-own-goal-everton",
+   "source": "ESPN",
+   "published": "2026-11-29T22:42:45+00:00",
+   "summary": "Liverpool boss Andoni Iraola has backed Jeremie Frimpong after the defender scored an own goal in his team's 1-1 draw with Everton on Sunday.",
+   "image": null,
+   "image_fallback": null
+  },
+  {
+   "title": "Ibrahimovic-owned club beaten by minnows to Swedish title",
+   "link": "https://www.espn.com/soccer/story/_/id/50634100/ibrahimovic-owned-club-lose-swedish-league-title",
+   "source": "ESPN",
+   "published": "2026-11-29T22:42:45+00:00",
+   "summary": "A year after a team from a fishing village won the title, the Swedish league has another unlikely first-time champion as Sirius beat Hammarby -- the club co-owned by Zlatan Ibra...",
+   "image": null,
+   "image_fallback": null
+  },
+  {
+   "title": "✨ Maddison joins U.S. stars Rapinoe, Pulisic in pantheon of great Olimpico goals",
+   "link": "https://www.espn.com/soccer/story/_/id/46407078/celebrating-olimpico-one-soccers-most-audacious-goals",
+   "source": "ESPN",
+   "published": "2026-11-29T22:42:45+00:00",
+   "summary": "Tottenham's James Maddison joined an elite list by scoring a goal direct from a corner. Known in soccer as an Olimpico, here are some of the very best.",
+   "image": null,
+   "image_fallback": null
+  },
+  {
+   "title": "Kolo Muani sent off for forceful slap to Como defender's face as Juventus lose",
+   "link": "https://www.espn.com/soccer/story/_/id/50638068/randal-kolo-muani-juventus-como",
+   "source": "ESPN",
+   "published": "2026-11-29T22:42:44+00:00",
+   "summary": "Juventus forward Randal Kolo Muani was sent off in the fifth minute for slapping Como defender Álex Valle in the face in a Serie A match on Sunday.",
+   "image": null,
+   "image_fallback": null
+  },
+  {
+   "title": "Who has made Troy's Premier League team of the week?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cm3egp9x124lo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-11-29T21:32:07+00:00",
+   "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/ddc7/live/5308b390-ec3f-11f1-99b6-a35a62fa4264.png",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ddc7/live/5308b390-ec3f-11f1-99b6-a35a62fa4264.png"
+  },
+  {
+   "title": "Richarlison on Man Utd's radar for January - Monday's gossip",
+   "link": "https://www.bbc.co.uk/sport/football/articles/ck5y1vne89pro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-11-29T21:16:24+00:00",
+   "summary": "Manchester United target Richarlison in January, Chelsea do not want Alejandro Garnacho to return from Aston Villa and three Serie A clubs are eyeing Joshua Zirkzee.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/327f/live/fbb07170-ec41-11f1-99b6-a35a62fa4264.png",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/327f/live/fbb07170-ec41-11f1-99b6-a35a62fa4264.png"
+  },
+  {
+   "title": "Blatant handball? Foul? Hair pull? - Man City fury in Arsenal draw",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c9m2j7nxg8kmo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-11-29T20:44:18+00:00",
+   "summary": "Manchester City will make an official complaint about a number of key decisions in the loss to Arsenal. Were they right?",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/7a50/live/98d665a0-ec37-11f1-be29-e31c0c0834eb.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a50/live/98d665a0-ec37-11f1-be29-e31c0c0834eb.jpg"
+  },
+  {
+   "title": "Arsenal not at their best - but do they have realistic title rivals?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmq8l3xvp0vdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-11-29T20:30:23+00:00",
+   "summary": "BBC Sport looks at if there is still a title race following Arsenal's draw with Manchester City.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/4f00/live/da0591e0-ec46-11f1-b4d5-fd2141098ff6.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f00/live/da0591e0-ec46-11f1-b4d5-fd2141098ff6.jpg"
+  },
+  {
+   "title": "Impressive Bournemouth emerging as Champions League contenders",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cq5y1p52em4po?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-11-29T20:00:30+00:00",
+   "summary": "After beating Fulham to earn a sixth straight win in the Premier League, will Bournemouth disrupt the established order and qualify for the Champions League this season?",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/aead/live/10bcbac0-ec32-11f1-99b6-a35a62fa4264.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aead/live/10bcbac0-ec32-11f1-99b6-a35a62fa4264.jpg"
+  },
+  {
+   "title": "Everton hold Liverpool in entertaining Merseyside derby",
+   "link": "https://www.bbc.co.uk/sport/football/videos/c52e8n9r7vrko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-11-29T20:00:29+00:00",
+   "summary": "Everton fight back after Dominik Szoboszlai gives Liverpool an early lead, putting on an impressive display at the Hill Dickinson Stadium to claim a well-earned point in another...",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/98e0/live/b84ef8b0-ec2e-11f1-99b6-a35a62fa4264.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/98e0/live/b84ef8b0-ec2e-11f1-99b6-a35a62fa4264.jpg"
+  },
+  {
+   "title": "Arsenal and Man City play out controversy-filled draw",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cwlym43dxnj7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-11-29T20:00:10+00:00",
+   "summary": "Jurrien Timber grabs a late equaliser for Arsenal as they share the spoils with Man City in match featuring VAR involvement in several key decisions.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/39b9/live/0fd39010-ec2e-11f1-a094-5fdc692f3e33.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/39b9/live/0fd39010-ec2e-11f1-a094-5fdc692f3e33.jpg"
+  },
+  {
+   "title": "Maddison stars in Spurs victory over 10-man Sunderland",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cmn0d262047zo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-11-29T20:00:07+00:00",
+   "summary": "James Maddison scores twice, including a goal directly from a corner, as Spurs defeat a struggling Sunderland were down to10 men for much of the game following Thomas Meunier's...",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/8b18/live/12373020-ec0e-11f1-a094-5fdc692f3e33.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8b18/live/12373020-ec0e-11f1-a094-5fdc692f3e33.jpg"
+  },
+  {
+   "title": "Bournemouth continue incredible run with win at Fulham",
+   "link": "https://www.bbc.co.uk/sport/football/videos/c6808dzdny75o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-11-29T20:00:05+00:00",
+   "summary": "Bournemouth extend their Premier League win streak to six games following tight affair against Fulham, with substitute Justin Kluivert scoring the winner before seeing red.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/f437/live/57765240-ec10-11f1-99a1-253766e7ad8b.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f437/live/57765240-ec10-11f1-99a1-253766e7ad8b.jpg"
+  },
+  {
+   "title": "Hull hold off late Palace push for back-to-back wins",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cm9q8yzyx54po?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-11-29T20:00:02+00:00",
+   "summary": "Hull City survive a late scare from Crystal Palace to earn back-to-back league wins and spoil Thomas Frank's first home league game in charge.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/11b9/live/7ec3ecf0-ec0f-11f1-99b6-a35a62fa4264.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/11b9/live/7ec3ecf0-ec0f-11f1-99b6-a35a62fa4264.jpg"
+  },
+  {
+   "title": "Newcastle earn needed win against high-flying Brighton",
+   "link": "https://www.bbc.co.uk/sport/football/videos/c6kg7jljrl4eo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-11-29T19:59:57+00:00",
+   "summary": "Newcastle earn their first victory in four games in a resolute performance against Brighton, inflicting the Seagulls' first home defeat of the season and their second league los...",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/4fa2/live/6ff21770-ec0e-11f1-99a1-253766e7ad8b.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4fa2/live/6ff21770-ec0e-11f1-99a1-253766e7ad8b.jpg"
+  },
+  {
+   "title": "Celtic 'not good enough' as O'Neill left fuming by penalty call in Hearts defeat",
+   "link": "https://www.skysports.com/football/news/12040/13618137/martin-oneill-fuming-by-penalty-decision-in-celtics-3-1-loss-vs-hearts-but-neil-lennon-insists-hoops-not-good-enough",
    "source": "Sky Sports",
-   "published": "2026-11-29T14:40:00+00:00",
+   "published": "2026-11-29T19:45:00+00:00",
+   "summary": "\"Bottom line is they weren't good enough.\"",
+   "image": "https://e0.365dm.com/26/11/1920x1080/skysports-martin-oneill-celtic_7419950.jpg?20261129181944",
+   "image_fallback": null
+  },
+  {
+   "title": "A thriller between the Premier League's top two teams is overshadowed by controversy",
+   "link": "https://www.espn.com/soccer/story/_/id/50634488/arsenal-man-city-referee-controversy-var-penalty-thriller-premier-league",
+   "source": "ESPN",
+   "published": "2026-11-29T19:32:11+00:00",
+   "summary": "Arsenal and Man City gave us a top-of-the-table thriller with lots to dig into -- instead, everyone's talking about the referee.",
+   "image": null,
+   "image_fallback": null
+  },
+  {
+   "title": "VAR review: Should Arsenal have seen red over hair pull?",
+   "link": "https://www.espn.com/soccer/story/_/id/49703019/premier-league-var-review-red-card-penalty-handball-goal-line-technology",
+   "source": "ESPN",
+   "published": "2026-11-29T19:32:11+00:00",
+   "summary": "VAR often causes controversy, but how are decisions made? Our resident ref, Andy Davies, explains all.",
+   "image": null,
+   "image_fallback": null
+  },
+  {
+   "title": "Liverpool remain in transition as Maddison's magic helps Spurs revival",
+   "link": "https://www.skysports.com/football/news/12040/13618057/liverpool-remain-in-transition-as-magic-james-maddison-keeps-spurs-moving-upwards-premier-league-hits-and-misses",
+   "source": "Sky Sports",
+   "published": "2026-11-29T19:00:00+00:00",
    "summary": "",
-   "image": "https://e1.365dm.com/26/11/1920x1080/skysports-now-tv-premier-league_7417664.jpg?20261127091930",
+   "image": "https://e2.365dm.com/26/11/1920x1080/skysports-premier-league-hits-and-misses_7419893.jpg?20261129175935",
    "image_fallback": null
   },
   {
-   "title": "Liverpool held by Everton in lively derby as Szoboszlai scores stunner",
-   "link": "https://www.skysports.com/football/everton-vs-liverpool/report/559557",
+   "title": "'Shocker', 'Disgrace', 'Unbelievable' - Pundits analyse VAR penalty controversy",
+   "link": "https://www.skysports.com/football/news/12040/13618120/man-city-denied-by-shocking-var-decision-over-handball-in-thrilling-draw-at-arsenal",
    "source": "Sky Sports",
-   "published": "2026-11-29T14:15:00+00:00",
-   "summary": "Liverpool had their recent winning momentum halted by rivals Everton in a lively 1-1 draw at the Hill Dickinson Stadium.",
-   "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-everton_7419433.jpg?20261129121426",
+   "published": "2026-11-29T18:29:00+00:00",
+   "summary": "Manchester City were denied by a \"shocking\" stoppage-time VAR decision over handball in their 2-2 draw with Arsenal .",
+   "image": "https://e0.365dm.com/26/11/1920x1080/skysports-viktor-gyokeres-arsenal_7420002.jpg?20261129184633",
    "image_fallback": null
   },
   {
-   "title": "Who had a game to forget? - player ratings for Everton v Liverpool",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cv62pzkpdklgo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-11-29T13:53:50+00:00",
-   "summary": "How Everton and Liverpool's players rated in their Premier League match",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/1f0b/live/c097f670-ebf7-11f1-a13d-afbe46c7013a.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f0b/live/c097f670-ebf7-11f1-a13d-afbe46c7013a.jpg"
-  },
-  {
-   "title": "Swansea thrash Cardiff in South Wales derby",
-   "link": "https://www.skysports.com/football/swansea-city-vs-cardiff-city/report/560710",
+   "title": "Man City denied late penalty by VAR in stormy draw with Arsenal",
+   "link": "https://www.skysports.com/football/arsenal-vs-manchester-city/report/559554",
    "source": "Sky Sports",
-   "published": "2026-11-29T13:50:00+00:00",
-   "summary": "Swansea claimed the South Wales derby bragging rights with a 3-0 win over Cardiff to return to the Championship play-off places.",
-   "image": "https://e2.365dm.com/26/11/1920x1080/skysports-efl-championship_7419445.jpg?20261129122306",
+   "published": "2026-11-29T18:15:00+00:00",
+   "summary": "Manchester City were controversially denied a stoppage-time penalty in an incident-packed 2-2 draw with Premier League leaders Arsenal at the Emirates Stadium.",
+   "image": "https://e2.365dm.com/26/11/1920x1080/skysports-jurrien-timber-arsenal_7419949.jpg?20261129181943",
    "image_fallback": null
   },
   {
-   "title": "Celtic denied penalty vs Hearts after long VAR check LIVE on Sky!",
-   "link": "https://www.skysports.com/football/hearts-vs-celtic/live/558419",
+   "title": "McBurnie inspires Hull win as Palace remain rock-bottom",
+   "link": "https://www.skysports.com/football/crystal-palace-vs-hull-city/report/559556",
    "source": "Sky Sports",
-   "published": "2026-11-29T13:35:00+00:00",
-   "summary": "",
-   "image": "https://e2.365dm.com/26/11/1920x1080/skysports-scottish-premiership_7419623.jpg?20261129152304",
+   "published": "2026-11-29T16:00:00+00:00",
+   "summary": "Oli McBurnie continued his remarkable run of form with a goal and an assist as Hull City stunned Crystal Palace 3-2 at Selhurst Park, extending the Eagles' Premier League losing...",
+   "image": "https://e0.365dm.com/26/11/1920x1080/skysports-hull-mcburnie-palace_7419661.jpg?20261129154949",
    "image_fallback": null
-  },
-  {
-   "title": "Kroupi goal ruled out for offside at Fulham LIVE!",
-   "link": "https://www.skysports.com/football/fulham-vs-bournemouth/live/559558",
-   "source": "Sky Sports",
-   "published": "2026-11-29T12:35:00+00:00",
-   "summary": "",
-   "image": "https://e2.365dm.com/26/11/1920x1080/skysports-rodrigo-muniz-fulham_7419557.jpg?20261129143846",
-   "image_fallback": null
-  },
-  {
-   "title": "Hull double lead at rock-bottom Crystal Palace LIVE!",
-   "link": "https://www.skysports.com/football/crystal-palace-vs-hull-city/live/559556",
-   "source": "Sky Sports",
-   "published": "2026-11-29T12:30:00+00:00",
-   "summary": "",
-   "image": "https://e2.365dm.com/26/11/1920x1080/skysports-sorba-thomas-hull_7419611.jpg?20261129151922",
-   "image_fallback": null
-  },
-  {
-   "title": "Tonali denied as Spurs search for second vs 10-man Sunderland LIVE!",
-   "link": "https://www.skysports.com/football/sunderland-vs-tottenham-hotspur/live/559563",
-   "source": "Sky Sports",
-   "published": "2026-11-29T12:25:00+00:00",
-   "summary": "",
-   "image": "https://e0.365dm.com/26/11/1920x1080/skysports-james-maddison-spurs_7419570.jpg?20261129144609",
-   "image_fallback": null
-  },
-  {
-   "title": "Newcastle in front at Brighton through Barnes penalty LIVE!",
-   "link": "https://www.skysports.com/football/brighton-and-hove-albion-vs-newcastle-united/live/559555",
-   "source": "Sky Sports",
-   "published": "2026-11-29T12:15:00+00:00",
-   "summary": "",
-   "image": "https://e2.365dm.com/26/11/1920x1080/skysports-harvey-barnes-premier-league_7419547.jpg?20261129142810",
-   "image_fallback": null
-  },
-  {
-   "title": "Bristol Rovers part company with boss Evans",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cwkgry7e4g39o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-11-29T12:03:04+00:00",
-   "summary": "Bristol Rovers part company with manager Steve Evans by mutual consent following a 10th defeat of the season against Tranmere Rovers.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/1151/live/4212e5e0-ebec-11f1-a13d-afbe46c7013a.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1151/live/4212e5e0-ebec-11f1-a13d-afbe46c7013a.jpg"
-  },
-  {
-   "title": "Who am I? Plus today's other quizzes",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c9e85715my6zo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-11-29T07:39:57+00:00",
-   "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
-  },
-  {
-   "title": "Why counter-attacks will be crucial for Man City against Arsenal - Pulis",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c60md827w38mo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-11-29T06:51:26+00:00",
-   "summary": "BBC Sport columnist Tony Pulis explains what Arsenal and Manchester City do without the ball could decide Sunday's clash of the Premier League giants.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/ba03/live/a8ae8b30-ebc2-11f1-a094-5fdc692f3e33.png",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ba03/live/a8ae8b30-ebc2-11f1-a094-5fdc692f3e33.png"
-  },
-  {
-   "title": "Arsenal v Man City: The title showdown that probably doesn't matter",
-   "link": "https://www.bbc.co.uk/sport/football/articles/ck9q8yj9893do?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-11-29T06:25:57+00:00",
-   "summary": "Arsenal and Manchester City face each other in a title showdown which may end up being meaningless.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/9fd3/live/6ef6dfc0-ea67-11f1-a828-d384c0290f6b.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9fd3/live/6ef6dfc0-ea67-11f1-a828-d384c0290f6b.jpg"
-  },
-  {
-   "title": "Will Wilkinson's story lead to a sixth World Cup?",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cqx2wr4mx1v2o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-11-29T04:32:31+00:00",
-   "summary": "The remarkable story of Rhian Wilkinson, the Wales head coach who is hoping to lead the land of her mother to a first Women's World Cup.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/6242/live/a0a50270-e4dd-11f1-9cc5-e9713e77fd78.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6242/live/a0a50270-e4dd-11f1-9cc5-e9713e77fd78.jpg"
-  },
-  {
-   "title": "How 'clever' Damsgaard picked apart Man Utd",
-   "link": "https://www.bbc.co.uk/sport/football/videos/crlyeqw8ve0lo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-11-29T00:02:01+00:00",
-   "summary": "Danny Murphy and Kasper Schmeichel break down the starring role Mikkel Damsgaard played for Brentford in their 4-0 win at Manchester United in the Premier League.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/41d7/live/de7ef2d0-eb87-11f1-99b6-a35a62fa4264.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/41d7/live/de7ef2d0-eb87-11f1-99b6-a35a62fa4264.jpg"
-  },
-  {
-   "title": "Pochettino's Man Utd in crisis after Brentford battering",
-   "link": "https://www.bbc.co.uk/sport/football/videos/ckj05yl2lzgmo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-11-28T20:00:15+00:00",
-   "summary": "Manchester United lose back-to-back league games by four goals after being thumped by Brentford in Mauricio Pochettino's first Premier League game in charge at Old Trafford.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/70d2/live/05850bc0-eb5c-11f1-a094-5fdc692f3e33.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/70d2/live/05850bc0-eb5c-11f1-a094-5fdc692f3e33.jpg"
-  },
-  {
-   "title": "Brentford aim for 'special things' after ending 89-year Old Trafford wait",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cm782446d9n6o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-11-28T19:39:15+00:00",
-   "summary": "Brentford have set their sights on Europe after ending 89-year wait for away victory against Manchester United.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/ae77/live/3d63d8d0-eb54-11f1-99b6-a35a62fa4264.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ae77/live/3d63d8d0-eb54-11f1-99b6-a35a62fa4264.jpg"
-  },
-  {
-   "title": "A defence fit for relegation - no Man Utd honeymoon for Pochettino",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cq62pz0ew2kno?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-11-28T19:36:59+00:00",
-   "summary": "Mauricio Pochettino has suffered a nightmare start as Manchester United manager, conceding 10 goals in three matches. Is there a way out of this mess for the club?",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/335a/live/c5e0aaf0-eb5c-11f1-9cf7-135cfa88f02c.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/335a/live/c5e0aaf0-eb5c-11f1-9cf7-135cfa88f02c.jpg"
-  },
-  {
-   "title": "Whose Man Utd days look numbered? Player ratings v Brentford",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c6x2wjegj9nko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-11-28T17:04:43+00:00",
-   "summary": "Callum Wilson scored twice as Brentford secured their first victory at Old Trafford since 1937 and kept Manchester United in relegation trouble - how they rated.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/3612/live/98295210-eb4d-11f1-99b6-a35a62fa4264.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3612/live/98295210-eb4d-11f1-99b6-a35a62fa4264.jpg"
   }
  ]
 }
