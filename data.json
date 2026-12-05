@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T00:53:49.001265+00:00",
+ "updated": "2026-12-05T15:31:20.945560+00:00",
  "note": null,
  "quota_remaining": 99,
  "odds_quota_remaining": null,
@@ -2072,6 +2072,276 @@
  "picks": [],
  "news": [
   {
+   "title": "Chelsea's 'most complete' performance of season - Alonso",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cqdj1nvx84mjo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-05T15:12:29+00:00",
+   "summary": "Chelsea manager Xabi Alonso says his sides 3-0 victory over Liverpool was their \"most complete performance\" of the season.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/8b6c/live/6b001a10-f0bd-11f1-99a1-253766e7ad8b.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8b6c/live/6b001a10-f0bd-11f1-99a1-253766e7ad8b.jpg"
+  },
+  {
+   "title": "First-half display not at expected 'standards' - Iraola",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cvlyj5dp04peo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-05T15:04:48+00:00",
+   "summary": "Liverpool manager Andoni Iraola admits his side's performance in the first half was not up to the \"standards\" expected after they lost 3-0 against Chelsea at Stamford Bridge.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/2bb6/live/60ebe920-f0bb-11f1-a094-5fdc692f3e33.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2bb6/live/60ebe920-f0bb-11f1-a094-5fdc692f3e33.jpg"
+  },
+  {
+   "title": "Man United confirm Coventry clash kickoff delayed, fans blocking team from leaving Carrington",
+   "link": "https://www.espn.com/soccer/story/_/id/50691496/man-united-carrington-protest-coventry-premier-league",
+   "source": "ESPN",
+   "published": "2026-12-05T15:00:15+00:00",
+   "summary": "Manchester United's Premier League clash with Coventry on Saturday has been delayed, the club has confirmed, as protesting United fans have been preventing players and staff fro...",
+   "image": null,
+   "image_fallback": null
+  },
+  {
+   "title": "Premier League live updates: Protests delay Man United game",
+   "link": "https://www.espn.com/soccer/story/_/id/50677506/premier-league-live-updates-chelsea-liverpool-manchester-united",
+   "source": "ESPN",
+   "published": "2026-12-05T15:00:15+00:00",
+   "summary": "Manchester United's clash with Coventry has been delayed over fan protests at the club's training ground.",
+   "image": null,
+   "image_fallback": null
+  },
+  {
+   "title": "Nightmare for Barcola and Caicedo runs show - Chelsea v Liverpool player ratings",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c3pw40qpy217o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-05T14:34:01+00:00",
+   "summary": "Chelsea beat 10-man Liverpool 3-0 thanks to goals from Moises Caicedo, Emmanuel Emegha and Estevao - here's how we rated the players, and how you rated them.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/bd48/live/bf37d490-f0b5-11f1-a018-a520eb14a056.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bd48/live/bf37d490-f0b5-11f1-a018-a520eb14a056.jpg"
+  },
+  {
+   "title": "Chelsea thrash Liverpool after Barcola is sent off",
+   "link": "https://www.skysports.com/football/chelsea-vs-liverpool/report/559577",
+   "source": "Sky Sports",
+   "published": "2026-12-05T14:30:00+00:00",
+   "summary": "Chelsea thrashed 10-man Liverpool 3-0 as they made it back-to-back Premier League home wins under Xabi Alonso for the first time in style.",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-moises-caicedo-chelsea_7424889.jpg?20261205130308",
+   "image_fallback": null
+  },
+  {
+   "title": "Bournemouth vs Hull LIVE!",
+   "link": "https://www.skysports.com/football/bournemouth-vs-hull-city/live/559575",
+   "source": "Sky Sports",
+   "published": "2026-12-05T13:30:00+00:00",
+   "summary": "",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-brooke-norton-cuffy_7425076.jpg?20261205150935",
+   "image_fallback": null
+  },
+  {
+   "title": "Mateta rifles Palace ahead with super strike at Villa LIVE!",
+   "link": "https://www.skysports.com/football/aston-villa-vs-crystal-palace/live/559574",
+   "source": "Sky Sports",
+   "published": "2026-12-05T13:30:00+00:00",
+   "summary": "",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-jean-philippe-mateta_7425105.jpg?20261205152104",
+   "image_fallback": null
+  },
+  {
+   "title": "Calvert-Lewin smashes Leeds ahead vs Ipswich LIVE!",
+   "link": "https://www.skysports.com/football/leeds-united-vs-ipswich-town/live/559579",
+   "source": "Sky Sports",
+   "published": "2026-12-05T13:30:00+00:00",
+   "summary": "",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-dominic-calvert-lewin_7425087.jpg?20261205151202",
+   "image_fallback": null
+  },
+  {
+   "title": "Celtic vs St Johnstone LIVE!",
+   "link": "https://www.skysports.com/football/celtic-vs-st-johnstone/live/558430",
+   "source": "Sky Sports",
+   "published": "2026-12-05T13:30:00+00:00",
+   "summary": "",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-celtic-st-johnstone_7425085.jpg?20261205151432",
+   "image_fallback": null
+  },
+  {
+   "title": "Man Utd team bus slowly leaving Carrington with kick-off DELAYED LIVE!",
+   "link": "https://www.skysports.com/football/manchester-united-vs-coventry-city/live/559580",
+   "source": "Sky Sports",
+   "published": "2026-12-05T13:00:00+00:00",
+   "summary": "",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-manchester-united_7424982.jpg?20261205142656",
+   "image_fallback": null
+  },
+  {
+   "title": "Man Utd kick-off 'delayed' after team bus blocked by protesters",
+   "link": "https://www.skysports.com/football/news/12040/13620240/man-utd-protesters-stop-team-bus-leaving-carrington-in-effort-to-see-coventry-game-called-off",
+   "source": "Sky Sports",
+   "published": "2026-12-05T12:54:00+00:00",
+   "summary": "Man Utd's scheduled Premier League game with Coventry has been delayed after a group of protesters angry at the club's direction stopped the team bus from leaving their Carringt...",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-man-utd-protestors_7424895.jpg?20261205131329",
+   "image_fallback": null
+  },
+  {
+   "title": "Emma Hayes says 'developing' USWNT ready to rebound after Jamaica shock",
+   "link": "https://www.espn.com/soccer/story/_/id/50689315/hayes-says-developing-uswnt-ready-rebound-jamaica-shock",
+   "source": "ESPN",
+   "published": "2026-12-05T12:46:40+00:00",
+   "summary": "U.S. women's national team coach Emma Hayes said her team needs to show resilience against Mexico on Saturday to put the historic 1-0 loss to Jamaica behind them.",
+   "image": null,
+   "image_fallback": null
+  },
+  {
+   "title": "USL team Oakland Roots ceases operations, won't compete in 2027 season",
+   "link": "https://www.espn.com/soccer/story/_/id/50686680/usl-oakland-roots-cease-operations",
+   "source": "ESPN",
+   "published": "2026-12-05T12:46:40+00:00",
+   "summary": "USL Championship side Oakland Roots has ceased operations the league and team announced on Friday.",
+   "image": null,
+   "image_fallback": null
+  },
+  {
+   "title": "Ronaldo scores Al Nassr winner, moves closer to 1000-goal mark",
+   "link": "https://www.espn.com/soccer/story/_/id/50687251/cristiano-ronaldo-al-nassr-1000-goals",
+   "source": "ESPN",
+   "published": "2026-12-05T12:46:40+00:00",
+   "summary": "Cristiano Ronaldo scored the only goal of the game as Al-Nassr earned a 1-0 win over Saudi Pro League title rivals Al Qadsiah.",
+   "image": null,
+   "image_fallback": null
+  },
+  {
+   "title": "Pochettino says he doesn't have 'magic touch' to turn Man United around",
+   "link": "https://www.espn.com/soccer/story/_/id/50684410/pochettino-no-magic-touch-turn-manchester-united-around",
+   "source": "ESPN",
+   "published": "2026-12-05T12:46:40+00:00",
+   "summary": "Mauricio Pochettino has said he doesn't have a \"magic touch\" and insists it will take time to turn things around at Manchester United.",
+   "image": null,
+   "image_fallback": null
+  },
+  {
+   "title": "Third-choice keeper Ulreich's heroics send depleted Bayern top of Bundesliga",
+   "link": "https://www.espn.com/soccer/story/_/id/50687523/ulreich-heroics-send-depleted-bayern-top-bundesliga",
+   "source": "ESPN",
+   "published": "2026-12-05T12:46:40+00:00",
+   "summary": "Third-choice goalkeeper Sven Ulreich delivered a man-of-the-match performance on a rare start as Bayern Munich earned a hard-fought 1-0 victory against promoted Paderborn on Fri...",
+   "image": null,
+   "image_fallback": null
+  },
+  {
+   "title": "LAFC names Wilfried Nancy manager after MLS playoffs exit",
+   "link": "https://www.espn.com/soccer/story/_/id/50684937/los-angeles-fc-names-wilfried-nancy-manager",
+   "source": "ESPN",
+   "published": "2026-12-05T12:46:40+00:00",
+   "summary": "Los Angeles FC has named Wilfried Nancy as its new manager the club announced on Friday.",
+   "image": null,
+   "image_fallback": null
+  },
+  {
+   "title": "Neymar \"much more at ease\" after World Cup without Brazil selection tension",
+   "link": "https://www.espn.com/soccer/story/_/id/50687089/neymar-brazil-world-cup-santos",
+   "source": "ESPN",
+   "published": "2026-12-05T12:46:40+00:00",
+   "summary": "Neymar has said feels \"much more at ease\" after the World Cup with the anxiety around not being selected for Brazil no longer present.",
+   "image": null,
+   "image_fallback": null
+  },
+  {
+   "title": "🤔Why the 200th Arsenal vs. Spurs clash is only the 192nd North London derby",
+   "link": "https://www.espn.com/soccer/story/_/id/50663565/arsenal-tottenham-hotspur-north-london-derby",
+   "source": "ESPN",
+   "published": "2026-12-05T12:46:40+00:00",
+   "summary": "Tottenham Hotspur host Arsenal on Sunday in the 200th competitive match between the two clubs. So why isn't it the 200th North London derby?",
+   "image": null,
+   "image_fallback": null
+  },
+  {
+   "title": "Wolves cruising vs Southampton - and on course for top spot LIVE!",
+   "link": "https://www.skysports.com/football/wolverhampton-wanderers-vs-southampton/live/560725",
+   "source": "Sky Sports",
+   "published": "2026-12-05T12:00:00+00:00",
+   "summary": "",
+   "image": "https://e1.365dm.com/26/11/1920x1080/skysports-wolves-fc_7412492.jpg?20261121161345",
+   "image_fallback": null
+  },
+  {
+   "title": "Burn extends Newcastle deal until summer of 2028",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cwzr50y6yj8do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-05T11:41:23+00:00",
+   "summary": "Newcastle United captain Dan Burn signs a new contract with the club until the summer of 2028.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/b23a/live/8ec96110-f09d-11f1-b498-15026952acad.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b23a/live/8ec96110-f09d-11f1-b498-15026952acad.jpg"
+  },
+  {
+   "title": "Man United's January transfer targets assessed: Who could help avoid relegation?",
+   "link": "https://www.espn.com/soccer/story/_/id/50673819/manchester-united-premier-league-relegation-transfers-january",
+   "source": "ESPN",
+   "published": "2026-12-05T11:32:35+00:00",
+   "summary": "Manchester United are battling against relegation and need to use the January transfer window to land a center back, left back and forward. But which of those linked could work...",
+   "image": null,
+   "image_fallback": null
+  },
+  {
+   "title": "Pochettino's Manchester United nightmare is only getting worse",
+   "link": "https://www.espn.com/soccer/story/_/id/50668931/manchester-united-pochettino-crisis-premier-league",
+   "source": "ESPN",
+   "published": "2026-12-05T11:32:34+00:00",
+   "summary": "Mauricio Pochettino's poor start has compounded United's relegation fears.",
+   "image": null,
+   "image_fallback": null
+  },
+  {
+   "title": "Wales eyeing history again in World Cup bid",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cm9q8p3ewynvo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-05T10:06:03+00:00",
+   "summary": "Two years since securing qualification to a first major tournament, Wales have their eyes on history once more against Norway in Oslo.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/3ff2/live/d81f8e20-f007-11f1-8975-399a36592ce4.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3ff2/live/d81f8e20-f007-11f1-8975-399a36592ce4.jpg"
+  },
+  {
+   "title": "Toone's England comeback a show of character",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-05T08:00:37+00:00",
+   "summary": "Ella Toone's character was tested when she was left out of the England's squad for the Women's World Cup play-offs against Greece in October - but she is back, and thriving.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/a112/live/f53387d0-efff-11f1-8e99-17a57ee02872.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a112/live/f53387d0-efff-11f1-8e99-17a57ee02872.jpg"
+  },
+  {
+   "title": "Man-management is harder without full control of your club - Pulis",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cqly4m78er66o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-05T07:12:34+00:00",
+   "summary": "BBC Sport columnist Tony Pulis explains why psychology and man-management is still a big part of being a manager, but is more difficult in the modern game.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/4493/live/2ec0d4a0-eefa-11f1-99b6-a35a62fa4264.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4493/live/2ec0d4a0-eefa-11f1-99b6-a35a62fa4264.jpg"
+  },
+  {
+   "title": "Goalkeepers Union! How Donnarumma uses his Man City mates to defy doubters",
+   "link": "https://www.skysports.com/football/news/12040/13620079/man-city-goalkeepers-interview-gianluigi-donnarumma-geronimo-rulli-and-marcus-bettinelli-discuss-how-they-drive-each-other-on",
+   "source": "Sky Sports",
+   "published": "2026-12-05T07:00:00+00:00",
+   "summary": "At every club, there is The Goalkeepers Union - a group of solidarity amongst the players tasked with keeping the ball out the net. Even at a club like Manchester City, where co...",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-man-city_7424527.jpg?20261204194911",
+   "image_fallback": null
+  },
+  {
+   "title": "Who am I? Plus today's other quizzes",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cr4gnv1ld82no?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-05T06:53:35+00:00",
+   "summary": "Test your football knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
+  },
+  {
+   "title": "From Anfield to Harvard: Origi on Liverpool and life after football",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cjy5x9rw9k59o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-05T06:47:58+00:00",
+   "summary": "Divock Origi has swapped football for Harvard. BBC Sport sits down with the former Liverpool forward.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/6482/live/a354dec0-ef26-11f1-9997-39ed46de714d.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6482/live/a354dec0-ef26-11f1-9997-39ed46de714d.jpg"
+  },
+  {
    "title": "MK Dons beat League One rivals Wycombe to reach FA Cup third round",
    "link": "https://www.bbc.co.uk/sport/football/videos/cjx2rx365g73o?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
@@ -2081,166 +2351,22 @@
    "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4078/live/198b1330-f02f-11f1-99a1-253766e7ad8b.jpg"
   },
   {
-   "title": "Papers: Real Madrid amused by Man Utd pursuit of highly-touted starlet",
-   "link": "https://www.skysports.com/football/news/12040/13620148/nico-paz-transfer-real-madrid-left-amused-by-man-utd-boss-mauricio-pochettinos-interest-in-como-star-paper-talk",
-   "source": "Sky Sports",
-   "published": "2026-12-04T23:00:00+00:00",
-   "summary": "The top stories and transfer rumours from Saturday's newspapers...",
-   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824",
-   "image_fallback": null
-  },
-  {
-   "title": "European giants eye Donnarumma - Saturday's gossip",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cwn70j4pnd5ko?at_medium=RSS&at_campaign=rss",
+   "title": "Bradford beat seventh-tier Wimborne to book third-round spot",
+   "link": "https://www.bbc.co.uk/sport/football/videos/c5j9mrk027ywo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
-   "published": "2026-12-04T22:51:24+00:00",
-   "summary": "Manchester City look to retain Gianluigi Donnarumma amid European interest, Liverpool weigh up whether to sign Ronald Araujo permanently and Napoli eye Aston Villa's Tammy Abraham.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/3ca0/live/dbff5c60-f033-11f1-99b6-a35a62fa4264.png",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3ca0/live/dbff5c60-f033-11f1-99b6-a35a62fa4264.png"
+   "published": "2026-12-04T23:23:04+00:00",
+   "summary": "Bradford City beat seventh-tier Wimborne Town 2-0 in the second round of the FA Cup to advance to the third round.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/2072/live/33cc4ec0-f030-11f1-99a1-253766e7ad8b.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2072/live/33cc4ec0-f030-11f1-99a1-253766e7ad8b.jpg"
   },
   {
-   "title": "Saudi official Alalshikh to revive interest in Derby takeover",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c6kgv15pvlddo?at_medium=RSS&at_campaign=rss",
+   "title": "Fans will start to trust me when Man Utd win games - Pochettino",
+   "link": "https://www.bbc.co.uk/sport/football/videos/c6zxv1xgyv08o?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
-   "published": "2026-12-04T21:58:19+00:00",
-   "summary": "Saudi Arabia government official Turki Alalshikh prepares to revive his interest in completing a takeover of Championship side Derby County.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/3144/live/4f65b840-94d4-11f1-8a9a-13c674e4e5fe.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3144/live/4f65b840-94d4-11f1-8a9a-13c674e4e5fe.jpg"
-  },
-  {
-   "title": "Bristol Rovers appoint Evatt as boss",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c9vg26kzxrpvo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-04T20:48:21+00:00",
-   "summary": "Bristol Rovers appoint Ian Evatt as their new head coach on a one-and-a-half-year deal.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/6d8b/live/af1ab240-f023-11f1-baaf-215dc37ff506.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6d8b/live/af1ab240-f023-11f1-baaf-215dc37ff506.jpg"
-  },
-  {
-   "title": "Andrews: How fearless Brentford are disrupting the elite",
-   "link": "https://www.skysports.com/football/news/12040/13619894/keith-andrews-exclusive-interview-how-fearless-brentford-are-disrupting-the-premier-leagues-elite",
-   "source": "Sky Sports",
-   "published": "2026-12-04T19:29:00+00:00",
-   "summary": "Keith Andrews cracks a smile when told that Brentford, riding high in sixth in the Premier League after thrashing Manchester United and holding champions Arsenal in their last t...",
-   "image": "https://e0.365dm.com/26/09/1920x1080/skysports-keith-andrews-brentford_7339692.jpg?20260903111725",
-   "image_fallback": null
-  },
-  {
-   "title": "Pochettino warns Fernandes to improve his 'manners' with referees",
-   "link": "https://www.skysports.com/football/news/12040/13620070/bruno-fernandes-mauricio-pochettino-tells-man-utd-captain-to-improve-his-manners-with-referees",
-   "source": "Sky Sports",
-   "published": "2026-12-04T19:02:00+00:00",
-   "summary": "Mauricio Pochettino has told Bruno Fernandes he needs to improve his \"manners\" when dealing with referees after the Manchester United captain was booked for dissent during Wedne...",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-bruno-fernandes-mauricio-pochettino_7424501.jpg?20261204191108",
-   "image_fallback": null
-  },
-  {
-   "title": "Sheffield United 1-1 West Ham highlights",
-   "link": "https://www.skysports.com/football/sheffield-united-vs-west-ham-united/live/560722",
-   "source": "Sky Sports",
-   "published": "2026-12-04T18:30:00+00:00",
-   "summary": "",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-japhet-tanganga-sheffield-united_7424622.jpg?20261204213757",
-   "image_fallback": null
-  },
-  {
-   "title": "De Zerbi: I was at Spurs' last win over Arsenal - and I want to repeat it",
-   "link": "https://www.skysports.com/football/news/12040/13620012/tottenham-vs-arsenal-roberto-de-zerbi-aiming-to-earn-spurs-first-win-over-north-london-rivals-in-four-years",
-   "source": "Sky Sports",
-   "published": "2026-12-04T17:00:00+00:00",
-   "summary": "It has been over four years since Tottenham last beat Arsenal.",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-premier-league-roberto-de-zerbi_7424337.jpg?20261204154535",
-   "image_fallback": null
-  },
-  {
-   "title": "No Italian scorer in Serie A - a quirk or a warning?",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c6ly5el9178do?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-04T16:26:00+00:00",
-   "summary": "No Italian scored in Serie A last weekend - but have the Azzurri actually found their world-class striker in Pio Esposito?",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/1012/live/91d121e0-efe4-11f1-aa70-5520e578d71a.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1012/live/91d121e0-efe4-11f1-aa70-5520e578d71a.jpg"
-  },
-  {
-   "title": "Wales ready to deliver in World Cup play-off",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cq5y13e901vxo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-04T16:19:28+00:00",
-   "summary": "Boss Rhian Wilkinson says Wales are \"ready to deliver\" in Saturday's Women's World Cup play-off semi-final second leg against Norway as they chase what would be the greatest res...",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/a91f/live/bb01ded0-efbf-11f1-a716-1bf9cf1a0445.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a91f/live/bb01ded0-efbf-11f1-a716-1bf9cf1a0445.jpg"
-  },
-  {
-   "title": "'No plans' to loan out teenager Dowman - Arteta",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c6pw4ng7kg15o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-04T16:00:12+00:00",
-   "summary": "Arsenal manager Mikel Arteta says \"there are no plans to do that\" when asked if the Premier League champions were looking to loan out teenage midfielder Max Dowman in the Januar...",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/5b3d/live/43ee4ff0-effa-11f1-9413-21c989950c18.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5b3d/live/43ee4ff0-effa-11f1-9413-21c989950c18.jpg"
-  },
-  {
-   "title": "O'Neill wants January signings to boost 'physically lightweight' Celtic",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cq8e053e8r33o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-04T15:37:59+00:00",
-   "summary": "Manager Martin O'Neill admits Celtic are \"little bit lightweight physically\" and that he hopes to make signings to address that in January.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/d55e/live/7cca6490-eff9-11f1-9413-21c989950c18.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d55e/live/7cca6490-eff9-11f1-9413-21c989950c18.jpg"
-  },
-  {
-   "title": "Fernandes needs to show calmness and manners with officials - Pochettino",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c6jd7jvv0k31o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-04T15:14:51+00:00",
-   "summary": "Manchester United manager Mauricio Pochettino calls on captain Bruno Fernandes to improve his manners and have some empathy with officials.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/d607/live/d955d820-efef-11f1-99b6-a35a62fa4264.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d607/live/d955d820-efef-11f1-99b6-a35a62fa4264.jpg"
-  },
-  {
-   "title": "Everton latest: No fresh injury concerns as Tarkowski serves final game of ban",
-   "link": "https://www.skysports.com/football/live-blog/12040/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-   "source": "Sky Sports",
-   "published": "2026-12-04T14:56:00+00:00",
-   "summary": "",
-   "image": "https://e0.365dm.com/26/08/1920x1080/skysports-everton-club-blog_7326698.jpg?20260820165259",
-   "image_fallback": null
-  },
-  {
-   "title": "Brentford latest: Thiago in 'really good place' to return for Man City visit",
-   "link": "https://www.skysports.com/football/live-blog/12040/13279280/brentford-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-   "source": "Sky Sports",
-   "published": "2026-12-04T14:49:00+00:00",
-   "summary": "",
-   "image": "https://e1.365dm.com/26/08/1920x1080/skysports-brentford-club-blog_7326692.jpg?20260820165049",
-   "image_fallback": null
-  },
-  {
-   "title": "England unthinkable without 150-cap Bronze",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmwy0ngz2yv8o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-04T13:37:14+00:00",
-   "summary": "Lucy Bronze is in line to make her 150th appearance for her country as England look to confirm their place in the 2027 Women's World Cup on Saturday.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/76ea/live/c737db50-efe2-11f1-aa70-5520e578d71a.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ea/live/c737db50-efe2-11f1-aa70-5520e578d71a.jpg"
-  },
-  {
-   "title": "The quickest FA Cup goal that will never be watched again",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c6z0knpdzvpyo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-04T06:35:58+00:00",
-   "summary": "Gareth Morris holds a special place in FA Cup folklore after scoring what is believed to be the quickest goal ever scored in the competition.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/dbb6/live/7e6245b0-ef14-11f1-99a1-253766e7ad8b.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbb6/live/7e6245b0-ef14-11f1-99a1-253766e7ad8b.jpg"
-  },
-  {
-   "title": "Who is talking rubbish? Sutton's predictions v Count Binface",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cr7821ved12po?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-03T22:53:08+00:00",
-   "summary": "BBC Sport football expert Chris Sutton takes on intergalactic space warrior Count Binface, plus the BBC readers and AI, with his predictions for this weekend's Premier League fi...",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/5c06/live/8e4eb520-ef24-11f1-99a1-253766e7ad8b.png",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5c06/live/8e4eb520-ef24-11f1-99a1-253766e7ad8b.png"
+   "published": "2026-12-04T18:49:00+00:00",
+   "summary": "Manchester United head coach Mauricio Pochettino accepts that some of the club's supporters \"don't trust\" him currently but says that will change when the Red Devils start to wi...",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/3c2c/live/12662e40-f012-11f1-99b6-a35a62fa4264.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3c2c/live/12662e40-f012-11f1-99b6-a35a62fa4264.jpg"
   }
  ]
 }
