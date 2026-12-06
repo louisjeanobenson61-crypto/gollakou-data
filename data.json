@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T23:59:52.400147+00:00",
+ "updated": "2026-12-06T15:34:09.502525+00:00",
  "note": null,
  "quota_remaining": 99,
  "odds_quota_remaining": null,
@@ -2072,22 +2072,121 @@
  "picks": [],
  "news": [
   {
-   "title": "The lowest-quality title race in years? Man City and Co stumble again",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c63rgz3wpz4ro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-05T23:50:16+00:00",
-   "summary": "Brentford 1-1 Man City: Premier League title chasing pack continue to falter",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/2ba0/live/2f1c3650-f103-11f1-a267-754a38a41733.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2ba0/live/2f1c3650-f103-11f1-a267-754a38a41733.jpg"
+   "title": "Dedic gives away penalty and shown red as Sunderland lead at Newcastle LIVE!",
+   "link": "https://www.skysports.com/football/newcastle-united-vs-sunderland/live/559581",
+   "source": "Sky Sports",
+   "published": "2026-12-06T14:09:00+00:00",
+   "summary": "",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-trai-hume-sunderland_7426168.jpg?20261206145702",
+   "image_fallback": null
   },
   {
-   "title": "Chaos, confusion and a game that nearly didn't happen",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cj62pdvd1zyeo?at_medium=RSS&at_campaign=rss",
+   "title": "All you need to know about 2027 Women's World Cup",
+   "link": "https://www.bbc.co.uk/sport/football/articles/clyk6wpppxeo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
-   "published": "2026-12-05T22:58:35+00:00",
-   "summary": "Manchester United's players were stuck on buses for three-and-a-half hours during a fan protest that almost caused their Premier League match against Coventry to be called off.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/2b8c/live/543f0d50-f0f8-11f1-9ead-8bd38ce17237.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2b8c/live/543f0d50-f0f8-11f1-9ead-8bd38ce17237.jpg"
+   "published": "2026-12-06T14:08:57+00:00",
+   "summary": "Our Ask Me Anything team take a look at everything you need to know for the 2027 Women's World Cup.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/8e31/live/c93680b0-a99c-11f0-928c-71dbb8619e94.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8e31/live/c93680b0-a99c-11f0-928c-71dbb8619e94.jpg"
+  },
+  {
+   "title": "Premier League releases full judgement behind Man City guilty verdict",
+   "link": "https://www.skysports.com/football/news/12040/13620767/premier-league-releases-full-written-reasons-of-man-city-charges-guilty-verdict-judgement",
+   "source": "Sky Sports",
+   "published": "2026-12-06T13:50:00+00:00",
+   "summary": "The Premier League has released the full written reasons behind an independent commission finding Manchester City guilty of more than 100 charges related to financial breaches a...",
+   "image": "https://e2.365dm.com/26/09/1920x1080/skysports-manchester-city-premier-league_7365013.jpg?20260930153110",
+   "image_fallback": null
+  },
+  {
+   "title": "Man City latest: Club release statement in response to full written reasons",
+   "link": "https://www.skysports.com/football/live-blog/12040/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "source": "Sky Sports",
+   "published": "2026-12-06T13:50:00+00:00",
+   "summary": "",
+   "image": "https://e1.365dm.com/26/08/1920x1080/skysports-man-city-club-blog_7326702.jpg?20260820165453",
+   "image_fallback": null
+  },
+  {
+   "title": "Written reasons of Man City charges guilty verdict published LIVE!",
+   "link": "https://www.skysports.com/football/live-blog/12040/13593363/man-city-charges-latest-live-updates-appeal-news-and-reaction-after-guilty-verdict-from-independent-commission",
+   "source": "Sky Sports",
+   "published": "2026-12-06T13:00:00+00:00",
+   "summary": "",
+   "image": "https://e2.365dm.com/26/09/1920x1080/skysports-manchester-city-etihad-stadium_7364320.jpg?20260929171432",
+   "image_fallback": null
+  },
+  {
+   "title": "Glazer 'doesn't blame' fans for frustration, but what next for Man Utd?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cky86l6qynnno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-06T11:59:19+00:00",
+   "summary": "Manchester United co-chair Avi Glazer speaks about the protests that caused Saturday's Premier League clash with Coventry to be delayed by 95 minutes.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/c650/live/8d5b7b50-f170-11f1-b77b-cf755c7e0b43.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c650/live/8d5b7b50-f170-11f1-b77b-cf755c7e0b43.jpg"
+  },
+  {
+   "title": "What does missing World Cup mean for women's football in Scotland?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c8n506dnegd6o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-06T11:31:32+00:00",
+   "summary": "Amy Canavan explores the ramifications as a campaign full of promise ends in familiar frustration, with Scotland missing out on a place at the Women's World Cup.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/ec80/live/ba2f6330-f0e9-11f1-9615-5dbe8274acae.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ec80/live/ba2f6330-f0e9-11f1-9615-5dbe8274acae.jpg"
+  },
+  {
+   "title": "Burnley 1-1 Preston highlights",
+   "link": "https://www.skysports.com/football/burnley-vs-preston-north-end/live/560716",
+   "source": "Sky Sports",
+   "published": "2026-12-06T11:30:00+00:00",
+   "summary": "",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-alfie-devine-preston-north-end_7426060.jpg?20261206135155",
+   "image_fallback": null
+  },
+  {
+   "title": "Papers: Foden could leave Man City in January",
+   "link": "https://www.skysports.com/football/news/12040/13620661/xxxx-paper-talk",
+   "source": "Sky Sports",
+   "published": "2026-12-06T09:35:00+00:00",
+   "summary": "The top stories and transfer rumours from Sunday's newspapers...",
+   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824",
+   "image_fallback": null
+  },
+  {
+   "title": "Plymouth Parkway - a Middle East takeover without the millions",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cqj9m7zvpk2mo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-06T08:35:58+00:00",
+   "summary": "Plymouth Parkway's Kuwaiti owner Muizz Mirza tells BBC Sport why he feels his model for the club will bring success.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/646e/live/b7ab0560-eccf-11f1-9bde-a990e3a760d4.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/646e/live/b7ab0560-eccf-11f1-9bde-a990e3a760d4.jpg"
+  },
+  {
+   "title": "Wales feel the pain at someone else's party",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cq4gnjvmw2r2o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-06T08:22:02+00:00",
+   "summary": "Two years after making history in Dublin, Wales are back facing the pain of missing out after a Women's World Cup play-off thrashing in Norway.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/8fc2/live/41064ce0-f147-11f1-8083-ab8aa3acf894.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8fc2/live/41064ce0-f147-11f1-8083-ab8aa3acf894.jpg"
+  },
+  {
+   "title": "How Republic of Ireland went from 'getting it wrong' to World Cup",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmvg25j4g0jwo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-06T08:16:02+00:00",
+   "summary": "Republic of Ireland manager Carla Ward and captain Katie McCabe reflect on leading the Irish to a second successive World Cup after a 3-0 aggregate win against Poland in their p...",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/cc87/live/1470bfe0-f105-11f1-881a-0f11ae8a8f1e.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc87/live/1470bfe0-f105-11f1-881a-0f11ae8a8f1e.jpg"
+  },
+  {
+   "title": "Why Euro 2028 draw is so complicated - and what it means for the co-hosts",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmx27ewxx1y5o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-06T06:23:39+00:00",
+   "summary": "The Euro 2028 qualifying draw takes place on Sunday - and it promises to be one of the most complicated there has ever been.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/5dd9/live/4e5c8230-efc4-11f1-a716-1bf9cf1a0445.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5dd9/live/4e5c8230-efc4-11f1-a716-1bf9cf1a0445.jpg"
   },
   {
    "title": "Calvert-Lewin double sees Leeds overcome Ipswich",
@@ -2144,147 +2243,21 @@
    "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9446/live/57490d40-f0dd-11f1-99a1-253766e7ad8b.jpg"
   },
   {
-   "title": "Brentford hit back again as Man City miss chance to cut Arsenal's lead to one point",
-   "link": "https://www.skysports.com/football/brentford-vs-manchester-city/report/559576",
+   "title": "Spurs vs Arsenal team news LIVE!",
+   "link": "https://www.skysports.com/football/tottenham-hotspur-vs-arsenal/live/559583",
    "source": "Sky Sports",
-   "published": "2026-12-05T22:00:00+00:00",
-   "summary": "Man City missed the chance to cut Arsenal's lead at the top of the Premier League to a single point as Brentford hit back late on to earn a 1-1 draw.",
-   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-brentford-igor-thiago_7425700.jpg?20261205215445",
-   "image_fallback": null
-  },
-  {
-   "title": "Anderson shines as Igor Thiago gets reward - player ratings for Brentford v Man City",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cm2kl89ge30eo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-05T21:58:18+00:00",
-   "summary": "How Brentford and Manchester City's players rated in their 1-1 Premier League draw.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/ee63/live/c1a33f60-f0ee-11f1-bf3d-334a97efb5ce.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ee63/live/c1a33f60-f0ee-11f1-bf3d-334a97efb5ce.jpg"
-  },
-  {
-   "title": "Brighton latest: Hurzeler: No panic over goal drought",
-   "link": "https://www.skysports.com/football/live-blog/12040/13279295/brighton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-   "source": "Sky Sports",
-   "published": "2026-12-05T21:00:00+00:00",
+   "published": "2026-12-03T11:38:00+00:00",
    "summary": "",
-   "image": "https://e1.365dm.com/26/08/1920x1080/skysports-brighton-club-blog_7326693.jpg?20260820165121",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-spurs-arsenal-premier-league_7421657.jpg?20261201175539",
    "image_fallback": null
   },
   {
-   "title": "Why latest Scotland heartache feels different for 'numb' Cuthbert",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c64gn54w8r4do?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-05T20:45:30+00:00",
-   "summary": "Scotland's latest play-off pain feels \"different\", according to a \"numb\" Erin Cuthbert, after hopes of reaching the 2027 Women's World Cup are ended by Sweden.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/540d/live/89d1e0d0-f0eb-11f1-9615-5dbe8274acae.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/540d/live/89d1e0d0-f0eb-11f1-9615-5dbe8274acae.jpg"
-  },
-  {
-   "title": "'People wrote me off' - critics fuel Calvert-Lewin's Leeds revival",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c5y4jwxkmr74o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-05T20:32:02+00:00",
-   "summary": "When Dominic Calvert-Lewin arrived at Elland Road in August 2025, few could have imagined that he would transform Leeds' fortunes or earn an England recall.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/9669/live/11167bb0-f0e1-11f1-9e7a-2f3e6e7f1688.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9669/live/11167bb0-f0e1-11f1-9e7a-2f3e6e7f1688.jpg"
-  },
-  {
-   "title": "Man Utd protests explained: Background, impact and what's next",
-   "link": "https://www.skysports.com/football/news/12040/13620538/man-utd-protests-why-chaotic-scenes-represent-significant-development-for-clubs-ownership",
+   "title": "Dewsbury-Hall restores Everton's lead against Fulham LIVE!",
+   "link": "https://www.skysports.com/football/everton-vs-fulham/live/559578",
    "source": "Sky Sports",
-   "published": "2026-12-05T20:30:00+00:00",
-   "summary": "Manchester United fans have been protesting against their owners for 21 years but the chaotic scenes at Carrington on Saturday represent a significant development in their ongoi...",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-man-utd-manchester-united_7425506.jpg?20261205185003",
-   "image_fallback": null
-  },
-  {
-   "title": "Stalwarts McGregor & Forrest 'massive' for Celtic - but where is Hassan?",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c6zjr1mw81rjo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-05T20:17:11+00:00",
-   "summary": "Celtic manager Martin O'Neill hails the influence of club stalwarts James Forrest and Callum McGregor after both score in Saturday's comprehensive 5-1 win over St Johnstone.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/d457/live/8818e0d0-f0d8-11f1-9e7a-2f3e6e7f1688.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d457/live/8818e0d0-f0d8-11f1-9e7a-2f3e6e7f1688.jpg"
-  },
-  {
-   "title": "200 days until Women's World Cup 2027: What shape are England in?",
-   "link": "https://www.skysports.com/football/news/12040/13619847/england-verdict-200-days-until-the-start-of-world-cup-2027-in-brazil-how-are-the-lionesses-shaping-up",
-   "source": "Sky Sports",
-   "published": "2026-12-05T20:10:00+00:00",
-   "summary": "England have secured their place at World Cup 2027. With 200 days until the tournament starts in Brazil, what shape is Sarina Wiegman's squad in and are they well-placed to go d...",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-sarina-wiegman-england-women_7425598.jpg?20261205200852",
-   "image_fallback": null
-  },
-  {
-   "title": "Poch vows to build bridges with fans after latest chapter in Man Utd chaos",
-   "link": "https://www.skysports.com/football/news/12040/13620580/mauricio-pochettino-expresses-desire-to-build-bridges-between-man-utd-and-fans-after-training-ground-protest",
-   "source": "Sky Sports",
-   "published": "2026-12-05T20:07:00+00:00",
-   "summary": "Mauricio Pochettino said it is his job to build bridges between the club's hierarchy and fans in response to the protests that delayed Manchester United's 3-1 win over Coventry.",
-   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-maurico-pochettino_7425651.jpg?20261205211456",
-   "image_fallback": null
-  },
-  {
-   "title": "Ireland seal 2027 Women's World Cup spot",
-   "link": "https://www.skysports.com/football/news/12040/13620577/womens-world-cup-anna-patten-and-emily-murphy-send-ireland-through",
-   "source": "Sky Sports",
-   "published": "2026-12-05T20:04:00+00:00",
-   "summary": "The Republic of Ireland are through to their second consecutive Women's World Cup as a record crowd in Dublin enjoyed a 2-0 win over Poland that wrapped up a 3-0 aggregate win.",
-   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-football-world-cup_7425605.png?20261205201751",
-   "image_fallback": null
-  },
-  {
-   "title": "Hearts stretch winning run with rampant win at St Mirren",
-   "link": "https://www.skysports.com/football/st-mirren-vs-hearts/report/558434",
-   "source": "Sky Sports",
-   "published": "2026-12-05T20:00:00+00:00",
-   "summary": "Hearts continued their superb scoring form to stay in the Scottish Premiership title hunt with a 5-0 thrashing of St Mirren.",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-hearts-josh-mcpake_7425546.jpg?20261205192522",
-   "image_fallback": null
-  },
-  {
-   "title": "Wiegman building England 2.0 as World Cup beckons",
-   "link": "https://www.bbc.co.uk/sport/football/articles/ckge3z3j1y47o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-05T19:31:15+00:00",
-   "summary": "England's spot at the 2027 Women's World Cup is secure but how has manager Sarina Wiegman been evolving the squad in preparation for it?",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/0751/live/ea99bf30-f0d9-11f1-9e7a-2f3e6e7f1688.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0751/live/ea99bf30-f0d9-11f1-9e7a-2f3e6e7f1688.jpg"
-  },
-  {
-   "title": "Brighton held at Forest and now four PL games without a win",
-   "link": "https://www.skysports.com/football/nottingham-forest-vs-brighton-and-hove-albion/report/559582",
-   "source": "Sky Sports",
-   "published": "2026-12-05T19:30:00+00:00",
-   "summary": "Nottingham Forest and Brighton had to settle for a point apiece after an entertaining goalless draw at the City Ground.",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-ryan-yates-pascal-gross_7425413.jpg?20261205173913",
-   "image_fallback": null
-  },
-  {
-   "title": "Man Utd earn first win under Pochettino after protests delay game vs Coventry",
-   "link": "https://www.skysports.com/football/manchester-united-vs-coventry-city/report/559580",
-   "source": "Sky Sports",
-   "published": "2026-12-05T18:35:00+00:00",
-   "summary": "Manchester United ended their 11-game winless run with a 3-1 victory over Coventry at Old Trafford despite fan protests delaying the kick-off time.",
-   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-matheus-cunha-man-utd_7425291.jpg?20261205164856",
-   "image_fallback": null
-  },
-  {
-   "title": "Hits and misses: Caicedo energises Chelsea while Liverpool's progress stalls",
-   "link": "https://www.skysports.com/football/news/12040/13620207/moises-caicedo-energises-chelsea-as-andoni-iraolas-liverpool-stall-amid-squad-depth-issues-premier-league-hits-and-misses",
-   "source": "Sky Sports",
-   "published": "2026-12-05T18:00:00+00:00",
+   "published": "2026-12-03T11:21:00+00:00",
    "summary": "",
-   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-premier-league-hits_7425565.jpg?20261205194120",
-   "image_fallback": null
-  },
-  {
-   "title": "Forrest scores in 18th consecutive season as Celtic return top",
-   "link": "https://www.skysports.com/football/celtic-vs-st-johnstone/report/558430",
-   "source": "Sky Sports",
-   "published": "2026-12-05T17:09:00+00:00",
-   "summary": "James Forrest scored for an 18th consecutive season as Celtic stormed back to the top of the Scottish Premiership with a dominant 5-1 win against St Johnstone.",
-   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-celtic-james-forrest_7425324.jpg?20261205174635",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-hugo-larsson-fulham_7426129.jpg?20261206143247",
    "image_fallback": null
   }
  ]
