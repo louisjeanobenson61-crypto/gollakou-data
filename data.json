@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T03:41:13.261697+00:00",
+ "updated": "2026-12-09T20:44:51.179199+00:00",
  "note": null,
  "quota_remaining": 99,
  "odds_quota_remaining": null,
@@ -2072,274 +2072,148 @@
  "picks": [],
  "news": [
   {
-   "title": "Højlund appears to shush manager Allegri after scoring in Napoli win",
-   "link": "https://www.espn.com/soccer/story/_/id/50725514/hojlund-shush-allegri-napoli-win",
-   "source": "ESPN",
-   "published": "2026-12-09T00:32:39+00:00",
-   "summary": "Rasmus Højlund appeared to issue a rebuke to his coach after opening the scoring for Napoli against Club Brugge in the Champions League on Tuesday.",
-   "image": null,
-   "image_fallback": null
-  },
-  {
-   "title": "'Greedy' Wrexham eager for more after closing in on Championship playoff places",
-   "link": "https://www.espn.com/soccer/story/_/id/50726218/wrexham-greedy-championship-playoff-places",
-   "source": "ESPN",
-   "published": "2026-12-09T00:32:39+00:00",
-   "summary": "Wrexham coach David Jones said his side are \"greedy\" and want more after George Thomason's spectacular strike and a late header from Jacques Ekomie gave the Dragons a 2-0 victor...",
-   "image": null,
-   "image_fallback": null
-  },
-  {
-   "title": "Man City chief issues defiant response to damning report on financial breaches",
-   "link": "https://www.espn.com/soccer/story/_/id/50724243/man-city-ceo-ferran-soriano-premier-league-report-financial",
-   "source": "ESPN",
-   "published": "2026-12-09T00:32:39+00:00",
-   "summary": "Manchester City CEO Ferran Soriano said he is not concerned about potential sanctions after the release of a full report on alleged financial rule-breaking.",
-   "image": null,
-   "image_fallback": null
-  },
-  {
-   "title": "'All good kid': Ronaldo forgives teammate who denied star 989th goal",
-   "link": "https://www.espn.com/soccer/story/_/id/50725642/cristiano-ronaldo-al-nassr-goal-teammate-sorry",
-   "source": "ESPN",
-   "published": "2026-12-09T00:32:38+00:00",
-   "summary": "Cristiano Ronaldo went without a goal on Tuesday in Qatar, but Al Nassr still beat Al-Gharafa 3-1 in the AFC Champions League Elite clash.",
-   "image": null,
-   "image_fallback": null
-  },
-  {
-   "title": "Rodri calls Barça win over former team Man City 'special' and 'emotional'",
-   "link": "https://www.espn.com/soccer/story/_/id/50726043/rodri-barcelona-manchester-city-champions-league",
-   "source": "ESPN",
-   "published": "2026-12-09T00:32:38+00:00",
-   "summary": "null",
-   "image": null,
-   "image_fallback": null
-  },
-  {
-   "title": "'Adapt to circumstances': Man United arrive early for UCL draw after fan protests",
-   "link": "https://www.espn.com/soccer/story/_/id/50724003/man-united-rb-leipzig-champions-league-fan-protests-delay",
-   "source": "ESPN",
-   "published": "2026-12-09T00:32:38+00:00",
-   "summary": "Manchester United changed their pre-match preparations for the Champions League draw against RB Leipzig after fan protests disrupted the build-up to their win over Coventry.",
-   "image": null,
-   "image_fallback": null
-  },
-  {
-   "title": "Home humiliation: Bayern lose historic UCL marks in 5-3 shocker to Slavia",
-   "link": "https://www.espn.com/soccer/story/_/id/50726016/bayern-munich-humiliated-home-champions-league-historic",
-   "source": "ESPN",
-   "published": "2026-12-09T00:32:38+00:00",
-   "summary": "Bayern Munich's Champions League home unbeaten record ended Tuesday after Slavia Prague stunned the European powerhouse 5-3 at the Allianz Arena.",
-   "image": null,
-   "image_fallback": null
-  },
-  {
-   "title": "Sources: Ex-Galaxy, Ireland star Keane top candidate for NYCFC coach job",
-   "link": "https://www.espn.com/soccer/story/_/id/50723774/nycfc-robbie-keane-coach-head-coach-mls",
-   "source": "ESPN",
-   "published": "2026-12-09T00:32:38+00:00",
-   "summary": "Former LA Galaxy and Republic of Ireland star Robbie Keane is the leading candidate to become New York City FC's new head coach, sources confirmed to ESPN.",
-   "image": null,
-   "image_fallback": null
-  },
-  {
-   "title": "🤯 Lionel Messi has his own Barbie",
-   "link": "https://www.espn.com/soccer/story/_/id/50724347/lionel-messi-barbie-kenbassador",
-   "source": "ESPN",
-   "published": "2026-12-09T00:32:38+00:00",
-   "summary": "You've watched Lionel Messi for years, but now you can bring him home with you in a brand-new way: as a Barbie doll.",
-   "image": null,
-   "image_fallback": null
-  },
-  {
-   "title": "Rodri reminds Man City what they lost as Barcelona earn statement win",
-   "link": "https://www.espn.com/soccer/story/_/id/50724810/rodri-man-city-barcelona-champions-league",
-   "source": "ESPN",
-   "published": "2026-12-09T00:28:14+00:00",
-   "summary": "Man City's three big-money midfield signings weren't enough to replace Rodri, who ran the show for Barcelona in a hard-fought Champions League win.",
-   "image": null,
-   "image_fallback": null
-  },
-  {
-   "title": "Man United's relegation scrap takes precedence over Champions League draw",
-   "link": "https://www.espn.com/soccer/story/_/id/50726029/manchester-united-champions-league-mauricio-pochettino",
-   "source": "ESPN",
-   "published": "2026-12-09T00:28:14+00:00",
-   "summary": "null",
-   "image": null,
-   "image_fallback": null
-  },
-  {
-   "title": "Loss to Barca shows how Man City have fallen behind - and they could fall further",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c6j9mpvgwd9eo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-09T00:07:34+00:00",
-   "summary": "Manchester City's Champions League defeat at Barcelona highlights how they have fallen behind Europe's elite and that gap could widen depending on the outcome of their financial...",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/27cd/live/d8ee4230-f35c-11f1-afd8-5f9a3bc45b86.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/27cd/live/d8ee4230-f35c-11f1-afd8-5f9a3bc45b86.jpg"
-  },
-  {
-   "title": "No protests, but no win - Man Utd continue with baby steps",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmjrep17e71vo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-08T23:51:39+00:00",
-   "summary": "Manchester United's Champions League game passes off without incident but they are unable to claim a victory against RB Leipzig at Old Trafford.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/ac37/live/fa26b740-f35f-11f1-99a1-253766e7ad8b.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ac37/live/fa26b740-f35f-11f1-99a1-253766e7ad8b.jpg"
-  },
-  {
-   "title": "Alarming stats highlight Man Utd's need for defensive signings in January",
-   "link": "https://www.skysports.com/football/news/12040/13621591/man-utd-1-1-rb-leipzig-alarming-defensive-stats-highlight-mauricio-pochettinos-need-for-signings-in-january-transfer-window",
+   "title": "Southampton trying to break through Burnley LIVE!",
+   "link": "https://www.skysports.com/football/southampton-vs-burnley/live/560737",
    "source": "Sky Sports",
-   "published": "2026-12-08T23:51:00+00:00",
-   "summary": "Manchester United's urgent need for defensive reinforcements in the January transfer window was laid bare in the 1-1 Champions League draw with RB Leipzig.",
-   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-ayden-heaven-man-utd_7428296.jpg?20261208221413",
-   "image_fallback": null
-  },
-  {
-   "title": "Greedy Wrexham take nothing for granted amid upturn",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cqe9kpx151djo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-08T22:48:02+00:00",
-   "summary": "\"Greedy\" Wrexham are taking nothing for granted amid their resurgence in the Championship, according to first team coach David Jones.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/54b8/live/494706b0-f354-11f1-8968-a1a462b8c8fa.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/54b8/live/494706b0-f354-11f1-8968-a1a462b8c8fa.jpg"
-  },
-  {
-   "title": "Transfer rumors, news: Man United, Chelsea keen on Como's Baturina",
-   "link": "https://www.espn.com/soccer/story/_/id/50720518/transfer-rumors-news-vinicius-junior-real-madrid-arsenal",
-   "source": "ESPN",
-   "published": "2026-12-08T22:32:24+00:00",
-   "summary": "Two Premier League giants are looking to boost their midfield by signing Como's Martin Baturina. Transfer Talk has the latest.",
-   "image": null,
-   "image_fallback": null
-  },
-  {
-   "title": "Papers: Liverpool 'increasingly likely' to re-sign defender",
-   "link": "https://www.skysports.com/football/news/12040/13621710/liverpool-transfer-news-reds-increasingly-likely-to-re-sign-jarell-quansah-from-bayer-leverkusen-paper-talk",
-   "source": "Sky Sports",
-   "published": "2026-12-08T22:30:00+00:00",
-   "summary": "The top stories and transfer rumours from Wednesday's newspapers...",
-   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824",
-   "image_fallback": null
-  },
-  {
-   "title": "Raphinha fires Barcelona to statement victory over Man City",
-   "link": "https://www.skysports.com/football/barcelona-vs-manchester-city/report/577689",
-   "source": "Sky Sports",
-   "published": "2026-12-08T22:00:00+00:00",
-   "summary": "Barcelona delivered a statement of their Champions League credentials as Raphinha's winner secured a 2-1 victory over Manchester City.",
-   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-raphinha-barcelona_7428276.jpg?20261208215953",
-   "image_fallback": null
-  },
-  {
-   "title": "Late PSG leveller denies Villa memorable win",
-   "link": "https://www.skysports.com/football/aston-villa-vs-paris-saint-germain/report/577688",
-   "source": "Sky Sports",
-   "published": "2026-12-08T22:00:00+00:00",
-   "summary": "Aston Villa were cruelly denied a memorable Champions League win over Paris Saint-Germain as Willian Pacho's late goal earned the holders a 1-1 draw.",
-   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-psg-villa_7428282.jpg?20261208220438",
-   "image_fallback": null
-  },
-  {
-   "title": "Man Utd battle to valiant draw with RB Leipzig despite conceding 28 shots",
-   "link": "https://www.skysports.com/football/manchester-united-vs-rb-leipzig/report/577691",
-   "source": "Sky Sports",
-   "published": "2026-12-08T22:00:00+00:00",
-   "summary": "Manchester United battled to a valiant 1-1 draw with RB Leipzig in the Champions League despite spending the majority of the game under immense pressure and conceding a total of...",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-man-utd-bruno-fernandes_7428207.jpg?20261208204557",
-   "image_fallback": null
-  },
-  {
-   "title": "Watford hit back to hold Birmingham in six-goal thriller",
-   "link": "https://www.skysports.com/football/birmingham-city-vs-watford/report/560726",
-   "source": "Sky Sports",
-   "published": "2026-12-08T21:30:00+00:00",
-   "summary": "Birmingham were left counting the cost of missing a stack of gilt-edged chances after drawing 3-3 against Watford in the Championship at St. Andrew's.",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-watford-fc_7428268.jpg?20261208215422",
-   "image_fallback": null
-  },
-  {
-   "title": "Leaders Wolves edge win at QPR",
-   "link": "https://www.skysports.com/football/queens-park-rangers-vs-wolverhampton-wanderers/report/560729",
-   "source": "Sky Sports",
-   "published": "2026-12-08T21:30:00+00:00",
-   "summary": "Ladislav Krejci's late goal gave Championship leaders Wolves a 1-0 victory at QPR.",
-   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-krejci-wolves_7428254.jpg?20261208213801",
-   "image_fallback": null
-  },
-  {
-   "title": "Moylan scores again as Cardiff hold West Brom",
-   "link": "https://www.skysports.com/football/west-bromwich-albion-vs-cardiff-city/report/560731",
-   "source": "Sky Sports",
-   "published": "2026-12-08T21:30:00+00:00",
-   "summary": "Jack Moylan's 13th Sky Bet Championship goal of the season earned Cardiff a 1-1 draw to deny West Brom the chance to go top of the table at The Hawthorns.",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-cardiff-city_7428261.jpg?20261208214836",
-   "image_fallback": null
-  },
-  {
-   "title": "Bolton earn win at Swansea",
-   "link": "https://www.skysports.com/football/swansea-city-vs-bolton-wanderers/report/560730",
-   "source": "Sky Sports",
-   "published": "2026-12-08T21:30:00+00:00",
-   "summary": "Ryan Hardie came off the Bolton bench to give manager Steven Schumacher a reminder of his goalscoring talent as he fired in his side's second to beat Swansea 2-1.",
-   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-ryan-hardie-bolton_7428237.jpg?20261208212714",
-   "image_fallback": null
-  },
-  {
-   "title": "Jose's medal joke with Bernardo Silva over 2018 Premier League title",
-   "link": "https://www.skysports.com/football/news/12040/13621684/man-city-verdicts-jose-mourinho-jokes-bernardo-silva-can-give-me-his-medal-if-club-stripped-of-2018-premier-league-title",
-   "source": "Sky Sports",
-   "published": "2026-12-08T21:10:00+00:00",
-   "summary": "Jose Mourinho has told Bernardo Silva that \"he can give me his medal in the dressing room\" if Manchester City are stripped of their 2018 Premier League title.",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-jose-mourinho-real-madrid_7428367.jpg?20261208225644",
-   "image_fallback": null
-  },
-  {
-   "title": "Man Utd keen on Spurs' Udogie - Wednesday's gossip",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c6879qd1vz1eo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-08T21:06:21+00:00",
-   "summary": "Destiny Udogie is on Man Utd's radar, Brighton's hopes of landing Alphadjo Cisse look doomed, Enzo Maresca's contract does not contain any clauses about Man City sanctions, plus...",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/69d0/live/b7cd8e20-f349-11f1-85b3-b3e77eab7443.png",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/69d0/live/b7cd8e20-f349-11f1-85b3-b3e77eab7443.png"
-  },
-  {
-   "title": "Pitch to Pod: Lionesses are heading to Brazil, but who will Wiegman take?",
-   "link": "https://www.skysports.com/football/live-blog/12040/13208899/wsl-news-transfers-rumours-gossip-and-womens-football-latest",
-   "source": "Sky Sports",
-   "published": "2026-12-08T19:35:00+00:00",
+   "published": "2026-12-09T19:30:00+00:00",
    "summary": "",
-   "image": "https://e1.365dm.com/25/09/1920x1080/skysports-wsl-pitch-to-pod_7010192.jpg?20250903143940",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-southampton-burnley_7429182.jpg?20261209203913",
    "image_fallback": null
   },
   {
-   "title": "Leaders Wolves win; Boro win at West Ham - Championship highlights",
-   "link": "https://www.skysports.com/football/live-blog/12040/13621602/west-ham-vs-middlesbrough-live-championship-match-updates-score-stream-and-free-highlights",
+   "title": "Gyokeres cuts Real Madrid lead in FIVE-GOAL first half LIVE!",
+   "link": "https://www.skysports.com/football/arsenal-vs-real-madrid/live/577696",
    "source": "Sky Sports",
-   "published": "2026-12-08T18:50:00+00:00",
+   "published": "2026-12-09T18:00:00+00:00",
    "summary": "",
-   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-will-lankshear-middlesbrough_7428213.jpg?20261208205439",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-kylian-mbappe-jude-bellingham_7429171.jpg?20261209202709",
    "image_fallback": null
   },
   {
-   "title": "Manchester City say their defence is irrefutable - this is their argument",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c3ly7pge0e7go?at_medium=RSS&at_campaign=rss",
+   "title": "Norwich City boss Clement diagnosed with cancer",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cm8x0wn0pp0qo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
-   "published": "2026-12-08T16:11:05+00:00",
-   "summary": "BBC Sport looks at Manchester City's arguments as the club prepare to appeal against the Premier League's decision to charge them with breaking more than 100 financial rules.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/f7d4/live/eb3d5d90-f31b-11f1-b94d-ad6c8e568ee6.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f7d4/live/eb3d5d90-f31b-11f1-b94d-ad6c8e568ee6.jpg"
+   "published": "2026-12-09T17:37:23+00:00",
+   "summary": "Norwich City head coach Philippe Clement announces he has been diagnosed with pancreatic cancer and he will have an \"extended period of medical leave\" from the Championship club.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/0b8c/live/34288090-f3f6-11f1-a177-cdd300155b36.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b8c/live/34288090-f3f6-11f1-a177-cdd300155b36.jpg"
   },
   {
-   "title": "Arsenal midfielder Rice commits to new long-term contract",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmd71jwdjrnro?at_medium=RSS&at_campaign=rss",
+   "title": "'Built for her' - Brighton unveil updated women's stadium plans",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cwz0k2442pdro?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
-   "published": "2026-12-08T08:11:06+00:00",
-   "summary": "Arsenal midfielder Declan Rice signs a new long-term contract which commits him to the club until 2031.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/0326/live/81362550-f279-11f1-afc8-1fa1277e7603.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0326/live/81362550-f279-11f1-afc8-1fa1277e7603.jpg"
+   "published": "2026-12-09T17:10:14+00:00",
+   "summary": "Brighton women unveil updated plans for their bespoke stadium, which is proposed to open for the 2030-31 season.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/3bda/live/a808dd80-f2e2-11f1-9540-23dedee026a3.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3bda/live/a808dd80-f2e2-11f1-9540-23dedee026a3.jpg"
+  },
+  {
+   "title": "Norwich head coach Clement diagnosed with pancreatic cancer",
+   "link": "https://www.skysports.com/football/news/12040/13622008/norwich-head-coach-philippe-clement-diagnosed-with-pancreatic-cancer",
+   "source": "Sky Sports",
+   "published": "2026-12-09T17:10:00+00:00",
+   "summary": "Norwich City head coach Philippe Clement has been diagnosed with pancreatic cancer.",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-philippe-clement_7426874.jpg?20261207095629",
+   "image_fallback": null
+  },
+  {
+   "title": "Liverpool still seeking breakthrough against Porto LIVE!",
+   "link": "https://www.skysports.com/football/liverpool-vs-fc-porto/live/577700",
+   "source": "Sky Sports",
+   "published": "2026-12-09T17:05:00+00:00",
+   "summary": "",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-liverpool-porto-florian-wirtz_7429163.jpg?20261209201358",
+   "image_fallback": null
+  },
+  {
+   "title": "One in five women unpaid at recent international tournaments",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmkgdp49n9k4o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-09T17:01:50+00:00",
+   "summary": "One in five female players at recent international tournaments received no payment while fewer than half had medical screenings, according to a report by the global footballers'...",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/eafa/live/2bd16290-f3ec-11f1-8b6e-afff613566be.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eafa/live/2bd16290-f3ec-11f1-8b6e-afff613566be.jpg"
+  },
+  {
+   "title": "Former Liverpool director makes Glazer Man Utd sale prediction as share prices increase",
+   "link": "https://www.skysports.com/football/news/12040/13621941/former-liverpool-chief-christian-purslow-believes-the-glazer-family-want-to-sell-man-utd-in-2027",
+   "source": "Sky Sports",
+   "published": "2026-12-09T16:50:00+00:00",
+   "summary": "Former Liverpool managing director Christian Purslow believes the Glazer family will want to sell Manchester United in 2027 after takeover speculation from Saudi Arabia caused t...",
+   "image": "https://e1.365dm.com/25/06/1920x1080/skysports-omar-berrada-avram-glazer_6944165.jpg?20250617102937",
+   "image_fallback": null
+  },
+  {
+   "title": "The 'Scottish Messi' on verge of leading team to MLS Cup final",
+   "link": "https://www.bbc.co.uk/sport/football/articles/ckz6q276lz3eo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-09T16:03:21+00:00",
+   "summary": "Ryan Gauld registered three assists and a goal to send Vancouver Whitecaps to the MLS Western Conference Final - could the 'Scottish Messi' be on the verge of a major title?",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/9555/live/d19e97f0-f3e8-11f1-8b6e-afff613566be.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9555/live/d19e97f0-f3e8-11f1-8b6e-afff613566be.jpg"
+  },
+  {
+   "title": "Concern or defiance? Man City fans' verdict on the club they love",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cm9d73e63ydxo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-09T13:36:11+00:00",
+   "summary": "How Manchester City fans view their club following the release of the full report into the 114 charges of financial irregularities.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/e88f/live/63ef80a0-f336-11f1-bdf3-0bcad70d3196.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e88f/live/63ef80a0-f336-11f1-bdf3-0bcad70d3196.jpg"
+  },
+  {
+   "title": "Ex-Villa keeper Martinez says Birmingham is 'ugly' and like a 'cemetery'",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cqj3kpp0p32ko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-09T13:17:52+00:00",
+   "summary": "Former Aston Villa goalkeeper Emi Martinez describes Birmingham as a \"cemetery\" as he compares the city to London.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/809f/live/23a6ee20-f3c7-11f1-b69c-7967aa6eaa8e.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/809f/live/23a6ee20-f3c7-11f1-b69c-7967aa6eaa8e.jpg"
+  },
+  {
+   "title": "Eriksen retires months after second collapse on pitch",
+   "link": "https://www.bbc.co.uk/sport/football/articles/ck79244559y1o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-09T12:31:18+00:00",
+   "summary": "Former Tottenham, Brentford and Manchester United midfielder Christian Eriksen retires from professional football at the age of 34.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/3ce5/live/d5158a80-f3cd-11f1-b3ea-7d6e4c523b25.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3ce5/live/d5158a80-f3cd-11f1-b3ea-7d6e4c523b25.jpg"
+  },
+  {
+   "title": "Panel unanimously rules Man City wrongly denied penalty after Gyokeres handball",
+   "link": "https://www.skysports.com/football/news/12040/13621840/man-city-should-have-been-awarded-penalty-vs-arsenal-after-viktor-gyokeres-handball-rules-key-match-incidents-panel",
+   "source": "Sky Sports",
+   "published": "2026-12-09T10:30:00+00:00",
+   "summary": "Manchester City should have been awarded an injury-time penalty against Arsenal for Viktor Gyokeres' handball, a panel has unanimously ruled.",
+   "image": "https://e1.365dm.com/26/11/1920x1080/skysports-viktor-gyokeres-arsenal_7420439.jpg?20261130112157",
+   "image_fallback": null
+  },
+  {
+   "title": "How Bellingham is building a brand beyond the game",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cqgm32d90y48o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-09T08:26:17+00:00",
+   "summary": "Jude Bellingham is developing a commercial identity that is becoming almost as significant as his footballing reputation. So just how big could his brand Bellingham become?",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/33ec/live/870c6160-f31e-11f1-b94d-ad6c8e568ee6.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/33ec/live/870c6160-f31e-11f1-b94d-ad6c8e568ee6.jpg"
+  },
+  {
+   "title": "What xG tells us about how well Premier League teams are playing",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c8wy521e9p62o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-09T08:24:05+00:00",
+   "summary": "Which teams are actually playing well and who is in relegation trouble? BBC Sport examines xG in the Premier League to find out.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/611c/live/79b625d0-f311-11f1-88b9-059a8c8889e3.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/611c/live/79b625d0-f311-11f1-88b9-059a8c8889e3.jpg"
+  },
+  {
+   "title": "Arteta meets Mourinho having won in England the 'Jose way'",
+   "link": "https://www.skysports.com/football/news/12040/13621267/arsenal-vs-real-madrid-mikel-arteta-meets-jose-mourinho-with-similar-coaching-philosophies-clashing-in-the-champions-league",
+   "source": "Sky Sports",
+   "published": "2026-12-09T08:00:00+00:00",
+   "summary": "It's December 2020 and Jose Mourinho has just won the north London derby. The then-Tottenham boss has historically made regular jibes about Arsenal. But this time, the tone is d...",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-football-champions-league_7427886.jpg?20261208133135",
+   "image_fallback": null
   },
   {
    "title": "The best goals from round two of the FA Cup",
@@ -2358,33 +2232,6 @@
    "summary": "Seventh-tier Guiseley score two second-half penalties in five minutes but were unable to overturn a 3-0 deficit as League One Notts County win 4-2 to reach the FA Cup third round.",
    "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/0838/live/68d803d0-f287-11f1-a094-5fdc692f3e33.jpg",
    "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0838/live/68d803d0-f287-11f1-a094-5fdc692f3e33.jpg"
-  },
-  {
-   "title": "Are we finally seeing the best of De Zerbi's Spurs?",
-   "link": "https://www.bbc.co.uk/sport/football/videos/crvg20e9pjnzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-07T00:03:40+00:00",
-   "summary": "Match of the Day's Danny Murphy speaks on how impressive Tottenham Hotspur played against Arsenal.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/dcbf/live/09926770-f1cf-11f1-99b6-a35a62fa4264.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dcbf/live/09926770-f1cf-11f1-99b6-a35a62fa4264.jpg"
-  },
-  {
-   "title": "Can anyone catch Arsenal in Premier League title race?",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cqx2edx53p8mo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-06T23:45:07+00:00",
-   "summary": "Danny Murphy and Toby Alderweireld discuss whether the Premier League title is \"Arsenal's to lose\" this season, with other teams unable to take advantage of their slip in form.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/d02c/live/76bbf2c0-f1cb-11f1-99b6-a35a62fa4264.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d02c/live/76bbf2c0-f1cb-11f1-99b6-a35a62fa4264.jpg"
-  },
-  {
-   "title": "Hume penalty earns Sunderland Tyne-Wear derby victory",
-   "link": "https://www.bbc.co.uk/sport/football/videos/crp3ezew13xko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-06T20:00:18+00:00",
-   "summary": "Trai Hume's first-half penalty gives Sunderland a 1-0 win over Newcastle United in a dramatic Tyne-Wear derby.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/f8cb/live/11768280-f190-11f1-99b6-a35a62fa4264.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f8cb/live/11768280-f190-11f1-99b6-a35a62fa4264.jpg"
   },
   {
    "title": "Late Gabriel header rescues point for Arsenal against Spurs",
