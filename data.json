@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T23:58:42.867020+00:00",
+ "updated": "2026-12-17T12:53:42.067774+00:00",
  "note": null,
  "quota_remaining": 99,
  "odds_quota_remaining": null,
@@ -2072,22 +2072,139 @@
  "picks": [],
  "news": [
   {
-   "title": "Man Utd target Schlotterbeck move - Thursday's gossip",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cx62pyme4d35o?at_medium=RSS&at_campaign=rss",
+   "title": "Ipswich boss O'Neil's future uncertain ahead of Brighton clash",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cjwy55pln6yko?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
-   "published": "2026-12-16T23:24:15+00:00",
-   "summary": "Manchester United targeting move for Borussia Dortmund defender Nico Schlotterbeck, Arsenal yet to start contract talks with Kai Havertz and Martin Odegaard, plus more.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/ca37/live/19a6e390-f97a-11f1-83aa-1be806eb3ef7.png",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ca37/live/19a6e390-f97a-11f1-83aa-1be806eb3ef7.png"
+   "published": "2026-12-17T12:50:33+00:00",
+   "summary": "Sources tell BBC Sport that Ipswich Town boss Gary O'Neil's future is under substantial scrutiny heading into the weekend.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/86db/live/51f1cdc0-fa13-11f1-837e-c9a263082d10.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/86db/live/51f1cdc0-fa13-11f1-837e-c9a263082d10.jpg"
   },
   {
-   "title": "Redknapp: Nyoni could be Liverpool's No 6 for next decade",
-   "link": "https://www.skysports.com/football/news/12040/13624655/trey-nyoni-could-be-liverpools-no-6-for-next-decade-after-outstanding-performance-vs-bournemouth-says-jamie-redknapp",
+   "title": "Fletcher has 'lot of potential' despite lack of United minutes",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cqevrr0mgnj7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-17T12:03:43+00:00",
+   "summary": "Tyler Fletcher has potential but must keep pushing to impress new manager Mauricio Pochettino after a frustrating few months since travelling with Scotland to the World Cup, Man...",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/9dd8/live/8baa5520-fa11-11f1-9bd3-41cc38a77406.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9dd8/live/8baa5520-fa11-11f1-9bd3-41cc38a77406.jpg"
+  },
+  {
+   "title": "'It still hurts' - Peck determined to lead Sheff Utd to PL after Wembley heartache",
+   "link": "https://www.skysports.com/football/news/12040/13623727/sydie-peck-interview-it-still-hurts-sheffield-united-midfielder-determined-to-make-up-for-play-off-final-defeat",
    "source": "Sky Sports",
-   "published": "2026-12-16T23:11:00+00:00",
-   "summary": "Jamie Redknapp believes Trey Nyoni is already making himself \"almost indispensable\" in the Liverpool midfield and has tipped the teenager to establish himself as the club's No 6...",
-   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-trey-nyoni-liverpool_7435014.jpg?20261216213614",
+   "published": "2026-12-17T12:00:00+00:00",
+   "summary": "On a personal level, it was undoubtedly the crowning night of Sydie Peck's career so far.",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-sydie-peck-sheffield-united_7432970.jpg?20261214123939",
    "image_fallback": null
+  },
+  {
+   "title": "Believe the hype: Ngumoha and Williams-Barnett shining ahead of Anfield clash",
+   "link": "https://www.skysports.com/football/news/12040/13624379/rio-ngumoha-and-luca-williams-barnett-to-showcase-talent-of-englands-next-generation-when-liverpool-host-spurs",
+   "source": "Sky Sports",
+   "published": "2026-12-17T12:00:00+00:00",
+   "summary": "Two of England's most exciting young talents will be on show when Liverpool's Rio Ngumoha and Tottenham Hotspur's Luca Williams-Barnett face off on Saturday, live on Sky.",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-rio-ngumoha-luca-williams-barnett_7434371.jpg?20261216094143",
+   "image_fallback": null
+  },
+  {
+   "title": "Belgian FA considers legal action against Fifa over Balogun",
+   "link": "https://www.bbc.co.uk/sport/football/articles/crlyee33l4x1o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-17T11:05:43+00:00",
+   "summary": "The Belgian FA says it will \"seek external legal expertise\" after failing to receive answers over the suspended ban for US striker Folarin Balogun at the World Cup.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/0bf1/live/3ab6d9e0-7898-11f1-9510-1546718f668b.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0bf1/live/3ab6d9e0-7898-11f1-9510-1546718f668b.jpg"
+  },
+  {
+   "title": "How to follow the Premier League on the BBC this weekend",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cp30ggvqj0do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-17T10:57:33+00:00",
+   "summary": "Our Ask Me Anything team explains how to follow midweek matches from gameweek 16 of the Premier League season on the BBC.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/f9ba/live/c27020e0-f934-11f1-a177-cdd300155b36.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9ba/live/c27020e0-f934-11f1-a177-cdd300155b36.jpg"
+  },
+  {
+   "title": "Hake hopes Hearts and Aberdeen interviews aid Pafos",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cq62pp835rr9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-17T10:51:38+00:00",
+   "summary": "Rene Hake reveals he was interviewed for the recent vacancies with Heart of Midlothian and Aberdeen - and hopes inside knowledge will help his Pafos side defeat the Edinburgh vi...",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/94c7/live/7467f0c0-fa07-11f1-9bd3-41cc38a77406.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/94c7/live/7467f0c0-fa07-11f1-9bd3-41cc38a77406.jpg"
+  },
+  {
+   "title": "Earps saves five penalties in London City shootout win",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c623jjm2lgy8o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-17T10:06:15+00:00",
+   "summary": "Former England goalkeeper Mary Earps saves five penalties in a shootout to help London City Lionesses beat Bristol City in the Women's Players Cup.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/4f79/live/91c8a050-f9fe-11f1-8fa1-a54610e984de.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f79/live/91c8a050-f9fe-11f1-8fa1-a54610e984de.jpg"
+  },
+  {
+   "title": "Wells: I hit rock bottom last season - now I'm as good as ever",
+   "link": "https://www.skysports.com/football/news/12040/13623798/nahki-wells-exclusive-lutons-36-year-old-striker-is-in-hot-form-and-just-one-away-from-200-goals-in-english-football",
+   "source": "Sky Sports",
+   "published": "2026-12-17T10:00:00+00:00",
+   "summary": "By traditional footballing standards, Nahki Wells should be starting to wind down his career.",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-nahki-wells-luton_7434769.jpg?20261216161214",
+   "image_fallback": null
+  },
+  {
+   "title": "Will Sheikh Mansour be forced to sell Man City?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cm20qyn31l4zo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-17T09:55:54+00:00",
+   "summary": "One name was conspicuous by its absence in the so-called 'circle of trust' for Manchester City's financial wrong-doing - that of owner Sheikh Mansour. Could the IFR still force...",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/cfb7/live/acf608b0-f4b1-11f1-adce-d13ac0b54061.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cfb7/live/acf608b0-f4b1-11f1-adce-d13ac0b54061.jpg"
+  },
+  {
+   "title": "The evolution of Arsenal - what is the next step for Arteta?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cqvg2jnmw42no?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-17T08:43:19+00:00",
+   "summary": "Arsenal are six points clear in the Premier League, but what is the next phase of Mikel Arteta's tactical evolution?",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/1c38/live/05f41060-f935-11f1-a6e4-e9bb739c70df.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1c38/live/05f41060-f935-11f1-a6e4-e9bb739c70df.jpg"
+  },
+  {
+   "title": "The Spurs player who returned four months after brain surgery",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cqrmgy3yn7ymo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-17T07:59:07+00:00",
+   "summary": "Lenna Gunning-Williams had major surgery to remove part of her skull - but recovered within four months to play for Tottenham.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/27bf/live/e1ae38d0-f974-11f1-83aa-1be806eb3ef7.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/27bf/live/e1ae38d0-f974-11f1-83aa-1be806eb3ef7.jpg"
+  },
+  {
+   "title": "Can Palmer salvage his season with Chelsea?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cm702pze6r5no?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-17T07:13:29+00:00",
+   "summary": "Can Chelsea's Cole Palmer salvage his disappointing season after showing signs of a return to form, asks chief football writer Phil McNulty?",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/3afe/live/84b50c00-f891-11f1-8c6e-a14b8e065084.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3afe/live/84b50c00-f891-11f1-8c6e-a14b8e065084.jpg"
+  },
+  {
+   "title": "Why Arsenal & Man City enter play-offs without fear",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c8p3vv946kdvo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-17T00:20:59+00:00",
+   "summary": "Manchester City and Arsenal will have expected better campaigns in the Women's Champions League, but they will go into the knockout play-offs confident of progressing further.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/dab5/live/3fdd3680-f9a8-11f1-83aa-1be806eb3ef7.png",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dab5/live/3fdd3680-f9a8-11f1-83aa-1be806eb3ef7.png"
+  },
+  {
+   "title": "'Special' Nyoni impresses as youngsters bring excitement back to Anfield",
+   "link": "https://www.bbc.co.uk/sport/football/articles/ckp800ld82mpo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-16T23:56:54+00:00",
+   "summary": "Teenager Trey Nyoni's breakout season continues as he scores a special individual goal to put Liverpool into the EFL Cup semi-finals.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/c045/live/78ac0f40-f9a8-11f1-ab69-eba21f5145db.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c045/live/78ac0f40-f9a8-11f1-ab69-eba21f5145db.jpg"
   },
   {
    "title": "Papers: Man Utd make Dortmund defender prime January target",
@@ -2153,130 +2270,13 @@
    "image_fallback": null
   },
   {
-   "title": "Ronaldo reaches 990 career goals in Al Nassr win – or is it 991?",
-   "link": "https://www.skysports.com/football/news/12040/13624564/cristiano-ronaldo-al-nassr-forward-reaches-990-career-goals-with-saudi-pro-league-double-or-is-it-991",
+   "title": "Man Utd transfer Q&A: January ins, outs and Fernandes' future analysed",
+   "link": "https://www.skysports.com/football/news/12040/13624416/man-utd-transfer-news-january-window-plans-bruno-fernandes-future-and-potential-outgoings-analysed",
    "source": "Sky Sports",
-   "published": "2026-12-16T21:00:00+00:00",
-   "summary": "Cristiano Ronaldo is edging closer and closer to hitting the incredible 1,000-goal milestone - but there's now uncertainty over how many he has scored.",
-   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-cristiano-ronaldo_7434899.jpg?20261216195014",
+   "published": "2026-12-16T11:00:00+00:00",
+   "summary": "Manchester United face a crucial January transfer window - which could define their Premier League survival.",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-manchester-united_7434333.jpg?20261216084814",
    "image_fallback": null
-  },
-  {
-   "title": "'Nonsense' - clubs frustrated by potential Man City January transfers",
-   "link": "https://www.bbc.co.uk/sport/football/articles/ck792pyq3z9po?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-16T19:05:54+00:00",
-   "summary": "Other Premier League clubs express frustration that Manchester City will be able to do business in this January transfer window.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/0d7d/live/3dce2b10-f944-11f1-91f0-89536d3253f4.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0d7d/live/3dce2b10-f944-11f1-91f0-89536d3253f4.jpg"
-  },
-  {
-   "title": "Watford owner Pozzo in talks to sell Championship club",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmz6q559xn6xo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-16T17:59:05+00:00",
-   "summary": "Watford owner Gino Pozzo is in advanced talks over a takeover that would see his family's 14-year ownership come to an end.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/988c/live/e9bff5f0-f969-11f1-a11e-7d1d67700488.png",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/988c/live/e9bff5f0-f969-11f1-a11e-7d1d67700488.png"
-  },
-  {
-   "title": "'Injustice' and safety behind Senegal's Afcon final walk-off - Thiaw",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c962pyy8rz3ko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-16T17:57:44+00:00",
-   "summary": "Former Senegal boss Pape Thiaw says a sense of \"injustice\" and safety concerns for his players were the reasons he called his side off the pitch in the Afcon 2025 final.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/6f94/live/e10b63c0-f961-11f1-9ec6-e95abe20823b.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f94/live/e10b63c0-f961-11f1-9ec6-e95abe20823b.jpg"
-  },
-  {
-   "title": "Cunha: Mindset is holding Man Utd back - but we can beat Arsenal",
-   "link": "https://www.skysports.com/football/news/12040/13624523/matheus-cunha-confidence-issues-behind-man-utds-nightmare-season-but-we-can-win-at-arsenal",
-   "source": "Sky Sports",
-   "published": "2026-12-16T16:20:00+00:00",
-   "summary": "Manchester United forward Matheus Cunha believes self-doubt is behind the club's nightmare season but insists they are \"completely capable\" of upsetting Premier League leaders A...",
-   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-matheus-cunha-man-utd_7425291.jpg?20261205164856",
-   "image_fallback": null
-  },
-  {
-   "title": "Fifa to revamp Peace Prize after Trump controversy",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cm0ev00gwz47o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-16T16:06:39+00:00",
-   "summary": "The Fifa Peace Prize will not be awarded this year and it is to be reimagined after being controversially given to US President Donald Trump 12 months ago.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/acf0/live/3418bc20-f967-11f1-aa4a-73337801dd7a.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/acf0/live/3418bc20-f967-11f1-aa4a-73337801dd7a.jpg"
-  },
-  {
-   "title": "O'Neill cited by SFA over criticism of referee in Hearts defeat",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cq39g887xeedo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-16T16:05:17+00:00",
-   "summary": "Celtic manager Martin O'Neill faces a potential touchline ban after being cited by the Scottish FA for comments he made following his side's Scottish Premiership defeat at Heart...",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/736f/live/24c57a40-f969-11f1-aa4a-73337801dd7a.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/736f/live/24c57a40-f969-11f1-aa4a-73337801dd7a.jpg"
-  },
-  {
-   "title": "Hall and Robinson among Man Utd January targets but not Balogun",
-   "link": "https://www.skysports.com/football/news/12040/13624476/man-utd-transfer-news-lewis-hall-and-antonee-robinson-among-january-targets-but-not-florin-balogun",
-   "source": "Sky Sports",
-   "published": "2026-12-16T14:45:00+00:00",
-   "summary": "Manchester United are targeting either Lewis Hall or Antonee Robinson in January as they look to address their left-back problems, but face a battle to land either player, with...",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-balogun-hall-robinson_7434677.jpg?20261216143908",
-   "image_fallback": null
-  },
-  {
-   "title": "Man City will still qualify for Europe if they win EFL Cup",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c6lyw05nr03eo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-16T13:25:47+00:00",
-   "summary": "Manchester City will qualify for Europe if they win the EFL Cup - even though they have been found guilty of breaching financial rules.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/dc19/live/c8b98c30-f94c-11f1-91f0-89536d3253f4.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dc19/live/c8b98c30-f94c-11f1-91f0-89536d3253f4.jpg"
-  },
-  {
-   "title": "Newcastle United announce plan to build new stadium",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cjqlqnxe06xlo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-16T13:03:29+00:00",
-   "summary": "Newcastle United announce that building a new stadium is the club's \"preferred direction\" for the future.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/49ac/live/975b3870-f94a-11f1-91f0-89536d3253f4.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/49ac/live/975b3870-f94a-11f1-91f0-89536d3253f4.jpg"
-  },
-  {
-   "title": "From Man Utd exit to a 'good moment' - what Amorim did next",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cqkg7v19w9jeo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-16T07:28:27+00:00",
-   "summary": "Almost a year after being sacked by Manchester United, BBC Sport looks at the challenge Ruben Amorim faces reviving the fortunes of AC Milan.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/4cba/live/3c0303c0-f79e-11f1-b770-bfef53247cca.png",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4cba/live/3c0303c0-f79e-11f1-b770-bfef53247cca.png"
-  },
-  {
-   "title": "Who am I? Plus today's other quizzes",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cklyej4xvny9o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-16T06:44:05+00:00",
-   "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
-  },
-  {
-   "title": "The weird and wonderful phenomenon of 'positionless' players",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cvlyjp46gjgzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-15T07:03:21+00:00",
-   "summary": "BBC Sport aims to highlight the weird and wonderful phenomenon of 'positionless' players and the thinking behind this approach.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/04b8/live/e2eb0a60-f3e9-11f1-8b6e-afff613566be.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/04b8/live/e2eb0a60-f3e9-11f1-8b6e-afff613566be.jpg"
-  },
-  {
-   "title": "Hull punish Spurs' early errors to extend unbeaten run",
-   "link": "https://www.bbc.co.uk/sport/football/videos/c98r7440xzgyo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-14T22:32:57+00:00",
-   "summary": "Hull climb to sixth in the Premier League after capitalising on two first-half errors to beat Tottenham 2-0, extending their unbeaten run to five matches. Goalkeeper Antonin Kin...",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/412f/live/82dafda0-f809-11f1-a11e-7d1d67700488.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/412f/live/82dafda0-f809-11f1-a11e-7d1d67700488.jpg"
   }
  ]
 }
