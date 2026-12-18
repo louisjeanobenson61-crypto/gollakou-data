@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T12:33:27.802524+00:00",
+ "updated": "2026-12-18T21:53:32.015923+00:00",
  "note": null,
  "quota_remaining": 99,
  "odds_quota_remaining": null,
@@ -2072,12 +2072,138 @@
  "picks": [],
  "news": [
   {
-   "title": "Palace latest: 'Impossible' to let Mateta leave, says Merson",
-   "link": "https://www.skysports.com/football/live-blog/12040/13279298/crystal-palace-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+   "title": "Plymouth boss Cleverley on brink of leaving for Rosenborg",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c98r7r5pdrejo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-18T21:17:26+00:00",
+   "summary": "Plymouth Argyle boss Tom Cleverley on brink of joining Norwegian club Rosenborg.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/d789/live/12522b60-fb26-11f1-83aa-1be806eb3ef7.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d789/live/12522b60-fb26-11f1-83aa-1be806eb3ef7.jpg"
+  },
+  {
+   "title": "Chiesa seeking Liverpool exit - Saturday's gossip",
+   "link": "https://www.bbc.co.uk/sport/football/articles/ck3wgwpjpypjo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-18T20:53:24+00:00",
+   "summary": "Federico Chiesa wants Serie A return, Real Madrid hope to complete JJ Gabriel signing, and Bruno Fernandes is wanted by European trio.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/a956/live/3b9f8320-fb24-11f1-b476-73bd23d0bc34.png",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a956/live/3b9f8320-fb24-11f1-b476-73bd23d0bc34.png"
+  },
+  {
+   "title": "The future is now? Breaking down Netflix's £3.1bn World Cup swoop",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cqx2e20mdg6ko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-18T20:14:31+00:00",
+   "summary": "BBC Sport looks at Netflix's £3.1bn deal to show the 2030 and 2034 men's World Cups in the United States.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/850c/live/0ad2b970-fb00-11f1-ab45-c5c33df3b5a5.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/850c/live/0ad2b970-fb00-11f1-ab45-c5c33df3b5a5.jpg"
+  },
+  {
+   "title": "West Brom on top vs Sheff Utd and heading for third in Champ LIVE!",
+   "link": "https://www.skysports.com/football/west-bromwich-albion-vs-sheffield-united/live/560760",
    "source": "Sky Sports",
-   "published": "2026-12-18T12:00:00+00:00",
+   "published": "2026-12-18T19:01:00+00:00",
    "summary": "",
-   "image": "https://e0.365dm.com/26/11/1920x1080/skysports-premier-league-crystal-palace_7408400.jpg?20261117090402",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-west-brom-nzingoula_7436965.png?20261218214205",
+   "image_fallback": null
+  },
+  {
+   "title": "VAR Review: Were penalties involving Rangers, Hibs, Celtic, Hearts & more right?",
+   "link": "https://www.skysports.com/football/live-blog/12040/13429187/scottish-football-var-review-scottish-premiership-league-cup-scottish-cup-decisions-analysed",
+   "source": "Sky Sports",
+   "published": "2026-12-18T19:00:00+00:00",
+   "summary": "",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-var-rangers-celtic_7436554.jpg?20261218141845",
+   "image_fallback": null
+  },
+  {
+   "title": "Hull City under investigation by Independent Football Regulator",
+   "link": "https://www.skysports.com/football/news/12040/13625403/hull-city-under-investigation-by-independent-football-regulator-over-potential-rule-breach",
+   "source": "Sky Sports",
+   "published": "2026-12-18T17:27:00+00:00",
+   "summary": "The Independent Football Regulator (IFR) is investigating Premier League side Hull City over the use of its stadium as security for loans.",
+   "image": "https://e2.365dm.com/26/02/1920x1080/skysports-hull-chelsea_7164540.jpg?20260213222414",
+   "image_fallback": null
+  },
+  {
+   "title": "Nyoni - the teenage midfielder who saved Liverpool a fortune",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cm70221j90ypo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-18T17:19:03+00:00",
+   "summary": "Liverpool's teenage midfielder Trey Nyoni discusses how he has exceeded his own expectations this season, scoring the \"perfect goal\" and working under Andoni Iraola.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/7adc/live/c7ff8190-fa29-11f1-89f2-4ff09550d950.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7adc/live/c7ff8190-fa29-11f1-89f2-4ff09550d950.jpg"
+  },
+  {
+   "title": "Arsenal Women appoint Cushing",
+   "link": "https://www.skysports.com/football/news/12040/13625263/arsenal-women-appoint-nick-cushing-as-head-coach-after-paying-denver-summit-release-fee",
+   "source": "Sky Sports",
+   "published": "2026-12-18T17:00:00+00:00",
+   "summary": "Arsenal Women have appointed Nick Cushing as their new head coach on a deal until 2029.",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-nick-cushing-arsenak_7434783.jpg?20261216164555",
+   "image_fallback": null
+  },
+  {
+   "title": "Football regulator opens investigation into Hull City",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cj3vgvk9g54zo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-18T16:40:25+00:00",
+   "summary": "The independent football regulator begins an investigation into a potential breach of the Football Governance Act at Hull City.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/3f1b/live/e6f797f0-fafa-11f1-80c4-a99833a66197.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f1b/live/e6f797f0-fafa-11f1-80c4-a99833a66197.jpg"
+  },
+  {
+   "title": "Dev’s Digest: Five British Indians pen joint letter in bid to play for India",
+   "link": "https://www.skysports.com/football/news/12040/13623874/devs-digest-dilan-markanday-mal-benning-rohan-luthra-arjan-raikhy-kam-kandola-write-to-aiff-in-bid-to-play-for-india",
+   "source": "Sky Sports",
+   "published": "2026-12-18T16:35:00+00:00",
+   "summary": "Welcome to Dev's Digest, the agenda-setting Sky Sports column in which Dev Trehan delivers exclusive news and reflects on the major developments for British South Asians in foot...",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-football-south-asians-in-football_7434355.jpg?20261216092029",
+   "image_fallback": null
+  },
+  {
+   "title": "Frank 'irritated and angry' as Palace face 14 matches in 45 days",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cjkgkgwvv9yko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-18T16:30:08+00:00",
+   "summary": "Thomas Frank says he is \"irritated and angry\" about Crystal Palace's upcoming schedule as the manager arrives at Friday's news conference armed with sheets of A4 paper to highli...",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/4d06/live/d41f0310-fb00-11f1-83aa-1be806eb3ef7.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4d06/live/d41f0310-fb00-11f1-83aa-1be806eb3ef7.jpg"
+  },
+  {
+   "title": "Everton latest: Hackney faces late fitness test before Forest trip",
+   "link": "https://www.skysports.com/football/live-blog/12040/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+   "source": "Sky Sports",
+   "published": "2026-12-18T14:25:00+00:00",
+   "summary": "",
+   "image": "https://e0.365dm.com/26/08/1920x1080/skysports-everton-club-blog_7326698.jpg?20260820165259",
+   "image_fallback": null
+  },
+  {
+   "title": "Arsenal latest: Man Utd too good to go down, says Arteta",
+   "link": "https://www.skysports.com/football/live-blog/12040/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "source": "Sky Sports",
+   "published": "2026-12-18T13:55:00+00:00",
+   "summary": "",
+   "image": "https://e1.365dm.com/26/08/1920x1080/skysports-arsenal-club-blog_7326689.jpg?20260820164959",
+   "image_fallback": null
+  },
+  {
+   "title": "Arsenal to face PSG in Champions League play-off",
+   "link": "https://www.bbc.co.uk/sport/football/articles/ck1wrrvxx89eo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-18T12:57:18+00:00",
+   "summary": "Arsenal will face Paris St-Germain in the knockout stage play-offs of the Women's Champions League.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/618a/live/4913c740-fadf-11f1-9a3b-5d1eca5dc5f4.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/618a/live/4913c740-fadf-11f1-9a3b-5d1eca5dc5f4.jpg"
+  },
+  {
+   "title": "Arsenal, Chelsea and Man City discover WCL knockout opponents",
+   "link": "https://www.skysports.com/football/news/12040/13625225/arsenal-chelsea-and-man-city-discover-womens-champions-league-knockout-round-opponents",
+   "source": "Sky Sports",
+   "published": "2026-12-18T12:35:00+00:00",
+   "summary": "Arsenal will play PSG and Manchester City will face Benfica in the Women's Champions League knockout play-offs - with Andree Jeglertz's side potentially meeting Barcelona in the...",
+   "image": "https://e2.365dm.com/26/09/1920x1080/skysports-uefa-womens-champions_7340660.jpg?20260904101312",
    "image_fallback": null
   },
   {
@@ -2088,42 +2214,6 @@
    "summary": "Manchester United head coach Mauricio Pochettino says he has had a good conversation with striker Marcus Rashford.",
    "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/9850/live/16ee5720-fad6-11f1-9a3b-5d1eca5dc5f4.jpg",
    "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9850/live/16ee5720-fad6-11f1-9a3b-5d1eca5dc5f4.jpg"
-  },
-  {
-   "title": "How are Iraola and De Zerbi's Liverpool and Spurs projects progressing?",
-   "link": "https://www.skysports.com/football/news/12040/13625006/liverpool-vs-spurs-two-clubs-in-transition-meet-as-andoni-iraola-and-roberto-de-zerbi-try-to-make-their-mark",
-   "source": "Sky Sports",
-   "published": "2026-12-18T11:47:00+00:00",
-   "summary": "Liverpool face Spurs, live on Sky Sports at Anfield on Saturday, in a meeting between two sides in transition.",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-liverpool-spurs_7436453.jpg?20261218112837",
-   "image_fallback": null
-  },
-  {
-   "title": "Poch: Man Utd still more attractive than 90 per cent of clubs - even this season",
-   "link": "https://www.skysports.com/football/news/12040/13625264/mauricio-pochettino-says-manchester-united-still-more-attractive-for-new-players-than-90-per-cent-of-clubs-in-the-world",
-   "source": "Sky Sports",
-   "published": "2026-12-18T11:30:00+00:00",
-   "summary": "Mauricio Pochettino believes Manchester United are still more attractive to transfer targets than \"90 per cent of clubs\" - even when fighting relegation.",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-mauricio-pochettino_7428168.jpg?20261208194741",
-   "image_fallback": null
-  },
-  {
-   "title": "Maresca: Appeal process will not impact players wanting to join in January",
-   "link": "https://www.skysports.com/football/news/12040/13625253/man-city-transfer-news-enzo-maresca-says-appeal-over-premier-league-charges-will-not-impact-players-wanting-to-join-in-january-window",
-   "source": "Sky Sports",
-   "published": "2026-12-18T10:50:00+00:00",
-   "summary": "Enzo Maresca says the appeal process relating to Manchester City's Premier League charges will not impact players wanting to join in January.",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-enzo-maresca-man-city_7436415.jpg?20261218105046",
-   "image_fallback": null
-  },
-  {
-   "title": "'We wanted to win for Demi' – Tenerife dedicate win to De Miguel",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cm4gnn1g0vz8o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-18T10:22:59+00:00",
-   "summary": "Tenerife honoured late team-mate Jesus de Miguel with a penalty shootout victory over Andorra,",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/50d1/live/0ac589f0-fac7-11f1-ae35-e9a3296410f4.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/50d1/live/0ac589f0-fac7-11f1-ae35-e9a3296410f4.jpg"
   },
   {
    "title": "Why the Scottish Premiership is Europe's most entertaining league",
@@ -2139,18 +2229,9 @@
    "link": "https://www.bbc.co.uk/sport/football/articles/cmewvvdgnk5ko?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
    "published": "2026-12-18T09:15:33+00:00",
-   "summary": "Ronald Araujo's parents would wrap cloth bandages around his ankles to stop him being kicked, now he's becoming a favourite at Liverpool.",
+   "summary": "Ronald Araujo's parents would wrap cloth bandages around his ankles to stop him being kicked. Now he's becoming a favourite at Liverpool.",
    "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/c340/live/f9f2ea30-f9fb-11f1-8fa1-a54610e984de.jpg",
    "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c340/live/f9f2ea30-f9fb-11f1-8fa1-a54610e984de.jpg"
-  },
-  {
-   "title": "All you need to know ahead of HUGE Scot Prem double-header live on Sky!",
-   "link": "https://www.skysports.com/football/news/12040/13624780/scottish-premiership-celtic-go-to-aberdeen-and-rangers-host-hearts-live-on-sky-could-there-be-a-change-at-the-top",
-   "source": "Sky Sports",
-   "published": "2026-12-18T09:00:00+00:00",
-   "summary": "Who will be the Scottish Premiership Christmas number one?",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-scottish-premiership_7435310.jpg?20261217101928",
-   "image_fallback": null
   },
   {
    "title": "'Bring on relegation' - why some Man Utd fans want the drop",
@@ -2162,69 +2243,6 @@
    "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5dcc/live/9f284dc0-fa37-11f1-857b-116d6e26972c.jpg"
   },
   {
-   "title": "Brazil striker Endrick wants to leave Real Madrid",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c64gnn74r9y3o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-18T08:02:40+00:00",
-   "summary": "Striker Endrick, who has started only two game for Real Madrid this season, says: \"I hope to leave in January or late December so I can play again.\"",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/eb9c/live/a3eb7350-fab4-11f1-911a-e113cdce18ed.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb9c/live/a3eb7350-fab4-11f1-911a-e113cdce18ed.jpg"
-  },
-  {
-   "title": "Fergie, freedom and a Flower of Evil - but did Cantona say it?",
-   "link": "https://www.skysports.com/football/news/12040/13624546/eric-cantona-documentary-man-utd-legend-on-search-for-freedom-and-how-sir-alex-fergusons-backing-helped-discover-his-best",
-   "source": "Sky Sports",
-   "published": "2026-12-18T08:00:00+00:00",
-   "summary": "\"I am a 'Flower of Evil' - but I am a flower of evil in a land of wonderful flowers, with thousands of colours, wonderful ones.\"",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-eric-cantona-doc_7435320.jpg?20261217102309",
-   "image_fallback": null
-  },
-  {
-   "title": "Who am I? Plus today's other quizzes",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cklyww39400zo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-18T06:31:14+00:00",
-   "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
-  },
-  {
-   "title": "Papers: Man Utd consider ex-Inter chief Ausilio for sporting director role",
-   "link": "https://www.skysports.com/football/news/12040/13625170/man-utd-transfer-news-former-inter-milan-chief-piero-ausilio-among-names-considered-for-sporting-director-role-paper-talk",
-   "source": "Sky Sports",
-   "published": "2026-12-17T23:52:00+00:00",
-   "summary": "The top stories and transfer rumours from Friday's newspapers...",
-   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824",
-   "image_fallback": null
-  },
-  {
-   "title": "Vrancken's Hearts keep believing to secure landmark win",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cw1mdd3m1mj8o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-17T23:14:55+00:00",
-   "summary": "Wouter Vrancken lavishes praise on his Hearts players for their belief as they secure a Conference League play-off tie in February.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/3bfa/live/894354b0-fa68-11f1-8b0a-d9efddd337e5.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3bfa/live/894354b0-fa68-11f1-8b0a-d9efddd337e5.jpg"
-  },
-  {
-   "title": "Man City to face Everton, Liverpool land Palace in EFL Cup semis",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-17T22:30:26+00:00",
-   "summary": "Holders Manchester City will face Everton in the semi-finals of the Carabao Cup, with Liverpool taking on Crystal Palace.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/72ad/live/7f70b710-fa5a-11f1-8842-a7f17367fb32.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/72ad/live/7f70b710-fa5a-11f1-8842-a7f17367fb32.jpg"
-  },
-  {
-   "title": "Man Utd target defender Simakan - Friday's gossip",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cm9d77xzz644o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-17T21:24:52+00:00",
-   "summary": "Manchester United target defender Mohamed Simakan, but are likely to miss out on Jean-Philippe Mateta, while Juventus are also keen on Mateta, and Mateo Kovacic is on AC Milan's...",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/d124/live/1df07ba0-fa60-11f1-857b-116d6e26972c.png",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d124/live/1df07ba0-fa60-11f1-857b-116d6e26972c.png"
-  },
-  {
    "title": "Sutton's predictions v Mr Blobby & The Wild Things",
    "link": "https://www.bbc.co.uk/sport/football/articles/ck9870ey46d1o?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
@@ -2234,21 +2252,12 @@
    "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/78ae/live/1f0aba90-f976-11f1-857b-116d6e26972c.jpg"
   },
   {
-   "title": "Fan protests, relegation fears - Lazio are Serie A's surprise leaders",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-17T16:29:22+00:00",
-   "summary": "With fans boycotting their home matches and the team suffering a humiliating cup exit, Lazio were a team in crisis. Now they are top of Serie A and aiming for their first title...",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/05fd/live/8044ea30-f89d-11f1-bf9a-b5a2f62eb40e.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/05fd/live/8044ea30-f89d-11f1-bf9a-b5a2f62eb40e.jpg"
-  },
-  {
-   "title": "Play Super 6 this weekend to win £250,000!",
-   "link": "https://www.skysports.com/football/live-blog/12040/13401137/huge-jackpots-to-win-with-super-6-how-to-play-tips-analysis-and-latest-winner-stories",
+   "title": "Real Madrid and Man Utd make progress over JJ Gabriel deal",
+   "link": "https://www.skysports.com/football/news/12040/13625418/jj-gabriel-transfer-news-manchester-united-and-real-madrid-progressing-over-deal-for-16-year-old-forward",
    "source": "Sky Sports",
-   "published": "2026-12-01T13:00:00+00:00",
-   "summary": "",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-super-6-neville_7436469.jpg?20261218120716",
+   "published": "2026-08-01T07:00:00+00:00",
+   "summary": "Talks between Manchester United and Real Madrid are progressing over a deal for 16-year-old JJ Gabriel.",
+   "image": "https://e0.365dm.com/26/10/1920x1080/skysports-jj-gabriel-man-utd_7369112.jpg?20261005182930",
    "image_fallback": null
   }
  ]
