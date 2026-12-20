@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T21:12:23.232483+00:00",
+ "updated": "2026-12-20T12:01:33.141988+00:00",
  "note": null,
  "quota_remaining": 99,
  "odds_quota_remaining": null,
@@ -2072,31 +2072,94 @@
  "picks": [],
  "news": [
   {
-   "title": "Watkins attracting Premier League interest - Sunday's gossip",
-   "link": "https://www.bbc.co.uk/sport/football/articles/ck3wgw7pg9p0o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-19T20:47:37+00:00",
-   "summary": "Ollie Watkins might be handed a route back to the Premier League, Manchester United are assessing left-back options, Dominik Szoboszlai is considering his Liverpool future, plus...",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/6820/live/fc563ec0-fbe1-11f1-8a11-ef5424b11305.png",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6820/live/fc563ec0-fbe1-11f1-8a11-ef5424b11305.png"
+   "title": "WSL: Man City vs Everton LIVE!",
+   "link": "https://www.skysports.com/football/manchester-city-women-vs-everton-women/live/575843",
+   "source": "Sky Sports",
+   "published": "2026-12-20T11:30:00+00:00",
+   "summary": "",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-wsl-sunday-man-city_7432950.jpg?20261214121852",
+   "image_fallback": null
   },
   {
-   "title": "Steve McClaren takes interim charge of Rotherham after Bruce sacking",
+   "title": "Aberdeen vs Celtic LIVE!",
+   "link": "https://www.skysports.com/football/aberdeen-vs-celtic/live/558441",
+   "source": "Sky Sports",
+   "published": "2026-12-20T10:44:00+00:00",
+   "summary": "",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-celtic-callum-mcgregor_7438126.jpg?20261220113020",
+   "image_fallback": null
+  },
+  {
+   "title": "Why Real Madrid are thriving in Europe but stumbling in La Liga",
+   "link": "https://www.bbc.co.uk/sport/football/articles/crq5v57611yzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-20T07:45:20+00:00",
+   "summary": "Real Madrid have enjoyed a perfect Champions League run this season, but are misfiring in La Liga. BBC Sport looks at why they appear like two different sides.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/5a92/live/2961ca70-fbf5-11f1-ab31-c5e803a2e951.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5a92/live/2961ca70-fbf5-11f1-ab31-c5e803a2e951.jpg"
+  },
+  {
+   "title": "Who am I? Plus today's other quizzes",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c9y7rr8e7dn2o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-20T07:02:56+00:00",
+   "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
+  },
+  {
+   "title": "Man Utd's January signings need 'mentality for a relegation battle'",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-20T06:37:35+00:00",
+   "summary": "Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/9ea5/live/07ffcdf0-fa3d-11f1-9bf3-3358e77b22d3.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9ea5/live/07ffcdf0-fa3d-11f1-9bf3-3358e77b22d3.jpg"
+  },
+  {
+   "title": "Donnarumma slips up again to leave questions over Man City keeper",
+   "link": "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-20T00:01:36+00:00",
+   "summary": "Gianluigi Donnarumma's latest howler for Manchester City was met with sheer disbelief at Etihad Stadium on Saturday.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/edd0/live/622ab520-fc08-11f1-83aa-1be806eb3ef7.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/edd0/live/622ab520-fc08-11f1-83aa-1be806eb3ef7.jpg"
+  },
+  {
+   "title": "Spurs crying out for a goalscorer - and a penalty",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c98r7r2m84n4o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-19T23:57:30+00:00",
+   "summary": "Tottenham Hotspur desperately need a goalscorer, with Dominic Solanke missing a sitter in the defeat at Liverpool and penalties proving elusive.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/2ee7/live/2ab143f0-fbec-11f1-8dc0-6d86132c68dd.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2ee7/live/2ab143f0-fbec-11f1-8dc0-6d86132c68dd.jpg"
+  },
+  {
+   "title": "Pochettino was once his 'protection', now Arteta is the benchmark",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cr15e59v5ggdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-19T22:30:48+00:00",
+   "summary": "Mikel Arteta has overseen a big transformation at Arsenal since taking charge in his first managerial role seven years ago, but what lies ahead for the Spaniard?",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/5cb2/live/8e1253c0-fb2a-11f1-8cff-032d5705a4e0.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5cb2/live/8e1253c0-fb2a-11f1-8cff-032d5705a4e0.jpg"
+  },
+  {
+   "title": "Two-goal Gakpo offers Liverpool timely reminder of quality",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cr5y1yz7g0k3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-19T21:58:13+00:00",
+   "summary": "Liverpool's win over Tottenham showed that Cody Gakpo is still a valuable asset for Andoni Iraola's side.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/0112/live/24de22a0-fbeb-11f1-a108-ebdb8a0af33b.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0112/live/24de22a0-fbeb-11f1-a108-ebdb8a0af33b.jpg"
+  },
+  {
+   "title": "McClaren takes interim charge of Rotherham after Bruce sacking",
    "link": "https://www.bbc.co.uk/sport/football/articles/cqx2vzknk8p8o?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
    "published": "2026-12-19T20:35:02+00:00",
-   "summary": "League Two strugglers Rotherham United sack boss Alex Bruce after less than five months in charge.",
+   "summary": "League Two strugglers Rotherham United sack boss Alex Bruce after less than five months in charge and replace him with head of football Steve McClaren.",
    "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/2255/live/1f79a1a0-fbea-11f1-83aa-1be806eb3ef7.png",
    "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2255/live/1f79a1a0-fbea-11f1-83aa-1be806eb3ef7.png"
-  },
-  {
-   "title": "Gakpo shows why Spurs wanted him; Donnarumma proves a problem for Man City",
-   "link": "https://www.skysports.com/football/news/12040/13625687/xxxx-premier-league-hits-and-misses",
-   "source": "Sky Sports",
-   "published": "2026-12-19T20:20:00+00:00",
-   "summary": "",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-cody-gakpo-liverpool_7437909.jpg?20261219201829",
-   "image_fallback": null
   },
   {
    "title": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
@@ -2108,24 +2171,6 @@
    "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2ca6/live/64d88f80-fbe6-11f1-b462-6bbda1ac84cb.jpg"
   },
   {
-   "title": "De Zerbi: 'We will wait for the excuse' after Spurs denied penalty",
-   "link": "https://www.skysports.com/football/news/12040/13625933/roberto-de-zerbi-demands-answers-over-spurs-penalty-decision-we-will-wait-for-the-excuse",
-   "source": "Sky Sports",
-   "published": "2026-12-19T20:09:00+00:00",
-   "summary": "James Maddison and Roberto De Zerbi were left frustrated by the decision not to award Tottenham a penalty moments before Liverpool scored their late winner in a 2-1 victory at A...",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-de-zerbi-spurs_7437919.jpg?20261219203032",
-   "image_fallback": null
-  },
-  {
-   "title": "Coventry earn late point to extend Bournemouth's winless run",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cmy8611vnp78o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-19T20:00:40+00:00",
-   "summary": "Substitute Tatsuhiro Sakamoto's 89th-minute equaliser earns Coventry City a 1-1 away draw at Bournemouth, as Marco Rose's side go six games without a win in all competitions.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/89dd/live/e8172b20-fbde-11f1-857b-116d6e26972c.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/89dd/live/e8172b20-fbde-11f1-857b-116d6e26972c.jpg"
-  },
-  {
    "title": "Barnes scores twice as Newcastle come back to thrash Brentford",
    "link": "https://www.bbc.co.uk/sport/football/videos/cw7v2vjddpv5o?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
@@ -2133,15 +2178,6 @@
    "summary": "Harvey Barnes scores twice as Newcastle United come from behind to beat 10-man Brentford 4-1 at the Gtech Community Stadium in the Premier League.",
    "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/53aa/live/5a76c380-fbd3-11f1-857b-116d6e26972c.jpg",
    "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/53aa/live/5a76c380-fbd3-11f1-857b-116d6e26972c.jpg"
-  },
-  {
-   "title": "Calvert-Lewin at the double as Leeds see off 10-man Fulham",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cmq5v990lle9o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-19T20:00:31+00:00",
-   "summary": "Dominic Calvert-Lewin scores twice as Leeds United beat 10-man Fulham 3-0 at Elland Road, to move up to fifth in the Premier League table.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/2c8c/live/811b9d40-fbe1-11f1-b462-6bbda1ac84cb.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c8c/live/811b9d40-fbe1-11f1-b462-6bbda1ac84cb.jpg"
   },
   {
    "title": "Haaland scores twice as Man City beat Hull to keep pressure on Arsenal",
@@ -2159,69 +2195,6 @@
    "published": "2026-12-19T19:25:00+00:00",
    "summary": "Cody Gakpo's double ensured Liverpool moved up to third in the Premier League after a 2-1 victory over Tottenham at Anfield.",
    "image": "https://e0.365dm.com/26/12/1920x1080/skysports-cody-gakpo-liverpool_7437890.jpg?20261219195047",
-   "image_fallback": null
-  },
-  {
-   "title": "Gakpo stars while Solanke flops - player ratings for Liverpool v Spurs",
-   "link": "https://www.bbc.co.uk/sport/football/articles/crkgvg1k3qdyo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-19T19:24:58+00:00",
-   "summary": "How Liverpool and Tottenham's players rated in their Premier League match at Anfield.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/3047/live/74ef73b0-fbdd-11f1-b5f9-8b264c658e18.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3047/live/74ef73b0-fbdd-11f1-b5f9-8b264c658e18.jpg"
-  },
-  {
-   "title": "Clement celebrates Norwich win on call with team",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cm9d7d30304no?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-19T19:24:12+00:00",
-   "summary": "Norwich City players celebrate win against Wolves with video call with manager Phillippe Clement, who was watching from home.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/5ca2/live/3a226be0-fbdb-11f1-b5f9-8b264c658e18.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5ca2/live/3a226be0-fbdb-11f1-b5f9-8b264c658e18.jpg"
-  },
-  {
-   "title": "'Best referees in the galaxy' - Arbeloa fumes after loss",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cvde1epdw0jzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-19T19:06:55+00:00",
-   "summary": "Fulham boss Alvaro Arbeloa sarcastically states he has to say the Premier League has \"the best referees in the galaxy\" after several decisions in the 3-0 defeat by Leeds.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/09da/live/e67f8d70-fbd9-11f1-b5f9-8b264c658e18.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/09da/live/e67f8d70-fbd9-11f1-b5f9-8b264c658e18.jpg"
-  },
-  {
-   "title": "Donnarumma slips up again to leave questions over Man City keeper",
-   "link": "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-19T18:46:10+00:00",
-   "summary": "Gianluigi Donnarumma's latest howler for Manchester City was met with sheer disbelief at Etihad Stadium on Saturday.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/db5a/live/1e122130-fbd0-11f1-9a8c-55ba8513df27.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db5a/live/1e122130-fbd0-11f1-9a8c-55ba8513df27.jpg"
-  },
-  {
-   "title": "Maresca admits he was 'shaking' after Donnarumma error",
-   "link": "https://www.skysports.com/football/news/12040/13625888/man-city-2-1-hull-enzo-maresca-says-he-was-shaking-after-gianluigi-donnarumma-error",
-   "source": "Sky Sports",
-   "published": "2026-12-19T18:34:00+00:00",
-   "summary": "Enzo Maresca admits he was \"shaking\" after Gianluigi Donnarumma's late error gifted Hull City a goal to tee up a nervy finish in the narrow 2-1 win at the Etihad Stadium.",
-   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-gianluigi-donnarumma_7437810.jpg?20261219184316",
-   "image_fallback": null
-  },
-  {
-   "title": "Jaissle's improving Newcastle are Premier League's best away team",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cwx2e23g8zvxo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-19T17:35:14+00:00",
-   "summary": "Newcastle supporters suffered a painful experience in their last match at St James' Park with a derby loss to Sunderland, but the Magpies' travelling fans are having plenty to c...",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/938c/live/6ed45670-fbe8-11f1-b462-6bbda1ac84cb.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/938c/live/6ed45670-fbe8-11f1-b462-6bbda1ac84cb.jpg"
-  },
-  {
-   "title": "Boro stay top after edging past Portsmouth",
-   "link": "https://www.skysports.com/football/middlesbrough-vs-portsmouth/report/560754",
-   "source": "Sky Sports",
-   "published": "2026-12-19T17:15:00+00:00",
-   "summary": "Tommy Conway's second goal of the season enabled Middlesbrough to claim a 1-0 win over Portsmouth and retain top spot in the Sky Bet Championship table.",
-   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-tommy-conway-middlesbrough_7437541.jpg?20261219162703",
    "image_fallback": null
   },
   {
@@ -2243,49 +2216,13 @@
    "image_fallback": null
   },
   {
-   "title": "Haaland sees off Hull despite scare after Donnarumma error",
-   "link": "https://www.skysports.com/football/manchester-city-vs-hull-city/report/559601",
-   "source": "Sky Sports",
-   "published": "2026-12-19T17:00:00+00:00",
-   "summary": "Erling Haaland scored to help Manchester City beat Hull City 2-1 at the Etihad Stadium despite a nervy finale thanks to Gianluigi Donnarumma’s awful error.",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-erling-haaland-manchester-city_7437507.jpg?20261219161021",
-   "image_fallback": null
-  },
-  {
-   "title": "Sakamoto's late header earns Coventry crucial point at Bournemouth",
-   "link": "https://www.skysports.com/football/bournemouth-vs-coventry-city/report/559595",
-   "source": "Sky Sports",
-   "published": "2026-12-19T17:00:00+00:00",
-   "summary": "Tatsuhiro Sakamoto's late header earned Coventry City a hard-fought 1-1 draw at Bournemouth as Marco Rose's side's winless run stretched to six matches in all competitions.",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-tatsuhiro-sakamoto_7437574.jpg?20261219165858",
-   "image_fallback": null
-  },
-  {
-   "title": "Leeds late show sinks 10-man Fulham as VAR takes centre-stage",
-   "link": "https://www.skysports.com/football/leeds-united-vs-fulham/report/559599",
-   "source": "Sky Sports",
-   "published": "2026-12-19T17:00:00+00:00",
-   "summary": "Leeds won a fourth straight Premier League match for the first time in 25 years and climbed to fourth after beating 10-man Fulham 3-0 in a game where VAR took centre-stage again.",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-dominic-clavert-lewin_7437562.jpg?20261219164535",
-   "image_fallback": null
-  },
-  {
-   "title": "Dundee United end winless home run with Kilmarnock victory",
-   "link": "https://www.skysports.com/football/dundee-united-vs-kilmarnock/report/558442",
-   "source": "Sky Sports",
-   "published": "2026-12-19T17:00:00+00:00",
-   "summary": "Dundee United ended a run of successive home defeats with a 1-0 win over Kilmarnock at Tannadice.",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-dundee-united-zac-sapsford_7437809.jpg?20261219184252",
-   "image_fallback": null
-  },
-  {
-   "title": "Gakpo haunts Spurs again to earn Liverpool win LIVE!",
-   "link": "https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/live/559600",
-   "source": "Sky Sports",
-   "published": "2026-12-19T15:30:00+00:00",
-   "summary": "",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-cody-gakpo-liverpool_7437852.jpg?20261219192008",
-   "image_fallback": null
+   "title": "Sutton's predictions v Mr Blobby & The Wild Things",
+   "link": "https://www.bbc.co.uk/sport/football/articles/ck9870ey46d1o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-17T17:35:39+00:00",
+   "summary": "BBC Sport football expert Chris Sutton takes on Mr Blobby and rock band The Wild Things, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixt...",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/78ae/live/1f0aba90-f976-11f1-857b-116d6e26972c.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/78ae/live/1f0aba90-f976-11f1-857b-116d6e26972c.jpg"
   }
  ]
 }
