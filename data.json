@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T00:26:52.247822+00:00",
+ "updated": "2026-12-22T13:52:53.505877+00:00",
  "note": null,
  "quota_remaining": 99,
  "odds_quota_remaining": null,
@@ -2072,6 +2072,105 @@
  "picks": [],
  "news": [
   {
+   "title": "Richarlison agrees to join Trabzonspor from Tottenham",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-22T13:27:14+00:00",
+   "summary": "Richarlison is set to join Trabzonspor from Tottenham after agreeing personal terms with the Turkish side.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/b6da/live/4520d770-fd2a-11f1-92be-130b135e015a.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6da/live/4520d770-fd2a-11f1-92be-130b135e015a.jpg"
+  },
+  {
+   "title": "'I lost my career overnight' - How Copping rebuilt after head injury",
+   "link": "https://www.skysports.com/football/news/12040/13616687/bobby-copping-interview-forced-to-quit-football-due-to-head-injury-but-now-reinventing-himself-at-lincoln-city",
+   "source": "Sky Sports",
+   "published": "2026-12-22T12:00:00+00:00",
+   "summary": "Bobby Copping remembers the moment in July 2020 that his life changed. Peterborough United were back in training following the pandemic. “I had worked incredibly hard because I...",
+   "image": "https://e0.365dm.com/26/11/1920x1080/skysports-bobby-copping-lincoln-city_7420159.jpg?20261129213325",
+   "image_fallback": null
+  },
+  {
+   "title": "The tactical tweak that could save Man Utd from relegation",
+   "link": "https://www.skysports.com/football/news/12040/13626509/mauricio-pochettinos-switch-to-a-back-three-could-tactical-tweak-keep-man-utd-in-premier-league",
+   "source": "Sky Sports",
+   "published": "2026-12-22T11:34:00+00:00",
+   "summary": "There were marked differences in Manchester United's performance at Arsenal at the weekend. The first half was horribly erratic and open - and essentially cost them the game. Bu...",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-bruno-fernandes-man-utd_7438661.jpg?20261220174841",
+   "image_fallback": null
+  },
+  {
+   "title": "Transfer Centre LIVE! Send us your January transfer window questions",
+   "link": "https://www.skysports.com/football/live-blog/12040/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
+   "source": "Sky Sports",
+   "published": "2026-12-22T11:30:00+00:00",
+   "summary": "",
+   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-premier-league-transfer_7336559.jpg?20260831131039",
+   "image_fallback": null
+  },
+  {
+   "title": "Man City appeal hearing concludes - this is what happens now",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-22T10:39:11+00:00",
+   "summary": "It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Manchester City?",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/fe6b/live/0b76a950-f889-11f1-9640-53a78e398cb4.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fe6b/live/0b76a950-f889-11f1-9640-53a78e398cb4.jpg"
+  },
+  {
+   "title": "Man Utd target Watkins has 'no interest' in Premier League return",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmdxxr2yzkj9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-22T10:12:36+00:00",
+   "summary": "Former Aston Villa striker Ollie Watkins has \"no interest\" in a move back to the Premier League after being linked with Man Utd and Tottenham.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/e0af/live/0e806240-fdec-11f1-aeca-836e7cd560a6.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e0af/live/0e806240-fdec-11f1-aeca-836e7cd560a6.jpg"
+  },
+  {
+   "title": "The Arsenal youngster stepping out of his comfort zone to make a name for himself",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c64gnnegex0lo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-22T09:37:14+00:00",
+   "summary": "BBC Sport talks to Arsenal's Charles Sagoe Jr about his journey from academy to playing in Europe.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/f4b3/live/d32eaa50-fa29-11f1-89f2-4ff09550d950.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f4b3/live/d32eaa50-fa29-11f1-89f2-4ff09550d950.jpg"
+  },
+  {
+   "title": "Neymar extends contract with Santos",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c3vggw4rvwz7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-22T08:34:53+00:00",
+   "summary": "Neymar ends speculation about his future by signing a new contract until December 2027 with Brazilian club Santos.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/e72b/live/895b7c70-fddd-11f1-b2ba-512104b4ad08.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e72b/live/895b7c70-fddd-11f1-b2ba-512104b4ad08.jpg"
+  },
+  {
+   "title": "Top for Christmas but will 2027 deliver for Boro?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cv622rew623do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-22T08:33:12+00:00",
+   "summary": "Middlesbrough can enjoy Christmas at the top of the Championship, but will they get the Premier League present they crave?",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/21e0/live/27f6a460-fd37-11f1-bbf3-2f61110603a9.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/21e0/live/27f6a460-fd37-11f1-bbf3-2f61110603a9.jpg"
+  },
+  {
+   "title": "Rooney to star in new BBC football quiz show",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cqlyynkd3gjko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-22T08:00:07+00:00",
+   "summary": "Former England and Manchester United captain Wayne Rooney is to feature in a new BBC football quiz show called Can You Beat Wayne Rooney?",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/0319/live/7c7d2810-fd64-11f1-9a65-0bf1ce1069b4.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0319/live/7c7d2810-fd64-11f1-9a65-0bf1ce1069b4.jpg"
+  },
+  {
+   "title": "The teenager capped by three countries and tipped to replace Kane",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cx30gggeg1p0o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-22T07:31:03+00:00",
+   "summary": "Thomas Tuchel must find a long-term replacement for England striker Harry Kane. The solution could be an 18-year-old playing in France who has already represented Portugal and V...",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/17b3/live/c0da2760-fad0-11f1-8681-e74b0f3b9c42.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/17b3/live/c0da2760-fad0-11f1-8681-e74b0f3b9c42.jpg"
+  },
+  {
    "title": "Alysson outshines Estevao as Villa's £10m Brazilian find impresses again",
    "link": "https://www.bbc.co.uk/sport/football/articles/ck0jjpj3d238o?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
@@ -2081,7 +2180,7 @@
    "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c086/live/f83a0630-fd96-11f1-bffd-33d8b8a4049a.jpg"
   },
   {
-   "title": "One rushed and one overturned - Aston Villa's red card chaos",
+   "title": "One rushed and one overturned - Aston Villa's red-card chaos",
    "link": "https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
    "published": "2026-12-22T00:06:14+00:00",
@@ -2099,24 +2198,6 @@
    "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb6d/live/30338d90-fd97-11f1-b462-6bbda1ac84cb.png"
   },
   {
-   "title": "'Erratic, immature and inconsistent' - Chelsea's issues laid bare after Villa loss",
-   "link": "https://www.skysports.com/football/news/12040/13626649/chelsea-0-2-aston-villa-inconsistent-chelsea-once-again-pay-the-price-for-defensive-immaturity-in-home-defeat",
-   "source": "Sky Sports",
-   "published": "2026-12-21T22:31:00+00:00",
-   "summary": "Gary Neville says Chelsea's inconsistency and defensive frailties once again proved to be their undoing in their 2-0 home defeat to Aston Villa.",
-   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-morgan-rogers-chelsea_7439651.jpg?20261221225055",
-   "image_fallback": null
-  },
-  {
-   "title": "Papers: Man Utd set to revive interest in Premier League defender",
-   "link": "https://www.skysports.com/football/news/12040/13626639/man-utd-set-to-revive-interest-in-fulham-defender-antonee-robinson-in-january-transfer-window-paper-talk",
-   "source": "Sky Sports",
-   "published": "2026-12-21T22:30:00+00:00",
-   "summary": "The top stories and transfer rumours from Tuesday's newspapers...",
-   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824",
-   "image_fallback": null
-  },
-  {
    "title": "Ten-man Villa earn win at Chelsea as two-goal hero Alysson escapes red",
    "link": "https://www.skysports.com/football/chelsea-vs-aston-villa/report/559598",
    "source": "Sky Sports",
@@ -2126,15 +2207,6 @@
    "image_fallback": null
   },
   {
-   "title": "Man City appeal hearing concludes with outcome expected in January",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-21T21:09:37+00:00",
-   "summary": "Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the end of...",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/217b/live/79565be0-fd80-11f1-b2e6-7709823a694a.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/217b/live/79565be0-fd80-11f1-b2e6-7709823a694a.jpg"
-  },
-  {
    "title": "Man Utd want Espanyol's Fernandez - Tuesday's gossip",
    "link": "https://www.bbc.co.uk/sport/football/articles/cm7885gnddp0o?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
@@ -2142,105 +2214,6 @@
    "summary": "Manchester United are interested in Espanyol striker Roberto Fernandez, Liverpool will not sell Rio Ngumoha and Arsenal want Danish midfielder Victor Froholdt.",
    "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/8783/live/4b296000-fd80-11f1-b462-6bbda1ac84cb.png",
    "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8783/live/4b296000-fd80-11f1-b462-6bbda1ac84cb.png"
-  },
-  {
-   "title": "Man City charges Q&A: What happens now the appeal hearing is done?",
-   "link": "https://www.skysports.com/football/news/12040/13626456/man-city-premier-league-charges-what-happens-now-appeal-hearing-has-come-to-an-end",
-   "source": "Sky Sports",
-   "published": "2026-12-21T20:23:00+00:00",
-   "summary": "Manchester City's appeal hearing into their guilty verdict of over 100 charges related to breaches of Premier League financial rules has come to an end. Sky Sports News explains...",
-   "image": "https://e2.365dm.com/25/07/1920x1080/skysports-premier-league-manchester-city_6978987.jpg?20250731135029",
-   "image_fallback": null
-  },
-  {
-   "title": "Man City appeal hearing concludes with decision expected in January",
-   "link": "https://www.skysports.com/football/news/12040/13626611/man-city-charges-appeal-hearing-concludes-as-club-awaits-decision-over-premier-league-rule-breaches",
-   "source": "Sky Sports",
-   "published": "2026-12-21T19:57:00+00:00",
-   "summary": "Manchester City's appeal hearing against a ruling that they breached 114 Premier League financial rules has concluded, with a decision expected in January.",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-manchester-city_7428075.jpg?20261208164510",
-   "image_fallback": null
-  },
-  {
-   "title": "Burnley under transfer embargo for late accounts",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c9m22n6kzz5do?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-21T19:03:41+00:00",
-   "summary": "Burnley are placed under a transfer embargo for filing their annual accounts late.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/e704/live/774cfc80-fd6e-11f1-9a65-0bf1ce1069b4.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e704/live/774cfc80-fd6e-11f1-9a65-0bf1ce1069b4.jpg"
-  },
-  {
-   "title": "Indian football chief 'fully supports' British players wanting call-up",
-   "link": "https://www.skysports.com/football/news/12040/13626477/devs-digest-indian-football-chief-praful-patel-fully-supports-british-players-wanting-to-play-for-india",
-   "source": "Sky Sports",
-   "published": "2026-12-21T15:05:00+00:00",
-   "summary": "All India Football Federation (AIFF) president Praful Patel \"fully supports\" the five British Indians playing in England who have written to authorities declaring their interest...",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-dev-digest-praful-patel_7439259.jpg?20261221125854",
-   "image_fallback": null
-  },
-  {
-   "title": "Striker, centre-back and left-back - rock-bottom Man Utd's January transfer plan",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-21T14:14:15+00:00",
-   "summary": "Manchester United need to buy their way out of trouble at the bottom of the Premier League. It might not be easy",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/999a/live/c6452d80-fd41-11f1-857b-116d6e26972c.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/999a/live/c6452d80-fd41-11f1-857b-116d6e26972c.jpg"
-  },
-  {
-   "title": "WSL latest: Buurman signs new deal at Chelsea",
-   "link": "https://www.skysports.com/football/live-blog/12040/13208899/wsl-news-transfers-rumours-gossip-and-womens-football-latest",
-   "source": "Sky Sports",
-   "published": "2026-12-21T13:30:00+00:00",
-   "summary": "",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-veerle-buurman-chelsea-women_7439283.jpg?20261221133057",
-   "image_fallback": null
-  },
-  {
-   "title": "England assistant Barry on Ipswich job shortlist",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cwp99rp8emgzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-21T12:35:27+00:00",
-   "summary": "England assistant manager Anthony Barry is among the names shortlisted by Ipswich Town as they seek a successor to Gary O'Neil, the BBC understands.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/d74e/live/91fb3510-fd4b-11f1-846a-eb263a05727a.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d74e/live/91fb3510-fd4b-11f1-846a-eb263a05727a.jpg"
-  },
-  {
-   "title": "Tottenham agree to sell Richarlison to Trabzonspor",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-21T10:44:59+00:00",
-   "summary": "Tottenham agree to sell Brazil forward Richarlison to Trabzonspor in a deal worth about £10m.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/b6da/live/4520d770-fd2a-11f1-92be-130b135e015a.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6da/live/4520d770-fd2a-11f1-92be-130b135e015a.jpg"
-  },
-  {
-   "title": "Pocognoli - from humble beginnings to Scotland job",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cm9wwjne728qo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-21T09:20:06+00:00",
-   "summary": "Scotland head coach Sebastien Pocognoli comes across as a man who utterly believes in what he's doing, writes Tom English.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/623a/live/f3f3d170-fd1c-11f1-adc9-23e6e114da34.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/623a/live/f3f3d170-fd1c-11f1-adc9-23e6e114da34.jpg"
-  },
-  {
-   "title": "'I felt I was representing all girls' - life as a female Premier League official",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c6kgrr711g04o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-21T06:49:31+00:00",
-   "summary": "Natalie Aspinall opens up about family life, the challenges she faced in football and the legacy she hopes to leave.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/ca25/live/804d6270-fa0d-11f1-9bd3-41cc38a77406.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ca25/live/804d6270-fa0d-11f1-9bd3-41cc38a77406.jpg"
-  },
-  {
-   "title": "Arsenal edge five-goal contest to leave Man Utd bottom at Christmas",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cxr5g11e830do?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-20T20:03:21+00:00",
-   "summary": "Reigning champions Arsenal hold on for a 3-2 win over Manchester United to restore their six-point lead at the top of the Premier League and leave Mauricio Pochettino's side bot...",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/edb4/live/794d3630-fca6-11f1-b462-6bbda1ac84cb.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/edb4/live/794d3630-fca6-11f1-b462-6bbda1ac84cb.jpg"
   }
  ]
 }
