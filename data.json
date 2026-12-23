@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T22:58:38.237815+00:00",
+ "updated": "2026-12-23T13:37:32.233882+00:00",
  "note": null,
  "quota_remaining": 99,
  "odds_quota_remaining": null,
@@ -2072,6 +2072,78 @@
  "picks": [],
  "news": [
   {
+   "title": "Maresca happy with Donnarumma despite mistakes",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmg44q77zw4yo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-23T13:06:21+00:00",
+   "summary": "Manchester City manager Enzo Maresca reiterates his support of goalkeeper Gianluigi Donnarumma and insists back-up Geronimo Rulli is \"good enough\" to play.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/0ef3/live/259fc8b0-fecf-11f1-839e-310ed0f73c2d.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0ef3/live/259fc8b0-fecf-11f1-839e-310ed0f73c2d.jpg"
+  },
+  {
+   "title": "Barton to remain in prison for Christmas as bail application refused",
+   "link": "https://www.skysports.com/football/news/12040/13627051/joey-barton-former-footballer-to-remain-in-prison-over-christmas-as-bail-application-refused",
+   "source": "Sky Sports",
+   "published": "2026-12-23T11:20:00+00:00",
+   "summary": "Former footballer Joey Barton will remain in prison for Christmas after a bail application was refused.",
+   "image": "https://e2.365dm.com/25/12/1920x1080/skysports-joey-barton-liverpool_7104580.jpg?20251208104745",
+   "image_fallback": null
+  },
+  {
+   "title": "McInnes 'pretty sure' of Penrice deal & hints at Bouanani talks",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cqdrrj76y1n1o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-23T11:14:22+00:00",
+   "summary": "Manager Derek McInnes expects left-back James Penrice to stay at Rangers after his loan deal from AEK Athens finishes.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/2e3b/live/2dd72ee0-fec7-11f1-857b-116d6e26972c.png",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2e3b/live/2dd72ee0-fec7-11f1-857b-116d6e26972c.png"
+  },
+  {
+   "title": "O'Reilly agrees contract extension as Man City appeal verdict looms",
+   "link": "https://www.skysports.com/football/news/12040/13627042/man-citys-nico-oreilly-agrees-contract-extension-as-appeal-verdict-looms-in-case-against-premier-league",
+   "source": "Sky Sports",
+   "published": "2026-12-23T10:44:00+00:00",
+   "summary": "Nico O'Reilly has become the first Manchester City player to agree a new contract extension since the club were found guilty of breaching more than 100 of the Premier League's f...",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-nico-o-reilly-man-city_7440460.jpg?20261223115508",
+   "image_fallback": null
+  },
+  {
+   "title": "The lost art of nicknames, and why Brazilians are dropping them",
+   "link": "https://www.bbc.co.uk/sport/football/articles/ck987n03gqyvo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-23T07:20:22+00:00",
+   "summary": "Where once we had Ricardo 'Harry Potter' Quaresma and the 'Eighth King of Rome', it now seems the art of a good nickname in football is dying out.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/31de/live/5dc2e850-ee8d-11f1-abd1-5701c4c00f42.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31de/live/5dc2e850-ee8d-11f1-abd1-5701c4c00f42.jpg"
+  },
+  {
+   "title": "Who am I? Plus today's other quizzes",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c5n4eez0xprpo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-23T07:07:41+00:00",
+   "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
+  },
+  {
+   "title": "'What happened to us can happen today' - Man Utd's relegation warning",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-23T06:57:24+00:00",
+   "summary": "Sammy McIlroy, a veteran of Manchester United's 1973-74 relegation campaign, recalls what it was like to go down 53 years ago.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/e22a/live/5aa29bd0-fdff-11f1-857b-116d6e26972c.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e22a/live/5aa29bd0-fdff-11f1-857b-116d6e26972c.jpg"
+  },
+  {
+   "title": "Papers: Espanyol striker Fernandez a leading target for Man Utd in January",
+   "link": "https://www.skysports.com/football/news/12040/13626922/man-utd-make-espanyol-striker-roberto-fernandez-a-leading-transfer-target-in-january-window-paper-talk",
+   "source": "Sky Sports",
+   "published": "2026-12-22T22:51:00+00:00",
+   "summary": "The top stories and transfer rumours from Wednesday's newspapers...",
+   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824",
+   "image_fallback": null
+  },
+  {
    "title": "Arsenal and Palace last U21 sides to exit EFL Trophy",
    "link": "https://www.bbc.co.uk/sport/football/articles/cvgllknrn6ewo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
@@ -2117,15 +2189,6 @@
    "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f3db/live/46767eb0-fe22-11f1-8a12-ff4890b186c7.jpg"
   },
   {
-   "title": "Ruiz leaves Brighton after only four months",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cw8ddj7810j0o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-22T18:54:36+00:00",
-   "summary": "Arturo Ruiz leaves his position as Brighton manager just four months after joining on the eve of the Women's Super League season.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/03f6/live/b7da8b20-fe39-11f1-956f-bf3173795f07.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/03f6/live/b7da8b20-fe39-11f1-956f-bf3173795f07.jpg"
-  },
-  {
    "title": "Club legend Kerr to rejoin Chelsea Women",
    "link": "https://www.skysports.com/football/news/12040/13626862/sam-kerr-chelseas-joint-record-womens-goalscorer-rejoins-on-three-and-a-half-year-deal",
    "source": "Sky Sports",
@@ -2133,15 +2196,6 @@
    "summary": "Sam Kerr will rejoin Chelsea on a three-and-a-half-year contract from Gotham FC in January.",
    "image": "https://e2.365dm.com/24/06/1920x1080/sam-kerr-new-deal-kerr-chelsea_6580462.jpg?20240613113228",
    "image_fallback": null
-  },
-  {
-   "title": "Southampton fined £80K over 'inflammatory' behaviour in Boro match",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmx22lxg55ldo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-22T16:23:49+00:00",
-   "summary": "Southampton's behaviour in last month's win over Middlesbrough is described as \"inflammatory\", with Saints fined £80,000 by the FA.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/5047/live/a6034c60-fe0d-11f1-946f-6352b676968a.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5047/live/a6034c60-fe0d-11f1-946f-6352b676968a.jpg"
   },
   {
    "title": "Arsenal's clashes with Man Utd and Liverpool among games live on Sky in February",
@@ -2162,15 +2216,6 @@
    "image_fallback": null
   },
   {
-   "title": "Rangers hit with ticket sanctions over fans' pyro use",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmwyyexr9q8vo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-22T15:42:35+00:00",
-   "summary": "Rangers' allocation at St Johnstone is reduced by 1,250 following the use of pyrotechnics by some of the Ibrox club's fans.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/ff8d/live/50467ee0-fe1d-11f1-8a12-ff4890b186c7.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ff8d/live/50467ee0-fe1d-11f1-8a12-ff4890b186c7.jpg"
-  },
-  {
    "title": "It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?",
    "link": "https://www.bbc.co.uk/sport/football/articles/cq1md4r181pvo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
@@ -2180,33 +2225,6 @@
    "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb88/live/df744170-fe21-11f1-8a12-ff4890b186c7.jpg"
   },
   {
-   "title": "Scot Prem: Rangers hit by largest SPFL ticket sanction over pyro displays",
-   "link": "https://www.skysports.com/football/live-blog/12040/13176154/scottish-premiership-news-transfers-rumours-gossip-and-more",
-   "source": "Sky Sports",
-   "published": "2026-12-22T15:00:00+00:00",
-   "summary": "",
-   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-rangers-pyro_7439963.jpg?20261222150437",
-   "image_fallback": null
-  },
-  {
-   "title": "Forest latest: Norwich loan offer for goalkeeper turned down",
-   "link": "https://www.skysports.com/football/live-blog/12040/13279316/nottingham-forest-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-   "source": "Sky Sports",
-   "published": "2026-12-22T14:45:00+00:00",
-   "summary": "",
-   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-nottingham-forest_7331923.jpg?20260826154014",
-   "image_fallback": null
-  },
-  {
-   "title": "Transfer Centre LIVE! Your January transfer window questions answered",
-   "link": "https://www.skysports.com/football/live-blog/12040/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
-   "source": "Sky Sports",
-   "published": "2026-12-22T11:30:00+00:00",
-   "summary": "",
-   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-premier-league-transfer_7336559.jpg?20260831131039",
-   "image_fallback": null
-  },
-  {
    "title": "Man City appeal hearing concludes - this is what happens now",
    "link": "https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
@@ -2214,24 +2232,6 @@
    "summary": "It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Manchester City?",
    "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/fe6b/live/0b76a950-f889-11f1-9640-53a78e398cb4.jpg",
    "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fe6b/live/0b76a950-f889-11f1-9640-53a78e398cb4.jpg"
-  },
-  {
-   "title": "The teenager capped by three countries and tipped to replace Kane",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cx30gggeg1p0o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-22T07:31:03+00:00",
-   "summary": "Thomas Tuchel must find a long-term replacement for England striker Harry Kane. The solution could be an 18-year-old playing in France who has already represented Portugal and V...",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/17b3/live/c0da2760-fad0-11f1-8681-e74b0f3b9c42.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/17b3/live/c0da2760-fad0-11f1-8681-e74b0f3b9c42.jpg"
-  },
-  {
-   "title": "One rushed and one overturned - Aston Villa's red-card chaos",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-22T00:06:14+00:00",
-   "summary": "They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/fb2f/live/cde848b0-fd96-11f1-857b-116d6e26972c.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fb2f/live/cde848b0-fd96-11f1-857b-116d6e26972c.jpg"
   }
  ]
 }
