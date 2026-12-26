@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T22:47:12.852119+00:00",
+ "updated": "2026-12-26T12:53:10.002670+00:00",
  "note": null,
  "quota_remaining": 99,
  "odds_quota_remaining": null,
@@ -2072,6 +2072,87 @@
  "picks": [],
  "news": [
   {
+   "title": "Alexander-Arnold linked with Bayern move - Saturday's gossip",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmgrrwdljenno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-26T12:17:02+00:00",
+   "summary": "Trent Alexander-Arnold linked with a move to Bayern Munich, Manchester United target Jarell Quansah and Tottenham join the race to sign Inter striker Marcus Thuram.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/ec28/live/d5f69a00-0126-11f2-83aa-1be806eb3ef7.png",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ec28/live/d5f69a00-0126-11f2-83aa-1be806eb3ef7.png"
+  },
+  {
+   "title": "Sheff Utd take the lead against Middlesbrough LIVE!",
+   "link": "https://www.skysports.com/football/sheffield-united-vs-middlesbrough/live/560770",
+   "source": "Sky Sports",
+   "published": "2026-12-26T11:10:00+00:00",
+   "summary": "",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-patrick-bamford-sheffield-united_7441652.jpg?20261226124407",
+   "image_fallback": null
+  },
+  {
+   "title": "Villa lead Leeds through Jackson LIVE!",
+   "link": "https://www.skysports.com/football/aston-villa-vs-leeds-united/live/559604",
+   "source": "Sky Sports",
+   "published": "2026-12-26T11:00:00+00:00",
+   "summary": "",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-aston-villa_7441649.jpg?20261226124147",
+   "image_fallback": null
+  },
+  {
+   "title": "Why Donnarumma is struggling - and what Man City should do",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-26T08:28:00+00:00",
+   "summary": "Tony Pulis explains how he would deal with a goalkeeper who is making as many mistakes as Manchester City's Gianluigi Donnarumma has this season.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/9131/live/c410aea0-ff20-11f1-884f-bfae41121104.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9131/live/c410aea0-ff20-11f1-884f-bfae41121104.jpg"
+  },
+  {
+   "title": "'Now it looks a bit spicy' - Hart on keepers, tears and trophies",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmdx1w7r5p7wo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-26T08:27:40+00:00",
+   "summary": "Joe Hart has seen and done it all, winning trophies in England and Scotland and representing his country at major tournaments. He tells Kelly Somers about his highs and lows.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/27d5/live/0762f7f0-f95c-11f1-b36e-f5b06db2f034.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/27d5/live/0762f7f0-f95c-11f1-b36e-f5b06db2f034.jpg"
+  },
+  {
+   "title": "Lampard offers Alonso backing ahead of Chelsea reunion",
+   "link": "https://www.skysports.com/football/news/12040/13627141/frank-lampard-lends-support-to-xabi-alonso-and-says-chelsea-will-return-to-top-in-future",
+   "source": "Sky Sports",
+   "published": "2026-12-26T08:00:00+00:00",
+   "summary": "Frank Lampard has given his backing to Chelsea manager Xabi Alonso as the Coventry boss prepares to face his former club.",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-xabi-alonso-frank-lampard_7440774.jpg?20261223221138",
+   "image_fallback": null
+  },
+  {
+   "title": "Who am I? Plus today's other quizzes",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cm7448219y40o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-26T06:27:25+00:00",
+   "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
+  },
+  {
+   "title": "The reasons behind Liverpool's curious running stats",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-26T06:25:23+00:00",
+   "summary": "Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/1e9c/live/0f557cb0-ff85-11f1-9fa0-6d7365de9e4a.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e9c/live/0f557cb0-ff85-11f1-9fa0-6d7365de9e4a.jpg"
+  },
+  {
+   "title": "Unlicensed betting sponsors to be banned from Premier League",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-26T06:07:10+00:00",
+   "summary": "Gambling firms not licensed in the UK will be banned from sponsoring sports teams - including Premier League clubs - as part of a government crackdown.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/7a6a/live/612004c0-ff9e-11f1-ac92-95e673322aa2.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a6a/live/612004c0-ff9e-11f1-ac92-95e673322aa2.jpg"
+  },
+  {
    "title": "Papers: Man Utd eye Balogun deal with Palace's Mateta 'very open' to joining",
    "link": "https://www.skysports.com/football/news/12040/13627396/man-utd-want-to-reunite-mauricio-pochettino-and-folarin-balogun-with-crystal-palace-star-jean-philippe-mateta-very-open-to-joining-paper-talk",
    "source": "Sky Sports",
@@ -2099,15 +2180,6 @@
    "image_fallback": null
   },
   {
-   "title": "The stories that defined sport in 2026",
-   "link": "https://www.skysports.com/football/news/12040/13619995/englands-familiar-failings-rory-mcilroy-goes-back-to-back-luke-littler-makes-more-history-the-stories-that-defined-sport-in-2026",
-   "source": "Sky Sports",
-   "published": "2026-12-25T08:00:00+00:00",
-   "summary": "England's World Cup shortcomings, Rory McIlroy's back-to-back Masters titles and Luke Littler's history-making season were among the defining moments of a remarkable sporting ye...",
-   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-eoy-eoy-2026-end-of-year_7428551.jpg?20261209093138",
-   "image_fallback": null
-  },
-  {
    "title": "Who will be football's winners and losers in 2027? BBC Sport predictions",
    "link": "https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
@@ -2117,15 +2189,6 @@
    "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e52b/live/35ee9f40-fc75-11f1-83aa-1be806eb3ef7.png"
   },
   {
-   "title": "Arsenal back in for Vinicius Jr - Friday's gossip",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cr5yy34dxx78o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-24T18:59:18+00:00",
-   "summary": "Arsenal targeting January move for Vinicius Jr after failed summer deal, Roma interested in Chelsea's Jamie Gittens, Manchester United hoping to wrap up deal for Louis Page, plu...",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/92f1/live/05619670-ffae-11f1-b462-6bbda1ac84cb.png",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/92f1/live/05619670-ffae-11f1-b462-6bbda1ac84cb.png"
-  },
-  {
    "title": "'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal",
    "link": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
@@ -2133,15 +2196,6 @@
    "summary": "Brazil striker Richarlison will join Trabzonspor from Tottenham in a deal worth up to £10m on 1 January.",
    "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/b6da/live/4520d770-fd2a-11f1-92be-130b135e015a.jpg",
    "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6da/live/4520d770-fd2a-11f1-92be-130b135e015a.jpg"
-  },
-  {
-   "title": "Buoyant Boro, Moylan & Morrison excel - Parkin's half-term Championship report",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cq39g92mypero?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-24T15:38:55+00:00",
-   "summary": "Final Score pundit Sam Parkin puts together his top performers in the Championship so far this campaign.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/065c/live/2a22ab00-feca-11f1-83aa-1be806eb3ef7.png",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/065c/live/2a22ab00-feca-11f1-83aa-1be806eb3ef7.png"
   },
   {
    "title": "Sutton's predictions v Everything Everything drummer Michael Spearman",
@@ -2162,60 +2216,6 @@
    "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d2a0/live/0fb5d940-ff92-11f1-9dfe-497ae87e6995.jpg"
   },
   {
-   "title": "Liverpool favour Fajardo as new technical director",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmwyyxrj9g3wo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-24T12:01:03+00:00",
-   "summary": "Real Betis sporting director Manu Fajardo is expected to become Liverpool's technical director after the January transfer window.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/4ee7/live/a0df5480-ff85-11f1-9fa0-6d7365de9e4a.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ee7/live/a0df5480-ff85-11f1-9fa0-6d7365de9e4a.jpg"
-  },
-  {
-   "title": "Norwich appoint Tomasson head coach in Clement's absence",
-   "link": "https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-24T12:00:35+00:00",
-   "summary": "Norwich City appoint Jon Dahl Tomasson as head coach while Philippe Clement undergoes treatment for cancer.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/2844/live/9df73ed0-ff7c-11f1-8061-f1fe7bbd3e63.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2844/live/9df73ed0-ff7c-11f1-8061-f1fe7bbd3e63.jpg"
-  },
-  {
-   "title": "Who was 2026's biggest sporting superstar?",
-   "link": "https://www.skysports.com/football/story-telling/12040/13625408/luke-littler-rory-mcilroy-alexia-putellas-harry-kane-the-sporting-superstars-of-2026",
-   "source": "Sky Sports",
-   "published": "2026-12-24T12:00:00+00:00",
-   "summary": "From Luke Littler to Alexia Putellas, we take a look at the biggest sporting superstars of 2026.",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-eoy-2026-eoy-end-of-year_7428548.jpg?20261218175723",
-   "image_fallback": null
-  },
-  {
-   "title": "Transfer Centre LIVE! Richarlison leaves Spurs to join Trabzonspor",
-   "link": "https://www.skysports.com/football/live-blog/12040/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
-   "source": "Sky Sports",
-   "published": "2026-12-24T12:00:00+00:00",
-   "summary": "",
-   "image": "https://e1.365dm.com/26/08/1920x1080/skysports-richarlison-spurs_7311774.jpg?20260801123906",
-   "image_fallback": null
-  },
-  {
-   "title": "Ipswich fail to reach agreement with England's Barry as new head coach",
-   "link": "https://www.skysports.com/football/news/12040/13627258/ipswich-head-coach-anthony-barry-talks-break-down-as-tractor-boys-seek-gary-oneil-successor",
-   "source": "Sky Sports",
-   "published": "2026-12-24T11:55:00+00:00",
-   "summary": "Ipswich have failed to reach an agreement with Anthony Barry to become the club's new head coach and are now turning their attention to other candidates.",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-anthony-barry-ipswich_7440168.jpg?20261222225216",
-   "image_fallback": null
-  },
-  {
-   "title": "Chelsea latest: Penders signs contract extension",
-   "link": "https://www.skysports.com/football/live-blog/12040/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "source": "Sky Sports",
-   "published": "2026-12-24T11:38:00+00:00",
-   "summary": "",
-   "image": "https://e2.365dm.com/26/10/1920x1080/skysports-chelsea-transfer_7378358.jpg?20261016150829",
-   "image_fallback": null
-  },
-  {
    "title": "EFL preview: Boro going up? McClaren going down?",
    "link": "https://www.bbc.co.uk/sport/football/articles/cwzdd16yy4r3o?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
@@ -2223,24 +2223,6 @@
    "summary": "BBC Sport picks five key talking points from the EFL for Boxing Day.",
    "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/d341/live/1813cff0-feea-11f1-857b-116d6e26972c.png",
    "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d341/live/1813cff0-feea-11f1-857b-116d6e26972c.png"
-  },
-  {
-   "title": "Chasing Messi and solving No 9 issue - inside Raphinha's brilliant season",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmdxx9xkz5d9o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-24T07:57:18+00:00",
-   "summary": "Raphinha is on track to beat Lionel Messi's record La Liga goalscoring season - how has he adapted so well to being Barcelona's striker?",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/04c9/live/72741990-fef5-11f1-b2da-2b3f653cd9b4.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/04c9/live/72741990-fef5-11f1-b2da-2b3f653cd9b4.jpg"
-  },
-  {
-   "title": "Yeboah, Asprilla, Wanchope - who is your club's cult hero?",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c5vg21m8emlro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-24T06:20:16+00:00",
-   "summary": "Every club has a cult hero. We've remembered 10 of the Premier League's greatest, and would love to hear your stories, too.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/3515/live/0bf81b50-f318-11f1-99b6-a35a62fa4264.png",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3515/live/0bf81b50-f318-11f1-99b6-a35a62fa4264.png"
   }
  ]
 }
