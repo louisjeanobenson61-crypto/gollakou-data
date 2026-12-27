@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T13:03:19.238771+00:00",
+ "updated": "2026-12-27T22:09:22.145323+00:00",
  "note": null,
  "quota_remaining": 99,
  "odds_quota_remaining": null,
@@ -2072,49 +2072,139 @@
  "picks": [],
  "news": [
   {
-   "title": "Coventry vs Chelsea team news as Joao Pedro and Palmer start LIVE!",
-   "link": "https://www.skysports.com/football/coventry-city-vs-chelsea/live/559605",
-   "source": "Sky Sports",
-   "published": "2026-12-27T12:00:00+00:00",
-   "summary": "",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-coventry_7439116.jpg?20261221092130",
-   "image_fallback": null
-  },
-  {
-   "title": "WOW! Braga misses penalty for Hearts in derby vs Hibs LIVE!",
-   "link": "https://www.skysports.com/football/hearts-vs-hibernian/live/558450",
-   "source": "Sky Sports",
-   "published": "2026-12-27T11:20:00+00:00",
-   "summary": "",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-hearts-hibernian_7442395.jpg?20261227125256",
-   "image_fallback": null
-  },
-  {
-   "title": "Five WSL players we should all know about for 2027",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c3x228dq14n7o?at_medium=RSS&at_campaign=rss",
+   "title": "Disasi header earns Palace deserved draw against Arsenal",
+   "link": "https://www.bbc.co.uk/sport/football/videos/c3n0lwww9nkno?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
-   "published": "2026-12-27T08:35:14+00:00",
-   "summary": "BBC Sport takes a look at five under-the-radar players in the Women's Super League.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/f1a7/live/c0c094d0-fd55-11f1-b462-6bbda1ac84cb.png",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f1a7/live/c0c094d0-fd55-11f1-b462-6bbda1ac84cb.png"
+   "published": "2026-12-27T21:32:28+00:00",
+   "summary": "Arsenal are held to a frustrating draw by struggling Crystal Palace at Selhurst Park, meaning their advantage at the top of the Premier League is down to four points.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/5887/live/e9452180-0239-11f2-b462-6bbda1ac84cb.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5887/live/e9452180-0239-11f2-b462-6bbda1ac84cb.jpg"
   },
   {
-   "title": "Donnarumma might 'need a rest' after latest error, admits Maresca",
-   "link": "https://www.skysports.com/football/news/12040/13627751/gianluigi-donnarumma-man-city-goalkeeper-could-be-taken-out-of-team-for-a-break-after-newcastle-error-says-enzo-maresca",
+   "title": "Rashford scores stunner as Man Utd beat Forest",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cr3wg3339eeyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-27T21:32:23+00:00",
+   "summary": "Manchester United climb out of the relegation zone after picking up just their third win of the season at the expense of Nottingham Forest at Old Trafford.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/389e/live/0a895330-0239-11f2-857b-116d6e26972c.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/389e/live/0a895330-0239-11f2-857b-116d6e26972c.jpg"
+  },
+  {
+   "title": "Joao Pedro scores hat-trick as Chelsea win at Coventry",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cm5y1777qqrpo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-27T21:32:14+00:00",
+   "summary": "Joao Pedro's hat-trick fires Chelsea to a deserved win at Coventry to close the gap on the Premier League's top four.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/b0f6/live/e3bacd00-020c-11f2-857b-116d6e26972c.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b0f6/live/e3bacd00-020c-11f2-857b-116d6e26972c.jpg"
+  },
+  {
+   "title": "'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-27T21:32:06+00:00",
+   "summary": "Joao Pedro marked his Chelsea return after two months out with a goal - did Morgan Rogers give him a Fantasy Premier League boost beforehand?",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/7775/live/92a883b0-023b-11f2-b462-6bbda1ac84cb.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7775/live/92a883b0-023b-11f2-b462-6bbda1ac84cb.jpg"
+  },
+  {
+   "title": "'I hate myself today' - Glasner 'upset' at Man Utd goals",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cwx225xx1xljo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-27T21:30:29+00:00",
+   "summary": "Nottingham Forest boss Oliver Glasner says he is to blame for Manchester United's goals in Sunday's 2-0 defeat at Old Trafford.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/d904/live/261fa960-0238-11f2-83aa-1be806eb3ef7.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d904/live/261fa960-0238-11f2-83aa-1be806eb3ef7.jpg"
+  },
+  {
+   "title": "A rare win - but who rated highest for Man Utd against Nottm Forest?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-27T21:30:23+00:00",
+   "summary": "Youri Tielemans and Marcus Rashford scored in Manchester United's win against Nottingham Forest - here's how the players rated at Old Trafford.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/d183/live/4975cf50-0230-11f2-857b-116d6e26972c.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d183/live/4975cf50-0230-11f2-857b-116d6e26972c.jpg"
+  },
+  {
+   "title": "Rashford ends two-year wait for Man Utd goal - but no corner turned yet",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cqn44m149vjro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-27T21:11:37+00:00",
+   "summary": "Marcus Rashford ends his 756-day wait for a Manchester United goal - but no corners have been turned just yet, writes Simon Stone.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/c8c2/live/e28a4700-0232-11f2-83aa-1be806eb3ef7.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c8c2/live/e28a4700-0232-11f2-83aa-1be806eb3ef7.jpg"
+  },
+  {
+   "title": "Disasi defiant, Tzolis struggles - Palace v Arsenal ratings",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cr744enppxeeo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-27T21:09:17+00:00",
+   "summary": "How Crystal Palace and Arsenal's players rated following their Premier League draw at Selhurst Park.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/16b6/live/d746e710-023f-11f2-83aa-1be806eb3ef7.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/16b6/live/d746e710-023f-11f2-83aa-1be806eb3ef7.jpg"
+  },
+  {
+   "title": "Crystal Palace fight back to frustrate Arsenal in draw",
+   "link": "https://www.skysports.com/football/crystal-palace-vs-arsenal/report/559606",
    "source": "Sky Sports",
-   "published": "2026-12-27T07:05:00+00:00",
-   "summary": "Manchester City boss Enzo Maresca has said he will consider taking goalkeeper Gianluigi Donnarumma out of the team to \"give him some rest\".",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-donnarumma-man-city_7442218.jpg?20261226232713",
+   "published": "2026-12-27T21:00:00+00:00",
+   "summary": "Crystal Palace fought back from a goal down to claim a 1-1 draw against leaders Arsenal at Selhurst Park.",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-axel-disasi-premier-league_7442681.jpg?20261227204351",
    "image_fallback": null
   },
   {
-   "title": "Who am I? Plus today's other quizzes",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c6kggnredy42o?at_medium=RSS&at_campaign=rss",
+   "title": "Inter weigh up Donnarumma move - Monday's gossip",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c65yyd0nne8no?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
-   "published": "2026-12-27T06:21:42+00:00",
-   "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
+   "published": "2026-12-27T20:48:13+00:00",
+   "summary": "Manchester City goalkeeper Gianluigi Donnarumma a target for Inter Milan, Arsenal revive interest in Juventus winger Kenan Yildiz, Liverpool cool enthusiasm for Milan centre-bac...",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/7020/live/3c32e4f0-0234-11f2-ba97-611a076c63cf.png",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7020/live/3c32e4f0-0234-11f2-ba97-611a076c63cf.png"
+  },
+  {
+   "title": "Pochettino says Rashford Man Utd exit 'not on the table'",
+   "link": "https://www.skysports.com/football/news/12040/13627931/marcus-rashford-transfer-news-mauricio-pochettino-says-man-utd-exit-not-on-the-table-amid-bayern-munich-interest",
+   "source": "Sky Sports",
+   "published": "2026-12-27T19:36:00+00:00",
+   "summary": "Manchester United boss Mauricio Pochettino has insisted Marcus Rashford's departure is \"not on the table\" amid reports linking the forward with a January move to Bayern Munich.",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-rashford-manchester-united_7442643.jpg?20261227194221",
+   "image_fallback": null
+  },
+  {
+   "title": "Rashford to the rescue as Man Utd win to move out of drop zone",
+   "link": "https://www.skysports.com/football/manchester-united-vs-nottingham-forest/report/559611",
+   "source": "Sky Sports",
+   "published": "2026-12-27T18:30:00+00:00",
+   "summary": "Marcus Rashford came to his boyhood club's aid to score in a precious 2-0 win over Nottingham Forest as Manchester United rose from the foot of the table to escape the clutches...",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-marcus-rashford-premier-league_7442576.jpg?20261227174331",
+   "image_fallback": null
+  },
+  {
+   "title": "Joao Pedro among world's best, says Alonso... but is striker injured again?",
+   "link": "https://www.skysports.com/football/news/12040/13627898/xabi-alonso-special-joao-pedro-among-worlds-best-strikers-but-felt-knock-on-knee-before-substitution",
+   "source": "Sky Sports",
+   "published": "2026-12-27T17:13:00+00:00",
+   "summary": "Chelsea manager Xabi Alonso labelled Joao Pedro one of the world's best strikers as he marked his first start after two months out with a hat-trick in their 3-1 win at Coventry...",
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-joao-pedro-xabi-alonso_7442621.jpg?20261227190436",
+   "image_fallback": null
+  },
+  {
+   "title": "Hearts find a way amid derby bedlam as Hibs' troubles laid bare",
+   "link": "https://www.bbc.co.uk/sport/football/articles/crpddx49058zo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-27T16:20:12+00:00",
+   "summary": "An X-factor moment from Jordi Altena highlights the gulf between Hearts and Hibernian in the Edinburgh derby, writes Tom English.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/ffbc/live/4b9963b0-0211-11f2-8da9-0d258fad57f6.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ffbc/live/4b9963b0-0211-11f2-8da9-0d258fad57f6.jpg"
+  },
+  {
+   "title": "Joao Pedro hat-trick guides Chelsea to win at Coventry",
+   "link": "https://www.skysports.com/football/coventry-city-vs-chelsea/report/559605",
+   "source": "Sky Sports",
+   "published": "2026-12-27T16:00:00+00:00",
+   "summary": "Joao Pedro scored a hat-trick to guide Chelsea to a 3-1 win over Coventry City at the CBS Arena.",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-joao-pedro-premier-league_7442496.jpg?20261227152749",
+   "image_fallback": null
   },
   {
    "title": "Doku spares Donnarumma's blushes as Man City beat Newcastle",
@@ -2133,123 +2223,6 @@
    "summary": "Hull City come from behind to earn a 1-1 draw with Liverpool, with the equaliser coming as the visitors are momentarily forced to defend with ten men due to play being stopped f...",
    "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/0fc1/live/fa23fb90-016a-11f2-857b-116d6e26972c.jpg",
    "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0fc1/live/fa23fb90-016a-11f2-857b-116d6e26972c.jpg"
-  },
-  {
-   "title": "Early Maddison strike gives Spurs narrow win over Bournemouth",
-   "link": "https://www.bbc.co.uk/sport/football/videos/c8p3vlllnx72o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-26T22:37:25+00:00",
-   "summary": "James Maddison scores in back-to-back games as Tottenham leapfrog Bournemouth into 11th in the Premier League, as Marco Rose's side extend their winless run to seven games acros...",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/ac2d/live/20566ba0-0151-11f2-857b-116d6e26972c.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ac2d/live/20566ba0-0151-11f2-857b-116d6e26972c.jpg"
-  },
-  {
-   "title": "Hinshelwood stars as Brighton dominate struggling Fulham",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cq0l3ee763rdo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-26T22:37:14+00:00",
-   "summary": "Jack Hinshelwood scores twice as Brighton dispatch Fulham 4-0 at Craven Cottage to move up to second in the Premier League.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/4859/live/69cdd280-014e-11f2-83aa-1be806eb3ef7.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4859/live/69cdd280-014e-11f2-83aa-1be806eb3ef7.jpg"
-  },
-  {
-   "title": "Gruev howler condemns Leeds to defeat at Villa",
-   "link": "https://www.bbc.co.uk/sport/football/videos/c65y1wwpkdyno?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-26T22:37:06+00:00",
-   "summary": "Ilia Gruev's calamitous own goal helps Aston Villa to a 2-0 win over Leeds United at Villa Park, as Unai Emery's side leapfrog their opponents into fifth place in the Premier Le...",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/09f8/live/2d25a310-0141-11f2-857b-116d6e26972c.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/09f8/live/2d25a310-0141-11f2-857b-116d6e26972c.jpg"
-  },
-  {
-   "title": "Will Rangers motor on after contrasting Boxing Day in title race?",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c6700elxl58wo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-26T21:33:58+00:00",
-   "summary": "Rangers open up a four-point lead at the top of the Scottish Premiership with a 10th successive victory as Celtic slip up.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/c0a7/live/a3ce7c10-0170-11f2-b118-b398feeac5c9.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c0a7/live/a3ce7c10-0170-11f2-b118-b398feeac5c9.jpg"
-  },
-  {
-   "title": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-26T21:16:32+00:00",
-   "summary": "Andoni Iraola says referee Darren England made \"a lot of mistakes in a row\" leading up to Hull's equaliser against Liverpool.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/da99/live/8a2091c0-016d-11f2-857b-116d6e26972c.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/da99/live/8a2091c0-016d-11f2-857b-116d6e26972c.jpg"
-  },
-  {
-   "title": "Hull latest: Jakirovic skips press conference due to illness",
-   "link": "https://www.skysports.com/football/live-blog/12040/13548674/hull-city-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-   "source": "Sky Sports",
-   "published": "2026-12-26T21:08:00+00:00",
-   "summary": "",
-   "image": "https://e0.365dm.com/26/08/1920x1080/skysports-hull-city-club-blog_7326699.jpg?20260820165339",
-   "image_fallback": null
-  },
-  {
-   "title": "Liverpool latest: Carragher fumes at 'ridiculous' Hull equaliser",
-   "link": "https://www.skysports.com/football/live-blog/12040/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "source": "Sky Sports",
-   "published": "2026-12-26T21:04:00+00:00",
-   "summary": "",
-   "image": "https://e0.365dm.com/26/08/1920x1080/skysports-liverpool-club-blog_7326701.jpg?20260820165421",
-   "image_fallback": null
-  },
-  {
-   "title": "Rotherham apologise after music played as fan treated",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c6vgg70ejvjlo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-26T19:27:08+00:00",
-   "summary": "Rotherham apologise after Christmas music is played over the tannoy during a medical emergency in Boxing Day's defeat by Rochdale.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/a069/live/4c21fa10-0160-11f2-84f4-0511ec828f92.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a069/live/4c21fa10-0160-11f2-84f4-0511ec828f92.jpg"
-  },
-  {
-   "title": "Rooney says Moyes criticism is unfair, but can he survive latest slump?",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cw8rrj268mdpo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-26T19:22:15+00:00",
-   "summary": "Boos greeted the final whistle at Everton as they lost to Sunderland, extending their winless run to seven games, but can David Moyes turn things around?",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/bce5/live/377beba0-017b-11f2-857b-116d6e26972c.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bce5/live/377beba0-017b-11f2-857b-116d6e26972c.jpg"
-  },
-  {
-   "title": "'Absolute calamity' - where does Gruev rank in list of shocking own goals?",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-26T16:28:27+00:00",
-   "summary": "Leeds United's Ilia Gruev scored a calamitous own goal in their defeat at Aston Villa - where does it rank in the list of shocking own goals?",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/36b0/live/ed0442b0-0144-11f2-a84a-8b8cbb0ee789.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/36b0/live/ed0442b0-0144-11f2-a84a-8b8cbb0ee789.jpg"
-  },
-  {
-   "title": "Sunderland latest: Le Bris talks up set-play effectiveness",
-   "link": "https://www.skysports.com/football/live-blog/12040/13375102/sunderland-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "source": "Sky Sports",
-   "published": "2026-12-25T09:28:00+00:00",
-   "summary": "",
-   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-sunderland-club-blog_7326707.jpg?20260820165538",
-   "image_fallback": null
-  },
-  {
-   "title": "Donnarumma's blushes spared once again as Man City beat Newcastle",
-   "link": "https://www.skysports.com/football/newcastle-united-vs-manchester-city/report/559612",
-   "source": "Sky Sports",
-   "published": "2026-07-26T21:47:00+00:00",
-   "summary": "Manchester City beat Newcastle 2-1 to close the gap on leaders Arsenal - despite another high-profile error from goalkeeper Gianluigi Donnarumma that led to a goal.",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-ruben-dias-gianluigi-donnarumma_7442200.jpg?20261226214858",
-   "image_fallback": null
-  },
-  {
-   "title": "Hull extend unbeaten home run with controversial equaliser against Liverpool",
-   "link": "https://www.skysports.com/football/hull-city-vs-liverpool/report/559609",
-   "source": "Sky Sports",
-   "published": "2026-07-26T19:24:00+00:00",
-   "summary": "Hull extended their unbeaten home record in the Premier League this season following a controversial 1-1 draw with Liverpool.",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-john-egan-hull-liverpool_7442075.jpg?20261226185513",
-   "image_fallback": null
   }
  ]
 }
