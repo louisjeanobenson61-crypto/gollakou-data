@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T14:22:31.270679+00:00",
+ "updated": "2026-12-31T23:29:02.178431+00:00",
  "note": null,
  "quota_remaining": 99,
  "odds_quota_remaining": null,
@@ -2072,12 +2072,102 @@
  "picks": [],
  "news": [
   {
-   "title": "Everton latest: Moyes keen to get January business done early",
+   "title": "Arsenal to rival Chelsea for Scott - Friday's gossip",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c65yygw78387o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-31T20:39:11+00:00",
+   "summary": "Arsenal to rival Chelsea for Alex Scott, RB Leipzig up asking price for Antonio Nusa and Bayern Munich officially inform Liverpool of Rio Ngumoha interest, plus more.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/1656/live/4ad72940-053f-11f2-b462-6bbda1ac84cb.png",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1656/live/4ad72940-053f-11f2-b462-6bbda1ac84cb.png"
+  },
+  {
+   "title": "Everton to open talks with Espanyol striker Fernandez",
+   "link": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-31T20:03:49+00:00",
+   "summary": "Espanyol have granted Everton permission to speak with striker Roberto Fernandez about a transfer in January.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/0b8b/live/77556910-0552-11f2-83aa-1be806eb3ef7.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b8b/live/77556910-0552-11f2-83aa-1be806eb3ef7.jpg"
+  },
+  {
+   "title": "Black football pioneer Stacey dies aged 82",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c9144x2p6jllo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-31T19:48:17+00:00",
+   "summary": "Steve Stacey, became the first footballer of African-American heritage to play in the English football league, when he appeared for Wrexham in 1966.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/3a5e/live/1f6473f0-0556-11f2-b5a2-f7416d5255fa.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a5e/live/1f6473f0-0556-11f2-b5a2-f7416d5255fa.jpg"
+  },
+  {
+   "title": "The men's footballers who could be on the move in January",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmrllk63201no?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-31T19:07:30+00:00",
+   "summary": "BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/a13c/live/cc1b1640-054b-11f2-83aa-1be806eb3ef7.png",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a13c/live/cc1b1640-054b-11f2-83aa-1be806eb3ef7.png"
+  },
+  {
+   "title": "Everton aiming to have new owners by summer 2027",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6pwwzjvd2ddo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-31T17:01:59+00:00",
+   "summary": "Everton are optimistic they will have new owners by summer 2027 as talks over a sale progress.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/d34f/live/e6d10740-0539-11f2-857b-116d6e26972c.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d34f/live/e6d10740-0539-11f2-857b-116d6e26972c.jpg"
+  },
+  {
+   "title": "Everton latest: Offer made for Espanyol striker",
    "link": "https://www.skysports.com/football/live-blog/12040/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
    "source": "Sky Sports",
-   "published": "2026-12-31T14:10:00+00:00",
+   "published": "2026-12-31T17:00:00+00:00",
    "summary": "",
    "image": "https://e0.365dm.com/26/08/1920x1080/skysports-everton-club-blog_7326698.jpg?20260820165259",
+   "image_fallback": null
+  },
+  {
+   "title": "Parkinson on setting standards that help Wrexham's Premier League bid",
+   "link": "https://www.skysports.com/football/news/12040/13628381/phil-parkinson-discusses-wrexhams-progression-as-welsh-club-try-again-to-pull-off-the-premier-league-dream",
+   "source": "Sky Sports",
+   "published": "2026-12-31T17:00:00+00:00",
+   "summary": "\"We're in a good groove at the moment,\" replied Phil Parkinson when questioned about Wrexham's recent upturn. \"It's like any manager in this division, you're looking for consist...",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-wrexham-championship_7428319.jpg?20261208223302",
+   "image_fallback": null
+  },
+  {
+   "title": "Real Madrid agree to sign Gabriel, 16, on three-year deal",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-31T16:28:02+00:00",
+   "summary": "Real Madrid agree to sign Manchester United's highly rated forward JJ Gabriel on a three-year contract.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/cfab/live/fcd5d2a0-052f-11f2-857b-116d6e26972c.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cfab/live/fcd5d2a0-052f-11f2-857b-116d6e26972c.jpg"
+  },
+  {
+   "title": "Real Madrid agree deal with Man Utd to sign 16-year-old JJ Gabriel",
+   "link": "https://www.skysports.com/football/news/12040/13628940/jj-gabriel-transfer-news-real-madrid-agree-deal-with-manchester-united-to-sign-16-year-old-starlet",
+   "source": "Sky Sports",
+   "published": "2026-12-31T16:14:00+00:00",
+   "summary": "Real Madrid have agreed a deal with Manchester United to sign 16-year-old JJ Gabriel.",
+   "image": "https://e0.365dm.com/26/11/1920x1080/skysports-premier-league-laliga_7396670.jpg?20261104095651",
+   "image_fallback": null
+  },
+  {
+   "title": "Sutton's predictions v singer-songwriter & Spurs fan Nippa",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmx22eqvyr2do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-31T15:32:45+00:00",
+   "summary": "BBC Sport football expert Chris Sutton takes on singer-songwriter and Spurs fan Nippa, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/b16b/live/44cdb5d0-03b6-11f2-857b-116d6e26972c.png",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b16b/live/44cdb5d0-03b6-11f2-857b-116d6e26972c.png"
+  },
+  {
+   "title": "Rangers vs Celtic: Manager thoughts, RefCam, key stats, score predictor & more!",
+   "link": "https://www.skysports.com/football/news/12040/13627098/rangers-vs-celtic-predict-the-score-as-old-firm-meet-in-scottish-premiership-for-the-first-time-in-2027",
+   "source": "Sky Sports",
+   "published": "2026-12-31T15:30:00+00:00",
+   "summary": "An Old Firm clash never needs any extra hype, but Rangers could take a huge step towards ending Celtic's Premiership dominance by winning the first meeting of 2027.",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-scottish-premiership_7440523.jpg?20261223125520",
    "image_fallback": null
   },
   {
@@ -2097,15 +2187,6 @@
    "summary": "Leeds United manager Daniel Farke signs a new deal with the club to extend his stay until 2029.",
    "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/96ea/live/2441be00-051f-11f2-8926-5b8e201ee494.jpg",
    "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/96ea/live/2441be00-051f-11f2-8926-5b8e201ee494.jpg"
-  },
-  {
-   "title": "'Make or break' - Championship transfer window preview",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cwr77rxdmkd0o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-31T12:49:00+00:00",
-   "summary": "BBC Sport correspondents covering all 24 clubs in the Championships discuss their hopes and fears leading into the January transfer window.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/587f/live/c13d4ca0-fd5a-11f1-bba1-1dc7aaef0ea9.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/587f/live/c13d4ca0-fd5a-11f1-bba1-1dc7aaef0ea9.jpg"
   },
   {
    "title": "Referee for Old Firm revealed as RefCam set for Premiership debut",
@@ -2135,15 +2216,6 @@
    "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9bd/live/13a2e400-044a-11f2-b2f2-99ab563de293.jpg"
   },
   {
-   "title": "Man Utd have clicked under Pochettino - Mainoo",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cvlyyw1zk193o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-31T12:00:37+00:00",
-   "summary": "It has taken 10 games, but Kobbie Mainoo feels head coach Mauricio Pochettino's methods have finally \"clicked\".",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/7cb3/live/a972b8f0-0505-11f2-857b-116d6e26972c.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7cb3/live/a972b8f0-0505-11f2-857b-116d6e26972c.jpg"
-  },
-  {
    "title": "Dowman signs first professional Arsenal contract after turning 17",
    "link": "https://www.skysports.com/football/news/12040/13628835/max-dowman-arsenal-midfielder-signs-first-professional-contract-with-gunners-after-turning-17",
    "source": "Sky Sports",
@@ -2160,15 +2232,6 @@
    "summary": "Manchester United lurching from one extreme to the other was a rather fitting end to a troubled 2026. Rock bottom on Christmas Day. Two wins and two clean sheets later, such a s...",
    "image": "https://e2.365dm.com/26/12/1920x1080/skysports-marcus-rashford-man-utd_7445003.jpg?20261231110451",
    "image_fallback": null
-  },
-  {
-   "title": "Maguire penalty award at Arsenal was incorrect - panel",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cjlyyzd6nl5lo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-31T10:02:13+00:00",
-   "summary": "Manchester United should not have been awarded a penalty in their 3-2 defeat at Arsenal on 2 December, the Premier League's Key Match Incidents Panel rules.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/c51c/live/6bc40eb0-0437-11f2-867a-3f6d23f2a099.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c51c/live/6bc40eb0-0437-11f2-867a-3f6d23f2a099.jpg"
   },
   {
    "title": "'He's part of my plans' - Arteta will not let Lewis-Skelly leave Arsenal",
@@ -2198,51 +2261,6 @@
    "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/238d/live/18d4e720-e43d-11f1-a094-5fdc692f3e33.png"
   },
   {
-   "title": "FREE Scottish Premiership highlights",
-   "link": "https://www.skysports.com/football/live-blog/12040/13567422/scottish-premiership-goals-and-free-match-highlights-of-every-game-in-2026-27-season",
-   "source": "Sky Sports",
-   "published": "2026-12-31T08:00:00+00:00",
-   "summary": "",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-spfl-highlights-scotland_7445050.jpg?20261231130103",
-   "image_fallback": null
-  },
-  {
-   "title": "Mexico, Madrid and Macclesfield - BBC Sport's 2026 football highlights",
-   "link": "https://www.bbc.co.uk/sport/football/articles/ckreejrzrrnzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-31T07:56:20+00:00",
-   "summary": "What a year of football 2026 has been. We have asked BBC pundits for their highlights of the past 12 months.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/2305/live/848ebaa0-0129-11f2-b23c-992667df8a33.png",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2305/live/848ebaa0-0129-11f2-b23c-992667df8a33.png"
-  },
-  {
-   "title": "A sliding-doors moment - so will the real Liverpool now stand up?",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmp331yd7r5lo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-31T00:58:09+00:00",
-   "summary": "Tyrone Mings' red card helps Liverpool to an improbable 5-2 comeback win at Aston Villa - but concerns remain over their persistent flaws.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/00a9/live/f399af70-04af-11f2-857b-116d6e26972c.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/00a9/live/f399af70-04af-11f2-857b-116d6e26972c.jpg"
-  },
-  {
-   "title": "Who has made Troy's Premier League team of the week?",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmq55wzx0vgyo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-31T00:09:06+00:00",
-   "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/929c/live/e78eb460-04a9-11f2-a004-aba7af5787ba.png",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/929c/live/e78eb460-04a9-11f2-a004-aba7af5787ba.png"
-  },
-  {
-   "title": "Why Man Utd's January agenda hangs on Rashford's future",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-31T00:08:49+00:00",
-   "summary": "Marcus Rashford's recent form has changed the mood around him - and whether he stays at Manchester United will dictate their January strategy.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/e46a/live/75f34240-04a8-11f2-9322-abe92da59890.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e46a/live/75f34240-04a8-11f2-9322-abe92da59890.jpg"
-  },
-  {
    "title": "How Alisson and Nyoni inspired Liverpool's comeback win over Villa",
    "link": "https://www.bbc.co.uk/sport/football/videos/cq999pnzr3r7o?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
@@ -2252,21 +2270,21 @@
    "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3e3/live/ee4ffbb0-04a9-11f2-857b-116d6e26972c.jpg"
   },
   {
-   "title": "Arsenal top, Spurs 15th again - how a 2026 Premier League table would look",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cr622x74pg6xo?at_medium=RSS&at_campaign=rss",
+   "title": "Liverpool score five as they fight back to beat 10-man Villa",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cxlyldde3g24o?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
-   "published": "2026-12-30T23:56:42+00:00",
-   "summary": "The Premier League is done for 2026 - but what would a league table for the calendar year look like?",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/1d43/live/d20458e0-04a2-11f2-86c3-c5a2ba69f4de.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1d43/live/d20458e0-04a2-11f2-86c3-c5a2ba69f4de.jpg"
+   "published": "2026-12-30T23:10:31+00:00",
+   "summary": "Liverpool come from 2-0 down to beat Aston Villa 5-2 after Tyrone Mings is sent off in the first half.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/957f/live/b06886c0-04a2-11f2-857b-116d6e26972c.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/957f/live/b06886c0-04a2-11f2-857b-116d6e26972c.jpg"
   },
   {
-   "title": "Motherwell hold off Aberdeen after Fadinger red card to earn a point",
-   "link": "https://www.skysports.com/football/aberdeen-vs-motherwell/report/558453",
+   "title": "January transfer window 2027 - all you need to know ahead of opening",
+   "link": "https://www.skysports.com/football/news/12040/13622048/january-transfer-window-2027-when-does-the-window-open-and-when-is-deadline-day-for-premier-league-efl-and-more",
    "source": "Sky Sports",
-   "published": "2026-12-30T21:35:00+00:00",
-   "summary": "Aberdeen failed to make their extra man count as Motherwell held on to claim a battling point in a scrappy 1-1 Scottish Premiership draw at Pittodrie.",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-lukas-fadinger-aberdeen_7444844.jpg?20261230230357",
+   "published": "2026-12-18T10:00:00+00:00",
+   "summary": "The 2027 January transfer window is looming and these are the key dates you need to know.",
+   "image": "https://e2.365dm.com/25/09/1920x1080/skysports-graphic-transfers_7009869.jpg?20250903091502",
    "image_fallback": null
   }
  ]
