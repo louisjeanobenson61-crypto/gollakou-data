@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T23:29:02.178431+00:00",
+ "updated": "2027-01-01T14:52:11.058653+00:00",
  "note": null,
  "quota_remaining": 99,
  "odds_quota_remaining": null,
@@ -2072,13 +2072,76 @@
  "picks": [],
  "news": [
   {
-   "title": "Arsenal to rival Chelsea for Scott - Friday's gossip",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c65yygw78387o?at_medium=RSS&at_campaign=rss",
+   "title": "Servais double steers Millwall past Wolves",
+   "link": "https://www.skysports.com/football/millwall-vs-wolverhampton-wanderers/report/560791",
+   "source": "Sky Sports",
+   "published": "2027-01-01T14:20:00+00:00",
+   "summary": "Mathis Servais scored both goals as Millwall made it three wins in a row in the Sky Bet Championship by beating a spluttering Wolves 2-0 at The Den.",
+   "image": "https://e0.365dm.com/27/01/1920x1080/skysports-servais-millwall_7445613.jpg?20270101131605",
+   "image_fallback": null
+  },
+  {
+   "title": "Now not the time for Shaw and Maguire contract talks - Pochettino",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
-   "published": "2026-12-31T20:39:11+00:00",
-   "summary": "Arsenal to rival Chelsea for Alex Scott, RB Leipzig up asking price for Antonio Nusa and Bayern Munich officially inform Liverpool of Rio Ngumoha interest, plus more.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/1656/live/4ad72940-053f-11f2-b462-6bbda1ac84cb.png",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1656/live/4ad72940-053f-11f2-b462-6bbda1ac84cb.png"
+   "published": "2027-01-01T14:09:28+00:00",
+   "summary": "Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priority at the moment.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/f5b4/live/1ea6b5f0-0519-11f2-b462-6bbda1ac84cb.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5b4/live/1ea6b5f0-0519-11f2-b462-6bbda1ac84cb.jpg"
+  },
+  {
+   "title": "Villa latest: Emery hopeful club can continue progression in 2027",
+   "link": "https://www.skysports.com/football/live-blog/12040/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "source": "Sky Sports",
+   "published": "2027-01-01T13:31:00+00:00",
+   "summary": "",
+   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-aston-villa-news_7331919.jpg?20260826153826",
+   "image_fallback": null
+  },
+  {
+   "title": "Charlton sign former Brighton winger March",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cxp88d34lpgqo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2027-01-01T13:16:30+00:00",
+   "summary": "Charlton Athletic sign former Brighton winger Solly March on a short-term deal.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/c5cd/live/423a66c0-05e5-11f2-a858-81abf425c28e.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c5cd/live/423a66c0-05e5-11f2-a858-81abf425c28e.jpg"
+  },
+  {
+   "title": "We discussed following legends - Maresca on Moyes chat",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6r77zny7jd7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2027-01-01T12:50:54+00:00",
+   "summary": "Manchester City manager Enzo Maresca says he spoke to Everton counterpart David Moyes about the challenge of succeeding a club legend , admitting it is \"very difficult to do bet...",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/19b4/live/065c36b0-05db-11f2-8a05-a59d269f810f.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/19b4/live/065c36b0-05db-11f2-8a05-a59d269f810f.jpg"
+  },
+  {
+   "title": "Bristol City vs West Ham LIVE!",
+   "link": "https://www.skysports.com/football/bristol-city-vs-west-ham-united/live/560787",
+   "source": "Sky Sports",
+   "published": "2027-01-01T12:00:00+00:00",
+   "summary": "",
+   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-efl-championship_7439187.jpg?20261221105219",
+   "image_fallback": null
+  },
+  {
+   "title": "The surprise contenders in Europe's top leagues",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cw200zp08yl3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2027-01-01T09:50:10+00:00",
+   "summary": "Lazio, Paris FC, Bayer Leverkusen and Sevilla are hunting titles or Champions League places, but some would say they are overperformers. Will they keep it going into 2027?",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/495c/live/2f60e130-051f-11f2-8926-5b8e201ee494.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/495c/live/2f60e130-051f-11f2-8926-5b8e201ee494.jpg"
+  },
+  {
+   "title": "Which striker is top priority? FPL gameweek 19 dilemmas",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cknvv58z779mo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2027-01-01T08:50:27+00:00",
+   "summary": "BBC Sport FPL expert Holly Shand looks at some of the biggest dilemmas facing Fantasy Premier League managers heading into gameweek 19.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/43e6/live/6099e5c0-0539-11f2-b462-6bbda1ac84cb.png",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/43e6/live/6099e5c0-0539-11f2-b462-6bbda1ac84cb.png"
   },
   {
    "title": "Everton to open talks with Espanyol striker Fernandez",
@@ -2090,15 +2153,6 @@
    "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b8b/live/77556910-0552-11f2-83aa-1be806eb3ef7.jpg"
   },
   {
-   "title": "Black football pioneer Stacey dies aged 82",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c9144x2p6jllo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-31T19:48:17+00:00",
-   "summary": "Steve Stacey, became the first footballer of African-American heritage to play in the English football league, when he appeared for Wrexham in 1966.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/3a5e/live/1f6473f0-0556-11f2-b5a2-f7416d5255fa.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a5e/live/1f6473f0-0556-11f2-b5a2-f7416d5255fa.jpg"
-  },
-  {
    "title": "The men's footballers who could be on the move in January",
    "link": "https://www.bbc.co.uk/sport/football/articles/cmrllk63201no?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
@@ -2108,15 +2162,6 @@
    "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a13c/live/cc1b1640-054b-11f2-83aa-1be806eb3ef7.png"
   },
   {
-   "title": "Everton aiming to have new owners by summer 2027",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c6pwwzjvd2ddo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-31T17:01:59+00:00",
-   "summary": "Everton are optimistic they will have new owners by summer 2027 as talks over a sale progress.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/d34f/live/e6d10740-0539-11f2-857b-116d6e26972c.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d34f/live/e6d10740-0539-11f2-857b-116d6e26972c.jpg"
-  },
-  {
    "title": "Everton latest: Offer made for Espanyol striker",
    "link": "https://www.skysports.com/football/live-blog/12040/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
    "source": "Sky Sports",
@@ -2124,24 +2169,6 @@
    "summary": "",
    "image": "https://e0.365dm.com/26/08/1920x1080/skysports-everton-club-blog_7326698.jpg?20260820165259",
    "image_fallback": null
-  },
-  {
-   "title": "Parkinson on setting standards that help Wrexham's Premier League bid",
-   "link": "https://www.skysports.com/football/news/12040/13628381/phil-parkinson-discusses-wrexhams-progression-as-welsh-club-try-again-to-pull-off-the-premier-league-dream",
-   "source": "Sky Sports",
-   "published": "2026-12-31T17:00:00+00:00",
-   "summary": "\"We're in a good groove at the moment,\" replied Phil Parkinson when questioned about Wrexham's recent upturn. \"It's like any manager in this division, you're looking for consist...",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-wrexham-championship_7428319.jpg?20261208223302",
-   "image_fallback": null
-  },
-  {
-   "title": "Real Madrid agree to sign Gabriel, 16, on three-year deal",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-31T16:28:02+00:00",
-   "summary": "Real Madrid agree to sign Manchester United's highly rated forward JJ Gabriel on a three-year contract.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/cfab/live/fcd5d2a0-052f-11f2-857b-116d6e26972c.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cfab/live/fcd5d2a0-052f-11f2-857b-116d6e26972c.jpg"
   },
   {
    "title": "Real Madrid agree deal with Man Utd to sign 16-year-old JJ Gabriel",
@@ -2162,15 +2189,6 @@
    "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b16b/live/44cdb5d0-03b6-11f2-857b-116d6e26972c.png"
   },
   {
-   "title": "Rangers vs Celtic: Manager thoughts, RefCam, key stats, score predictor & more!",
-   "link": "https://www.skysports.com/football/news/12040/13627098/rangers-vs-celtic-predict-the-score-as-old-firm-meet-in-scottish-premiership-for-the-first-time-in-2027",
-   "source": "Sky Sports",
-   "published": "2026-12-31T15:30:00+00:00",
-   "summary": "An Old Firm clash never needs any extra hype, but Rangers could take a huge step towards ending Celtic's Premiership dominance by winning the first meeting of 2027.",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-scottish-premiership_7440523.jpg?20261223125520",
-   "image_fallback": null
-  },
-  {
    "title": "Farke signs new Leeds contract",
    "link": "https://www.skysports.com/football/news/12040/13628918/daniel-farke-leeds-manager-signs-new-contract-until-the-summer-of-2029",
    "source": "Sky Sports",
@@ -2180,21 +2198,12 @@
    "image_fallback": null
   },
   {
-   "title": "Farke signs new Leeds deal until 2029",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cw244qg6n9d2o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-31T13:59:50+00:00",
-   "summary": "Leeds United manager Daniel Farke signs a new deal with the club to extend his stay until 2029.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/96ea/live/2441be00-051f-11f2-8926-5b8e201ee494.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/96ea/live/2441be00-051f-11f2-8926-5b8e201ee494.jpg"
-  },
-  {
-   "title": "Referee for Old Firm revealed as RefCam set for Premiership debut",
-   "link": "https://www.skysports.com/football/live-blog/12040/13176154/scottish-premiership-news-transfers-rumours-gossip-and-more",
+   "title": "Newcastle latest: Jaissle admits Burn suspension a 'big loss'",
+   "link": "https://www.skysports.com/football/live-blog/12040/13025496/newcastle-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
    "source": "Sky Sports",
-   "published": "2026-12-31T12:42:00+00:00",
+   "published": "2026-12-31T13:02:00+00:00",
    "summary": "",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-robertson-don_7445044.jpg?20261231124356",
+   "image": "https://e1.365dm.com/26/10/1920x1080/skysports-newcastle-united_7365666.jpg?20261001114104",
    "image_fallback": null
   },
   {
@@ -2207,15 +2216,6 @@
    "image_fallback": null
   },
   {
-   "title": "Arsenal's Dowman signs first professional contract",
-   "link": "https://www.bbc.co.uk/sport/football/articles/crq55z5j50vjo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-31T12:01:21+00:00",
-   "summary": "Max Dowman signs his first professional contract at Arsenal with the deal running until 2029.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/e9bd/live/13a2e400-044a-11f2-b2f2-99ab563de293.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9bd/live/13a2e400-044a-11f2-b2f2-99ab563de293.jpg"
-  },
-  {
    "title": "Dowman signs first professional Arsenal contract after turning 17",
    "link": "https://www.skysports.com/football/news/12040/13628835/max-dowman-arsenal-midfielder-signs-first-professional-contract-with-gunners-after-turning-17",
    "source": "Sky Sports",
@@ -2223,42 +2223,6 @@
    "summary": "Max Dowman has signed a long-term professional contract with Arsenal after turning 17.",
    "image": "https://e1.365dm.com/26/12/1920x1080/skysports-max-dowman-arsenal_7445036.jpg?20261231121424",
    "image_fallback": null
-  },
-  {
-   "title": "How Pochettino has reawakened Man Utd's difference-makers",
-   "link": "https://www.skysports.com/football/news/12040/13628859/how-mauricio-pochettino-has-reawakened-marcus-rashford-and-other-man-utd-difference-makers-to-ease-relegation-fears",
-   "source": "Sky Sports",
-   "published": "2026-12-31T12:00:00+00:00",
-   "summary": "Manchester United lurching from one extreme to the other was a rather fitting end to a troubled 2026. Rock bottom on Christmas Day. Two wins and two clean sheets later, such a s...",
-   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-marcus-rashford-man-utd_7445003.jpg?20261231110451",
-   "image_fallback": null
-  },
-  {
-   "title": "'He's part of my plans' - Arteta will not let Lewis-Skelly leave Arsenal",
-   "link": "https://www.skysports.com/football/news/12040/13628846/myles-lewis-skelly-arsenal-boss-mikel-arteta-will-not-let-england-midfielder-go-in-january-despite-lack-of-action",
-   "source": "Sky Sports",
-   "published": "2026-12-31T09:25:00+00:00",
-   "summary": "Mikel Arteta has defiantly said Myles Lewis-Skelly will not be sold despite leaving the England international out of his squad for a third consecutive match as Arsenal won 2-1 a...",
-   "image": "https://e0.365dm.com/26/08/1920x1080/skysports-myles-lewis-skelly_7320098.jpg?20260812215814",
-   "image_fallback": null
-  },
-  {
-   "title": "'Not acceptable' - Carra critical of Liverpool despite comeback at Villa",
-   "link": "https://www.skysports.com/football/news/12040/13628842/liverpool-come-from-behind-to-win-at-aston-villa-but-jamie-carragher-still-concerned-about-andoni-iraolas-side",
-   "source": "Sky Sports",
-   "published": "2026-12-31T09:10:00+00:00",
-   "summary": "Jamie Carragher says he is still worried about Liverpool despite their 5-2 comeback win at Aston Villa .",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-liverpool-carragher_7444944.jpg?20261231084156",
-   "image_fallback": null
-  },
-  {
-   "title": "Transfer sagas and wonder kids - young players to watch in 2027",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cm2l5d5kkywxo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-31T08:05:56+00:00",
-   "summary": "From wonder kids to transfer sagas, BBC Sport takes a look at the young players to keep an eye on in 2027.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/238d/live/18d4e720-e43d-11f1-a094-5fdc692f3e33.png",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/238d/live/18d4e720-e43d-11f1-a094-5fdc692f3e33.png"
   },
   {
    "title": "How Alisson and Nyoni inspired Liverpool's comeback win over Villa",
@@ -2270,20 +2234,38 @@
    "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3e3/live/ee4ffbb0-04a9-11f2-857b-116d6e26972c.jpg"
   },
   {
-   "title": "Liverpool score five as they fight back to beat 10-man Villa",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cxlyldde3g24o?at_medium=RSS&at_campaign=rss",
+   "title": "Man Utd starting to play like a Pochettino team - Hart",
+   "link": "https://www.bbc.co.uk/sport/football/videos/c6m224nj3n0jo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
-   "published": "2026-12-30T23:10:31+00:00",
-   "summary": "Liverpool come from 2-0 down to beat Aston Villa 5-2 after Tyrone Mings is sent off in the first half.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/957f/live/b06886c0-04a2-11f2-857b-116d6e26972c.jpg",
-   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/957f/live/b06886c0-04a2-11f2-857b-116d6e26972c.jpg"
+   "published": "2026-12-30T23:56:18+00:00",
+   "summary": "Match of the Day pundit Joe Hart believes Manchester United are starting to implement Mauricio Pochettino's style of play, highlighting their running and pressing in the 2-0 win...",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/d889/live/05792930-04a8-11f2-b462-6bbda1ac84cb.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d889/live/05792930-04a8-11f2-b462-6bbda1ac84cb.jpg"
   },
   {
-   "title": "January transfer window 2027 - all you need to know ahead of opening",
+   "title": "'I'm so happy' - Pochettino praises Man Utd after Sunderland win",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cmx2258p4dvwo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-30T23:08:07+00:00",
+   "summary": "Mauricio Pochettino expresses his happiness at Manchester United completing back-to-back wins in the Premier League, following a 2-0 victory over Sunderland in the Premier League.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/8284/live/1bb38e10-049f-11f2-857b-116d6e26972c.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8284/live/1bb38e10-049f-11f2-857b-116d6e26972c.jpg"
+  },
+  {
+   "title": "VAR is being ruined by the 'human' element - Lampard",
+   "link": "https://www.bbc.co.uk/sport/football/videos/c6rmm2jzv1j1o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-30T22:54:06+00:00",
+   "summary": "Coventry City manager Frank Lampard criticises the decision to award Brentford a penalty for a grab by Matt Grimes on Kevin Schade, arguing that VAR \"could be a good thing\" but...",
+   "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/c519/live/a28a83f0-049d-11f2-83aa-1be806eb3ef7.jpg",
+   "image_fallback": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c519/live/a28a83f0-049d-11f2-83aa-1be806eb3ef7.jpg"
+  },
+  {
+   "title": "January transfer window 2027 - all you need to know",
    "link": "https://www.skysports.com/football/news/12040/13622048/january-transfer-window-2027-when-does-the-window-open-and-when-is-deadline-day-for-premier-league-efl-and-more",
    "source": "Sky Sports",
    "published": "2026-12-18T10:00:00+00:00",
-   "summary": "The 2027 January transfer window is looming and these are the key dates you need to know.",
+   "summary": "The 2027 January transfer window is open and these are the key dates you need to know.",
    "image": "https://e2.365dm.com/25/09/1920x1080/skysports-graphic-transfers_7009869.jpg?20250903091502",
    "image_fallback": null
   }
